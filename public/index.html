@@ -118,7 +118,7 @@ html[data-theme=light] .s-live{--c:#13805a}html[data-theme=light] .s-building{--
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
 </defs></svg>
 
-<div class="login" id="login"><div class="glass box"><div class="logo"><svg class="i"><use href="#spark"/></svg></div><h1>Zama Studio</h1><p>All my works in one place.</p><input id="pw" type="password" placeholder="Password" autocomplete="current-password"><div class="err" id="err"></div><button class="btn p" id="go" style="width:100%">Unlock</button></div></div>
+<div class="login" id="login"><div class="glass box"><div class="logo"><svg class="i"><use href="#spark"/></svg></div><h1>Zama Studio</h1><p>All my works in one place.</p><div class="err" id="err"></div></div></div>
 
 <div id="app" class="hide">
  <div class="top"><div class="logo"><svg class="i"><use href="#spark"/></svg></div><div class="grow"><h1>Zama Studio</h1><small id="sub"></small></div><button class="ibtn" id="theme" aria-label="Switch theme"><svg class="i"><use href="#sun"/></svg></button></div>
@@ -140,7 +140,7 @@ root.dataset.theme=saved||(matchMedia('(prefers-color-scheme: light)').matches?'
 $('#theme').onclick=()=>setTheme(root.dataset.theme==='dark'?'light':'dark',true);
 /* auth + data */
 async function unlock(pw){
-  const r=await fetch('/api/studio',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({password:pw})});
+  const r=await fetch('/api/studio',{cache:'no-store'});
   if(!r.ok)throw new Error('bad');return r.json();
 }
 function start(d){D=d;$('#login').classList.add('hide');$('#app').classList.remove('hide');$('#nav').classList.remove('hide');setTheme(root.dataset.theme);render();route()}
@@ -149,7 +149,7 @@ async function tryGo(pw){
   try{const d=await unlock(pw);try{sessionStorage.setItem('zs-k',pw)}catch(e){}start(d)}
   catch(e){$('#err').textContent='Wrong password';$('#pw').value='';}
 }
-$('#go').onclick=()=>tryGo($('#pw').value);$('#pw').onkeydown=e=>{if(e.key==='Enter')tryGo($('#pw').value)};
+
 /* render */
 const CATS=['Games','Apps and AI','Websites','Content','Business','Safety','Archive'];
 const ago=iso=>{if(!iso)return'';const m=Math.max(1,Math.round((Date.now()-new Date(iso))/6e4));return m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
@@ -174,7 +174,7 @@ function statusView(){
   h+=`<h2 class="sec">All works</h2>`+D.works.filter(w=>w.cat!=='Archive').map(w=>`<button class="glass chk" style="width:100%;text-align:left" data-s="${w.slug}"><div class="ti">${ic(w.icon)}</div><div><b>${esc(w.name)}</b><small>${esc(w.cat)}</small></div><div class="ms"><span class="pill s-${w.status}">${esc(w.statusLabel)}</span></div></button>`).join('');
   return h;
 }
-function aboutView(){return `<div class="about"><h2 class="sec">How this stays fresh</h2><div class="glass" style="padding:18px"><p><b>Self-updating.</b> A GitHub Action reads the Work Hub data every day, rebuilds this app and checks which sites are up. No one has to click anything.</p><p><b>Last build:</b> ${esc(ago(D.generatedAt))}</p><p><b>Private.</b> Needs the password. No keys or logins are stored here.</p><p><b>Works:</b> ${D.works.length} items from the Work Hub.</p></div></div>`}
+function aboutView(){return `<div class="about"><h2 class="sec">How this stays fresh</h2><div class="glass" style="padding:18px"><p><b>Self-updating.</b> A GitHub Action reads the Work Hub data every day, rebuilds this app and checks which sites are up. No one has to click anything.</p><p><b>Last build:</b> ${esc(ago(D.generatedAt))}</p><p><b>Public view.</b> No keys, logins or private links are stored here.</p><p><b>Works:</b> ${D.works.length} items from the Work Hub.</p></div></div>`}
 function render(){
   const v=tab==='works'?worksView():tab==='status'?statusView():aboutView();
   $('#view').innerHTML=v;$('#sub').textContent=D.works.filter(w=>w.cat!=='Archive').length+' works · updated '+ago(D.generatedAt);
@@ -205,7 +205,7 @@ function route(){
   $('#back').classList.add('on');$('#sheet').classList.add('on');$('#sheet').scrollTop=0;
 }
 addEventListener('hashchange',route);
-if(window.__STUDIO){start(window.__STUDIO)}else{let k=null;try{k=sessionStorage.getItem('zs-k')}catch(e){}if(k)tryGo(k);else $('#pw').focus()}
+if(window.__STUDIO){start(window.__STUDIO)}else{unlock().then(start).catch(()=>{$('#err').textContent='Could not load. Please refresh.'})}
 </script>
 </body>
 </html>

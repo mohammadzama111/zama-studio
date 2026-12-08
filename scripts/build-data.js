@@ -1,6 +1,7 @@
 // Builds lib/studio-data.json from Work Hub data (input file or live hub API). No secrets are copied.
 const fs = require('fs'), path = require('path');
 const meta = require('./studio-meta.json');
+const sanitize = require('./sanitize.js');
 const KMAP = { live: 'live', progress: 'building', paused: 'paused', blocked: 'blocked', closed: 'closed', pending: 'idea', upcoming: 'idea', done: 'live' };
 const LABEL = { live: 'Live', building: 'Building', paused: 'Paused', blocked: 'Needs attention', closed: 'Closed', idea: 'Waiting' };
 async function load() {
@@ -36,6 +37,6 @@ async function ping(url) {
     out.works.push(w);
   }
   fs.mkdirSync(path.join(__dirname, '../lib'), { recursive: true });
-  fs.writeFileSync(path.join(__dirname, '../lib/studio-data.json'), JSON.stringify(out, null, 1));
+  fs.writeFileSync(path.join(__dirname, '../lib/studio-data.json'), JSON.stringify(sanitize(out), null, 1));
   console.log('works', out.works.length, 'checks', out.works.filter(w => w.check).length);
 })();

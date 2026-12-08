@@ -42,10 +42,6 @@
      "href": "https://zamacity.vercel.app/apk/zamacity-v2.apk"
     },
     {
-     "label": "Zama City status page",
-     "href": "https://files.instinct.com/k98njsy274kl-zama-city-status"
-    },
-    {
      "label": "itch.io page",
      "href": "https://zamacity.itch.io/zama-city"
     },
@@ -99,10 +95,6 @@
     {
      "label": "GitHub repo (private)",
      "href": "https://github.com/mohammadzama111/zamacity"
-    },
-    {
-     "label": "Game Design Document v1.3 (Drive)",
-     "href": "https://drive.google.com/file/d/1-4w5coNFaclFadsw-vqzr6SFFdtC_loP/view"
     }
    ]
   },
@@ -181,10 +173,6 @@
    ],
    "links": [
     {
-     "label": "Gateway link",
-     "href": "https://zama-assistant.vercel.app/api/v1/chat/completions"
-    },
-    {
      "label": "Gateway test page",
      "href": "https://zama-assistant.vercel.app/gateway-test"
     }
@@ -222,20 +210,8 @@
      "href": "https://zama-shia-book-library.vercel.app/"
     },
     {
-     "label": "Hosting dashboard (Vercel)",
-     "href": "https://vercel.com/mohammadzama000-7959s-projects/zama-shia-book-library"
-    },
-    {
      "label": "Open library (EdgeOne link)",
      "href": "https://zama-shai-book-library.edgeone.app/"
-    },
-    {
-     "label": "Hosting dashboard (EdgeOne)",
-     "href": "https://console.tencentcloud.com/edgeone/makers/zone-3s9ky3zwjngu/pages-wctlw3zpafgd/index?name=zama-shai-book-library"
-    },
-    {
-     "label": "Database dashboard (Supabase)",
-     "href": "https://supabase.com/dashboard/project/ruwtcyjaqwujtlncpure"
     },
     {
      "label": "Old Arena site",
@@ -325,7 +301,7 @@
     },
     {
      "label": "Facebook Page",
-     "href": "https://www.facebook.com/profile.php?id=61597217308558"
+     "href": "https://www.facebook.com/profile.php?id=[number hidden]"
     }
    ]
   },
@@ -551,10 +527,6 @@
    ],
    "links": [
     {
-     "label": "Full recap (all GitHub apps)",
-     "href": "https://files.instinct.com/1pbgs5vlvd7n-tumhari-saari-khoj-aur-kaam-ki"
-    },
-    {
      "label": "PocketPal AI",
      "href": "https://github.com/a-ghorbani/pocketpal-ai/releases/download/v1.24.0/app-prod-release.apk"
     },
@@ -604,10 +576,6 @@
    ],
    "links": [
     {
-     "label": "Donna chat (reminders)",
-     "href": "https://wa.me/916376534070"
-    },
-    {
      "label": "Donna privacy policy",
      "href": "https://remindmedonna.com/privacy"
     },
@@ -618,10 +586,6 @@
     {
      "label": "AI Study Guru privacy policy",
      "href": "https://www.aistudyguru.in/privacy-policy"
-    },
-    {
-     "label": "Zo chat (general assistant)",
-     "href": "https://wa.me/919972775080"
     },
     {
      "label": "Zo privacy policy",
@@ -751,19 +715,10 @@
     },
     {
      "t": "Copy 2: Google Drive",
-     "v": "Folder Zama Backups (mohammadzama000@gmail.com): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) and Zama Designs. The folder is not shared."
+     "v": "Folder Zama Backups ([email hidden]): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) and Zama Designs. The folder is not shared."
     }
    ],
-   "links": [
-    {
-     "label": "GitHub (private)",
-     "href": "https://github.com/mohammadzama111/zama-backups"
-    },
-    {
-     "label": "Drive folder",
-     "href": "https://drive.google.com/drive/folders/1-M3Ja-EpCNPlTU52AWySCNyMgX75wxiU"
-    }
-   ]
+   "links": []
   },
   {
    "slug": "reel-maker-studio",
@@ -815,12 +770,7 @@
      "v": "On 4 Dec 2026 pages for all works were added: Street Empire, AI Gateway, Security watcher, Backups, Instagram system, Moral reels, Python reels, Reel Maker Studio, Jarvis. A full report every..."
     }
    ],
-   "links": [
-    {
-     "label": "Work Hub",
-     "href": "https://zama-work-hub.vercel.app"
-    }
-   ]
+   "links": []
   }
  ]
 }
