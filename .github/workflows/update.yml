@@ -20,6 +20,6 @@ jobs:
         run: node scripts/build-data.js
       - name: Commit if changed (Vercel redeploys from the push)
         run: |
-          git config user.name "studio-bot"; git config user.email "studio-bot@users.noreply.github.com"
+          git config user.name "mohammadzama111"; git config user.email "143675301+mohammadzama111@users.noreply.github.com"
           git add lib/studio-data.json
           git diff --cached --quiet || (git commit -m "Studio data refresh" && git push)
