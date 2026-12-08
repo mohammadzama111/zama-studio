@@ -1,7 +1,8 @@
 const crypto = require('crypto');
 const fs = require('fs'), path = require('path');
 const data = require('../lib/studio-data.json');
-const HASH = fs.readFileSync(path.join(__dirname, '../lib/hash.txt'), 'utf8').trim();
+let HASH = process.env.STUDIO_HASH || '';
+if (!HASH) { try { HASH = fs.readFileSync(path.join(__dirname, '../lib/hash.txt'), 'utf8').trim(); } catch (e) { HASH = ''; } }
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
