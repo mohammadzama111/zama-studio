@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T06:25:55.880Z",
+ "generatedAt": "2026-12-08T15:48:53.501Z",
  "hubUpdated": "4 Dec 2026",
  "today": {
   "date": "7 Dec 2026",
@@ -53,8 +53,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 122,
-    "at": "2026-12-08T06:25:56.002Z"
+    "ms": 90,
+    "at": "2026-12-08T15:48:53.593Z"
    }
   },
   {
@@ -141,8 +141,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 121,
-    "at": "2026-12-08T06:25:56.124Z"
+    "ms": 138,
+    "at": "2026-12-08T15:48:53.731Z"
    }
   },
   {
@@ -221,8 +221,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 82,
-    "at": "2026-12-08T06:25:56.206Z"
+    "ms": 85,
+    "at": "2026-12-08T15:48:53.816Z"
    }
   },
   {
@@ -260,8 +260,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 34,
-    "at": "2026-12-08T06:25:56.240Z"
+    "ms": 114,
+    "at": "2026-12-08T15:48:53.930Z"
    }
   },
   {
@@ -632,8 +632,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 59,
-    "at": "2026-12-08T06:25:56.299Z"
+    "ms": 84,
+    "at": "2026-12-08T15:48:54.014Z"
    }
   },
   {
@@ -641,7 +641,7 @@
    "name": "Jarvis",
    "cat": "Apps and AI",
    "icon": "mic",
-   "blurb": "An Android app that controls the phone by voice.",
+   "blurb": "An Android app that controls the phone by voice. Live as of 8 Dec.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Live (user, 8 Dec).",
@@ -655,11 +655,11 @@
     },
     {
      "t": "Situation",
-     "v": "A first test APK was made, install failed. You paused it on 27 Nov, the master prompt .txt has been given."
+     "v": "Live. The user marked it live on 8 Dec. History: a first test APK was made and the install failed, it was paused on 27 Nov, and the master prompt .txt was given."
     },
     {
-     "t": "4 Dec",
-     "v": "Restarting was discussed, then you kept Zama Assistant, Jarvis and restaurant payment all OFF. No work right now."
+     "t": "8 Dec",
+     "v": "The user marked Jarvis live. Earlier on 4 Dec it was OFF with no work. Zama Assistant stays paused."
     }
    ],
    "links": []
