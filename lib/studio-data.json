@@ -1,0 +1,826 @@
+{
+ "generatedAt": "2026-12-08T04:59:51.011Z",
+ "hubUpdated": "4 Dec 2026",
+ "today": {
+  "date": "7 Dec 2026",
+  "text": "Library reached 509 books (as of 10:00 PM IST). A daily auto-ingest job now adds up to 5 classical books a day (first run 8 Dec 08:47 IST); 67 items wait for the user's review. Royal Cafe got a PDF bill, owner daily earnings and a today's special banner. This hub got progress bars and this daily line. Site17 for the library is built but not live yet."
+ },
+ "works": [
+  {
+   "slug": "zama-city",
+   "name": "Zama City",
+   "cat": "Games",
+   "icon": "gamepad",
+   "blurb": "Your first open-world game. The new rebuild has its own page: Street Empire.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Website v308 live. Maintenance only now, new features go into Street Empire.",
+   "pct": null,
+   "start": "16 Nov 2026 (first mention)",
+   "eta": "",
+   "recent": [
+    {
+     "t": "Visitor tracking (6 Dec)",
+     "v": "Visitor tracking is being added to the game, as part of tracking on all sites (library, cafe, bio, game)."
+    },
+    {
+     "t": "New rebuild",
+     "v": "On 2 Dec 2026 you decided to rebuild Zama City from scratch. The new game is being made under the name Street Empire and has its own page. The old game stays live until the new one is ready."
+    },
+    {
+     "t": "Live on the website",
+     "v": "Version 308"
+    }
+   ],
+   "links": [
+    {
+     "label": "Open the game",
+     "href": "https://zamacity.vercel.app/"
+    },
+    {
+     "label": "Download V2 APK",
+     "href": "https://zamacity.vercel.app/apk/zamacity-v2.apk"
+    },
+    {
+     "label": "Zama City status page",
+     "href": "https://files.instinct.com/k98njsy274kl-zama-city-status"
+    },
+    {
+     "label": "itch.io page",
+     "href": "https://zamacity.itch.io/zama-city"
+    },
+    {
+     "label": "GameJolt page",
+     "href": "https://gamejolt.com/games/zama-city/1118791"
+    }
+   ],
+   "check": {
+    "ok": true,
+    "code": 200,
+    "ms": 91,
+    "at": "2026-12-08T04:59:51.103Z"
+   }
+  },
+  {
+   "slug": "street-empire",
+   "name": "Street Empire",
+   "cat": "Games",
+   "icon": "car",
+   "blurb": "Your new 3D open-world game. Being built in Godot, in phases.",
+   "status": "building",
+   "statusLabel": "Building",
+   "note": "Phase 1: done up to v0.1.16, roadmap goes to v0.1.20 (80% estimate). Next: v0.1.17 controls.",
+   "pct": 80,
+   "start": "2 Dec 2026",
+   "eta": "5 to 6 Dec 2026 (estimate, up to v0.1.20)",
+   "recent": [
+    {
+     "t": "Visitor tracking (6 Dec)",
+     "v": "Visitor tracking is being added to the game, as part of tracking on all sites (library, cafe, bio, game)."
+    },
+    {
+     "t": "Mixamo and animations (6 Dec)",
+     "v": "The Mixamo Adobe ID was approved. Work on realistic animations has started."
+    },
+    {
+     "t": "Name",
+     "v": "You chose the name 'Street Empire Open World City', not 'Zama'."
+    }
+   ],
+   "links": [
+    {
+     "label": "APK v0.1.16",
+     "href": "https://github.com/mohammadzama111/zamacity/releases/download/v0.1.0-phase1/street-empire-v0.1.16-universal.apk"
+    },
+    {
+     "label": "APK v0.1.15",
+     "href": "https://github.com/mohammadzama111/zamacity/releases/download/v0.1.0-phase1/street-empire-v0.1.15-universal.apk"
+    },
+    {
+     "label": "GitHub repo (private)",
+     "href": "https://github.com/mohammadzama111/zamacity"
+    },
+    {
+     "label": "Game Design Document v1.3 (Drive)",
+     "href": "https://drive.google.com/file/d/1-4w5coNFaclFadsw-vqzr6SFFdtC_loP/view"
+    }
+   ]
+  },
+  {
+   "slug": "assistant",
+   "name": "Zama Assistant",
+   "cat": "Apps and AI",
+   "icon": "bot",
+   "blurb": "Your own AI assistant: website, chat agent and Android app. Runs on free tools.",
+   "status": "paused",
+   "statusLabel": "Paused",
+   "note": "Paused by the user (8 Dec).",
+   "pct": null,
+   "start": "16 Nov 2026 (first mention)",
+   "eta": "Not set (YouTube drafts, Google login test, end-to-end test left)",
+   "recent": [
+    {
+     "t": "Live now (4 Dec)",
+     "v": "Website with login by your Gmail. Free AI gateway. A chat agent (/api/agent) that can search the library, scan your sites, answer restaurant info and do an automatic web search with links, with a..."
+    },
+    {
+     "t": "Android app (APK) live",
+     "v": "Download at zama-assistant.vercel.app/downloads/zama-assistant.apk. Built with GitHub Actions from your private repo mohammadzama111/zama-assistant-app (Capacitor). It is signed with a new signing..."
+    },
+    {
+     "t": "Source recovered and backed up",
+     "v": "The old Assistant code had been lost. The source was recovered and is now in Drive, GitHub (zama-backups) and this hub."
+    }
+   ],
+   "links": [
+    {
+     "label": "Open Zama Assistant",
+     "href": "https://zama-assistant.vercel.app"
+    },
+    {
+     "label": "Download APK",
+     "href": "https://zama-assistant.vercel.app/downloads/zama-assistant.apk"
+    },
+    {
+     "label": "Gateway test page",
+     "href": "https://zama-assistant.vercel.app/gateway-test"
+    }
+   ],
+   "check": {
+    "ok": true,
+    "code": 200,
+    "ms": 157,
+    "at": "2026-12-08T04:59:51.261Z"
+   }
+  },
+  {
+   "slug": "ai-gateway",
+   "name": "AI Gateway",
+   "cat": "Apps and AI",
+   "icon": "chip",
+   "blurb": "Your own AI \"brain\" link. All apps, sites and bots can use it.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Running with limits of 20 requests/min and 600/day, fallback chain of 4 free providers.",
+   "pct": null,
+   "start": "4 Dec 2026",
+   "eta": "",
+   "recent": [
+    {
+     "t": "Live",
+     "v": "Live since 4 Dec 2026. Rejects requests without a key, answers with the right key."
+    },
+    {
+     "t": "Endpoints",
+     "v": "/api/v1/chat/completions (same format as ChatGPT), /api/v1/models, /api/v1/health, and a /gateway-test page."
+    },
+    {
+     "t": "How it works",
+     "v": "Fallback chain: Bluesminds, then OpenRouter free, then Gemma free, then Pollinations. If one is down or slow it moves to the next on its own. Free, cost 0."
+    }
+   ],
+   "links": [
+    {
+     "label": "Gateway link",
+     "href": "https://zama-assistant.vercel.app/api/v1/chat/completions"
+    },
+    {
+     "label": "Gateway test page",
+     "href": "https://zama-assistant.vercel.app/gateway-test"
+    }
+   ]
+  },
+  {
+   "slug": "library",
+   "name": "Shia Books",
+   "cat": "Websites",
+   "icon": "book",
+   "blurb": "A free book house. Anyone can read and download. Upload needs a login.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "509 live books (7 Dec, 10:00 PM IST). A daily auto-ingest adds up to 5 classical books a day. 67 items wait for your review. Site17 upgrade is built but not live.",
+   "pct": null,
+   "start": "28 Nov 2026",
+   "eta": "Complete once books are uploaded",
+   "recent": [
+    {
+     "t": "Daily auto-ingest (7 Dec, live)",
+     "v": "A private GitHub repo (husaini-library-ingest) runs every day at 08:47 IST. It takes classical Shia books from the Internet Archive, max 5 a day, with a duplicate check and an allow-list. Modern or..."
+    },
+    {
+     "t": "Review queue and held books (7 Dec, pending user decision)",
+     "v": "67 items wait in the review queue for the user's decision. Held: Tareekh-e-Islam (Kirpalvi), Tazkira Fatima Zehra, Sawaneh Muslim bin Aqeel. Site17 is still waiting to be deployed. Source: library..."
+    },
+    {
+     "t": "Site17 upgrade (7 Dec, built, NOT live)",
+     "v": "Site17 is built and tested locally but not deployed. It adds: Darsi level chips, a weekly 'new' shelf, a sepia reader theme, notes, a related-books list and in-book search. Pending: one Google phone..."
+    }
+   ],
+   "links": [
+    {
+     "label": "Open library (new link)",
+     "href": "https://zama-shia-book-library.vercel.app/"
+    },
+    {
+     "label": "Hosting dashboard (Vercel)",
+     "href": "https://vercel.com/mohammadzama000-7959s-projects/zama-shia-book-library"
+    },
+    {
+     "label": "Open library (EdgeOne link)",
+     "href": "https://zama-shai-book-library.edgeone.app/"
+    },
+    {
+     "label": "Hosting dashboard (EdgeOne)",
+     "href": "https://console.tencentcloud.com/edgeone/makers/zone-3s9ky3zwjngu/pages-wctlw3zpafgd/index?name=zama-shai-book-library"
+    },
+    {
+     "label": "Database dashboard (Supabase)",
+     "href": "https://supabase.com/dashboard/project/ruwtcyjaqwujtlncpure"
+    },
+    {
+     "label": "Old Arena site",
+     "href": "https://019cfd4e-8298-7caa-b610-99c31952eee6.arena.site/"
+    }
+   ],
+   "check": {
+    "ok": true,
+    "code": 200,
+    "ms": 126,
+    "at": "2026-12-08T04:59:51.387Z"
+   }
+  },
+  {
+   "slug": "restaurant",
+   "name": "Royal Cafe",
+   "cat": "Websites",
+   "icon": "utensils",
+   "blurb": "QR menu, orders, kitchen, staff, bill. The website is real and runs on the internet, still in test stage.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "The new Royal Cafe design went live on 4 Dec. Real UPI and cash payments went live on 5 Dec. Real menu and photos are still pending. 7 Dec: PDF bill, owner daily earnings and today's special banner went live (PDF button and owner Settings not yet clicked on...",
+   "pct": null,
+   "start": "27 Nov 2026",
+   "eta": "Real menu, photos, payment: depends on your data, no date set",
+   "recent": [
+    {
+     "t": "New features live (7 Dec, 9:43 to 9:50 AM)",
+     "v": "Three features are live on the-spice-table-theta.vercel.app: a PDF bill, an owner daily-earnings report, and a today's special / offer banner. Steps: 9:43 AM the Supabase function api got two new..."
+    },
+    {
+     "t": "Visitor tracking (6 Dec)",
+     "v": "Visitor tracking is being added to the cafe website, as part of tracking on all sites (library, cafe, bio, game)."
+    },
+    {
+     "t": "Live",
+     "v": "The website is real and runs on the internet. Menu, orders, kitchen and owner login work (new design, Menu/Orders/Wait & play/Bill tabs, online database). But it is still in test stage, with no real..."
+    }
+   ],
+   "links": [
+    {
+     "label": "Open The Spice Table",
+     "href": "https://the-spice-table-theta.vercel.app"
+    }
+   ],
+   "check": {
+    "ok": true,
+    "code": 200,
+    "ms": 27,
+    "at": "2026-12-08T04:59:51.414Z"
+   }
+  },
+  {
+   "slug": "ahkam-seekho",
+   "name": "Ahkam Seekho",
+   "cat": "Content",
+   "icon": "moon",
+   "blurb": "Daily content on Shia rulings, Ahlebait history and Islamic knowledge. YouTube, Instagram and Facebook.",
+   "status": "live",
+   "statusLabel": "Running daily",
+   "note": "11 videos ready, 5 live. YouTube + Instagram + Facebook. Backup done on 4 Dec.",
+   "pct": null,
+   "start": "2 Dec 2026",
+   "eta": "1 to 3 videos a day, no end date",
+   "recent": [
+    {
+     "t": "YouTube and reels schedule (6 Dec)",
+     "v": "The YouTube sign-in problem is fixed. Reels for 7, 9 and 10 Dec are scheduled on both platforms."
+    },
+    {
+     "t": "What this is",
+     "v": "Your brand: Shia rulings, events of Ahlebait a.s. and important Shia questions, in simple Roman Hindi, citing Ayatullah Sistani d.z. 1 to 3 videos a day."
+    },
+    {
+     "t": "Platforms",
+     "v": "YouTube @ahkamseekho, Instagram @ahkamseekho, Facebook Page Ahkam Seekho. All three are linked to each other."
+    }
+   ],
+   "links": [
+    {
+     "label": "Instagram",
+     "href": "https://instagram.com/ahkamseekho"
+    },
+    {
+     "label": "YouTube",
+     "href": "https://youtube.com/@ahkamseekho"
+    },
+    {
+     "label": "Facebook Page",
+     "href": "https://www.facebook.com/profile.php?id=61597217308558"
+    }
+   ]
+  },
+  {
+   "slug": "zama-designs",
+   "name": "Zama Designs",
+   "cat": "Business",
+   "icon": "brush",
+   "blurb": "Your freelance design brand: video editing, posters, banners, YouTube thumbnails, reels editing.",
+   "status": "blocked",
+   "statusLabel": "Needs attention",
+   "note": "Instagram closed the account permanently on 4 Dec. Truelancer and HunarBox are running. No orders yet.",
+   "pct": null,
+   "start": "Nov 2026 (date not certain)",
+   "eta": "New Instagram: from your phone, no date set",
+   "recent": [
+    {
+     "t": "What this is",
+     "v": "Your freelance design brand: YouTube thumbnails, reels/video editing, posters, banners, cards. Hindi and English."
+    },
+    {
+     "t": "Instagram (closed)",
+     "v": "Instagram permanently disabled @zamadesigns.studio on 4 Dec 2026, it will not come back. Reason: too many posts (18) in one hour. That was my mistake. You need to make a new account from your phone...."
+    },
+    {
+     "t": "Truelancer",
+     "v": "Account live (sayyedzama). 10 items in the portfolio. Service 1 (thumbnail) and 2 (reels editing) are in moderation, service 3 (posters) pending. Both services currently show Rs1, to be fixed after..."
+    }
+   ],
+   "links": [
+    {
+     "label": "Truelancer profile",
+     "href": "https://truelancer.com/freelancer/sayyedzama"
+    },
+    {
+     "label": "HunarBox (join page)",
+     "href": "https://hunarbox.in/become-freelancer/"
+    },
+    {
+     "label": "Threads",
+     "href": "https://www.threads.com/@zamadesigns.studio"
+    }
+   ]
+  },
+  {
+   "slug": "reels",
+   "name": "Reels",
+   "cat": "Content",
+   "icon": "film",
+   "blurb": "Moral story reels, Python lesson reels and @zama.city posts.",
+   "status": "idea",
+   "statusLabel": "Waiting",
+   "note": "Will start when you say.",
+   "pct": null,
+   "start": "",
+   "eta": "No date set",
+   "recent": [
+    {
+     "t": "Pages",
+     "v": "Ahkam Seekho, @zama.city, @themoralstory_ai and Python reels. Each has its own page."
+    },
+    {
+     "t": "Instagram",
+     "v": "Accounts and rules are on the \"Instagram accounts and content system\" page."
+    },
+    {
+     "t": "Moral story",
+     "v": "Paused."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "instagram-system",
+   "name": "Instagram system",
+   "cat": "Content",
+   "icon": "camera",
+   "blurb": "The plan for all your Instagram, Threads and X accounts and daily content.",
+   "status": "live",
+   "statusLabel": "Running",
+   "note": "Wait 15 minutes after one post. You can clear the sign-in captcha from your phone.",
+   "pct": null,
+   "start": "Nov 2026",
+   "eta": "No end date (daily)",
+   "recent": [
+    {
+     "t": "Meta account 2",
+     "v": "mohammadzama111 (Instagram + Threads), separated from Meta account 1. Adding Facebook to it is pending from your phone."
+    },
+    {
+     "t": "Separate",
+     "v": "official_zama_786 is already separate (different email/number). The mohammadzama922009 email is attached to another account, so it cannot be added there."
+    },
+    {
+     "t": "Zama Designs",
+     "v": "Instagram @zamadesigns.studio was disabled. You need to make a new account from your phone."
+    }
+   ],
+   "links": [
+    {
+     "label": "Instagram @ahkamseekho",
+     "href": "https://instagram.com/ahkamseekho"
+    },
+    {
+     "label": "X",
+     "href": "https://x.com/mohammadzama111"
+    },
+    {
+     "label": "Bio site",
+     "href": "https://mohammadzama111.github.io/"
+    }
+   ]
+  },
+  {
+   "slug": "moral-reels",
+   "name": "Moral story reels",
+   "cat": "Content",
+   "icon": "film",
+   "blurb": "AI cartoon moral story reels with a Hindi voice.",
+   "status": "paused",
+   "statusLabel": "Paused",
+   "note": "Paused on your word.",
+   "pct": null,
+   "start": "13 Nov 2026 (first mention)",
+   "eta": "When you say",
+   "recent": [
+    {
+     "t": "Page",
+     "v": "Instagram @themoralstory_ai (your ID). Now in Meta account 1."
+    },
+    {
+     "t": "Reels made",
+     "v": "'Chiku the Squirrel and the Small Seeds' (v5 final) and 'The Mouse's Kindness, the Elephant's Promise' (v2, more realistic voice). Caption and two covers were also given. Not known whether they were..."
+    },
+    {
+     "t": "Rule",
+     "v": "Needs a new original story, not a retelling of an old one. Stories with human characters are also needed. Reel in the same format as the page."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "python-reels",
+   "name": "Python reels",
+   "cat": "Content",
+   "icon": "code",
+   "blurb": "Python typography reels, without faces.",
+   "status": "paused",
+   "statusLabel": "Paused",
+   "note": "Paused on your word.",
+   "pct": null,
+   "start": "12 Nov 2026 (first mention)",
+   "eta": "When you say",
+   "recent": [
+    {
+     "t": "Made",
+     "v": "Lesson 1 intro, Lesson 2 Your First Code (print), Lesson 3 Variables."
+    },
+    {
+     "t": "Next",
+     "v": "Lesson 4 Data Types. On 13 Nov you paused it for another day."
+    },
+    {
+     "t": "Style",
+     "v": "16:9, pale yellow, bold caps, topic stickers. You give a TITLE and SCRIPT, or only a topic and I write the script. You already have the master prompt."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "padhai",
+   "name": "Padhai (Class 10 Math)",
+   "cat": "Content",
+   "icon": "cap",
+   "blurb": "Hindi medium Math. Important board chapters and questions.",
+   "status": "paused",
+   "statusLabel": "Paused",
+   "note": "Class 10 Math (UP Board). When you say.",
+   "pct": null,
+   "start": "8 Nov 2026 (first mention)",
+   "eta": "When you say",
+   "recent": [
+    {
+     "t": "Done",
+     "v": "All 15 chapters and one revision round."
+    },
+    {
+     "t": "Next",
+     "v": "Revision series, after Linear Equations."
+    },
+    {
+     "t": "Format",
+     "v": "PDF and diagrams when you ask."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "github-apps",
+   "name": "GitHub apps",
+   "cat": "Content",
+   "icon": "code",
+   "blurb": "Free Android apps every day. Download links from the official release.",
+   "status": "live",
+   "statusLabel": "Running daily",
+   "note": "Daily search for free GitHub apps and bots.",
+   "pct": null,
+   "start": "27 Nov 2026 (first mention)",
+   "eta": "No end date (daily search)",
+   "recent": [
+    {
+     "t": "Work",
+     "v": "Find free Android apps, with a direct download link."
+    },
+    {
+     "t": "Install test",
+     "v": "These links have not been install-tested. They are from the official release page."
+    },
+    {
+     "t": "Rule",
+     "v": "Free only. No trial or paid-key apps."
+    }
+   ],
+   "links": [
+    {
+     "label": "Full recap (all GitHub apps)",
+     "href": "https://files.instinct.com/1pbgs5vlvd7n-tumhari-saari-khoj-aur-kaam-ki"
+    },
+    {
+     "label": "PocketPal AI",
+     "href": "https://github.com/a-ghorbani/pocketpal-ai/releases/download/v1.24.0/app-prod-release.apk"
+    },
+    {
+     "label": "YTDLnis",
+     "href": "https://github.com/deniscerri/ytdlnis/releases/download/v1.9.1.1/YTDLnis-1.9.1.1-arm64-v8a-release-github.apk"
+    },
+    {
+     "label": "NewPipe",
+     "href": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk"
+    },
+    {
+     "label": "Markor",
+     "href": "https://github.com/gsantner/markor/releases/download/v2026.10.0/net.gsantner.markor-v164-2026.10.0-flavorDefault-release.apk"
+    },
+    {
+     "label": "AndroidHarness",
+     "href": "https://github.com/Sanuu7/AndroidHarness/releases/download/v4.1-release/app-release.apk"
+    }
+   ]
+  },
+  {
+   "slug": "ai-bots",
+   "name": "WhatsApp AI bots",
+   "cat": "Apps and AI",
+   "icon": "chat",
+   "blurb": "Free bots that work in India, with privacy notes.",
+   "status": "idea",
+   "statusLabel": "Waiting",
+   "note": "3 new options found, your decision is needed.",
+   "pct": null,
+   "start": "",
+   "eta": "When you choose",
+   "recent": [
+    {
+     "t": "Current work",
+     "v": "Free bots that work in India. Not recommended without reading the privacy policy."
+    },
+    {
+     "t": "Tab AI",
+     "v": "On the waitlist. Activation has not come yet."
+    },
+    {
+     "t": "HYV",
+     "v": "The official way is by invitation only. Not known yet if it is free or works in India."
+    }
+   ],
+   "links": [
+    {
+     "label": "Donna chat (reminders)",
+     "href": "https://wa.me/916376534070"
+    },
+    {
+     "label": "Donna privacy policy",
+     "href": "https://remindmedonna.com/privacy"
+    },
+    {
+     "label": "AI Study Guru (studies)",
+     "href": "https://www.aistudyguru.in/join"
+    },
+    {
+     "label": "AI Study Guru privacy policy",
+     "href": "https://www.aistudyguru.in/privacy-policy"
+    },
+    {
+     "label": "Zo chat (general assistant)",
+     "href": "https://wa.me/919972775080"
+    },
+    {
+     "label": "Zo privacy policy",
+     "href": "https://askzo.ai/privacy"
+    }
+   ]
+  },
+  {
+   "slug": "bio-site",
+   "name": "Bio website",
+   "cat": "Websites",
+   "icon": "user",
+   "blurb": "Your public bio and search presence page, on GitHub Pages.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Upgrade of all works' details and a professional look is in progress. It goes live only after a screenshot.",
+   "pct": null,
+   "start": "27 Nov 2026",
+   "eta": "New design: 5 Dec 2026 (estimate)",
+   "recent": [
+    {
+     "t": "Visitor tracking (6 Dec)",
+     "v": "Visitor tracking is being added to the bio website, as part of tracking on all sites (library, cafe, bio, game)."
+    },
+    {
+     "t": "Live",
+     "v": "The bio page is live on GitHub Pages (27 Nov 2026). Only Jalalpur, Ambedkar Nagar is written publicly."
+    },
+    {
+     "t": "Search",
+     "v": "Google indexing was requested, Search Console verified. Not in search results yet, no guarantee."
+    }
+   ],
+   "links": [
+    {
+     "label": "Bio site",
+     "href": "https://mohammadzama111.github.io/"
+    },
+    {
+     "label": "X profile",
+     "href": "https://x.com/mohammadzama111"
+    }
+   ],
+   "check": {
+    "ok": true,
+    "code": 200,
+    "ms": 104,
+    "at": "2026-12-08T04:59:51.518Z"
+   }
+  },
+  {
+   "slug": "jarvis",
+   "name": "Jarvis",
+   "cat": "Apps and AI",
+   "icon": "mic",
+   "blurb": "An Android app that controls the phone by voice.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Live (user, 8 Dec).",
+   "pct": null,
+   "start": "27 Nov 2026 (first mention)",
+   "eta": "When you say",
+   "recent": [
+    {
+     "t": "What it is",
+     "v": "Online and offline assistant: realistic voice, answers any question, controls the phone by voice (messages, YouTube, apps, reels scrolling). Hindi, English, Roman Hindi. Hacking-style UI."
+    },
+    {
+     "t": "Situation",
+     "v": "A first test APK was made, install failed. You paused it on 27 Nov, the master prompt .txt has been given."
+    },
+    {
+     "t": "4 Dec",
+     "v": "Restarting was discussed, then you kept Zama Assistant, Jarvis and restaurant payment all OFF. No work right now."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "security-watcher",
+   "name": "Security watcher",
+   "cat": "Apps and AI",
+   "icon": "shield",
+   "blurb": "A bot that watches all your websites.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "First scan was at 2:53 on 4 Dec. A report every morning.",
+   "pct": null,
+   "start": "4 Dec 2026",
+   "eta": "",
+   "recent": [
+    {
+     "t": "First scan",
+     "v": "On 4 Dec 2026: your 7 sites are running, no danger or exposed private file found."
+    },
+    {
+     "t": "What it does",
+     "v": "Checks every 3 hours: site up or down, SSL, exposed private files, weak spots, new or odd changes, signs of hack attempts. Gmail alert only for real dangers."
+    },
+    {
+     "t": "Small gaps",
+     "v": "Most sites lack some extra security settings, not a danger. I can add them with permission."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "backups",
+   "name": "Backups",
+   "cat": "Safety",
+   "icon": "archive",
+   "blurb": "Each site's code and important files kept safe in two places.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Two copies: GitHub and Drive. Some things are still pending, written on the backups page.",
+   "pct": null,
+   "start": "4 Dec 2026",
+   "eta": "Next refresh: 11 Dec 2026 (estimate, every week)",
+   "recent": [
+    {
+     "t": "Double backup system (from 6 Dec)",
+     "v": "From today backups run as a double system: Google Drive plus an Instinct ledger. The Drive and GitHub copies of the hub continue as before."
+    },
+    {
+     "t": "Copy 1: GitHub (private)",
+     "v": "zama-backups repo: sites' code, Street Empire/Zama City APK and assets, GDD PDF, Ahkam Seekho scripts + video source, 9 Zama Designs graphics. Only on your account."
+    },
+    {
+     "t": "Copy 2: Google Drive",
+     "v": "Folder Zama Backups (mohammadzama000@gmail.com): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) and Zama Designs. The folder is not shared."
+    }
+   ],
+   "links": [
+    {
+     "label": "GitHub (private)",
+     "href": "https://github.com/mohammadzama111/zama-backups"
+    },
+    {
+     "label": "Drive folder",
+     "href": "https://drive.google.com/drive/folders/1-M3Ja-EpCNPlTU52AWySCNyMgX75wxiU"
+    }
+   ]
+  },
+  {
+   "slug": "reel-maker-studio",
+   "name": "Reel Maker Studio",
+   "cat": "Archive",
+   "icon": "film",
+   "blurb": "The earlier reel-making website. Deleted on 14 Nov 2026.",
+   "status": "closed",
+   "statusLabel": "Closed",
+   "note": "You deleted it on 14 Nov. Not wanted back.",
+   "pct": null,
+   "start": "Nov 2026",
+   "eta": "",
+   "recent": [
+    {
+     "t": "What it was",
+     "v": "Typography reel from a script, AI script writer, hooks, text to voice, poster, admin panel and Request Box. reelmakerstudio.vercel.app was live."
+    },
+    {
+     "t": "Delete",
+     "v": "On 14 Nov 2026 you had it permanently deleted from Vercel. A code backup was kept, not live."
+    },
+    {
+     "t": "Pending",
+     "v": "Its database is still on Supabase (project INACTIVE, paused). Public access to two tables was closed. There was an image generation problem."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "work-hub",
+   "name": "Work Hub",
+   "cat": "Websites",
+   "icon": "grid",
+   "blurb": "This private hub. Every work's code, details and backup is here.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "This page. New look with colour, progress and time.",
+   "pct": null,
+   "start": "2 Dec 2026",
+   "eta": "4 Dec 2026 (today)",
+   "recent": [
+    {
+     "t": "Daily improvement rule (6 Dec)",
+     "v": "New rule: every site gets one improvement each day. Every new detail of every website and work item is logged in this hub."
+    },
+    {
+     "t": "Full inventory",
+     "v": "On 4 Dec 2026 pages for all works were added: Street Empire, AI Gateway, Security watcher, Backups, Instagram system, Moral reels, Python reels, Reel Maker Studio, Jarvis. A full report every..."
+    }
+   ],
+   "links": [
+    {
+     "label": "Work Hub",
+     "href": "https://zama-work-hub.vercel.app"
+    }
+   ]
+  }
+ ]
+}

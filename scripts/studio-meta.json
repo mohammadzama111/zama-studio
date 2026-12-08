@@ -1,0 +1,127 @@
+{
+ "zama-city": {
+  "cat": "Games",
+  "icon": "gamepad",
+  "name": "Zama City",
+  "ping": "https://zamacity.vercel.app/"
+ },
+ "street-empire": {
+  "cat": "Games",
+  "icon": "car",
+  "name": "Street Empire"
+ },
+ "assistant": {
+  "cat": "Apps and AI",
+  "icon": "bot",
+  "name": "Zama Assistant",
+  "ping": "https://zama-assistant.vercel.app",
+  "status": "paused",
+  "statusLabel": "Paused",
+  "statusNote": "Paused by the user (8 Dec)."
+ },
+ "ai-gateway": {
+  "cat": "Apps and AI",
+  "icon": "chip",
+  "name": "AI Gateway"
+ },
+ "jarvis": {
+  "cat": "Apps and AI",
+  "icon": "mic",
+  "name": "Jarvis",
+  "status": "live",
+  "statusLabel": "Live",
+  "statusNote": "Live (user, 8 Dec)."
+ },
+ "ai-bots": {
+  "cat": "Apps and AI",
+  "icon": "chat",
+  "name": "WhatsApp AI bots"
+ },
+ "security-watcher": {
+  "cat": "Apps and AI",
+  "icon": "shield",
+  "name": "Security watcher"
+ },
+ "library": {
+  "cat": "Websites",
+  "icon": "book",
+  "name": "Shia Books",
+  "ping": "https://zama-shia-book-library.vercel.app/",
+  "statusNote": "509 live books (7 Dec, 10:00 PM IST). A daily auto-ingest adds up to 5 classical books a day. 67 items wait for your review. Site17 upgrade is built but not live."
+ },
+ "restaurant": {
+  "cat": "Websites",
+  "icon": "utensils",
+  "name": "Royal Cafe",
+  "ping": "https://the-spice-table-theta.vercel.app"
+ },
+ "bio-site": {
+  "cat": "Websites",
+  "icon": "user",
+  "name": "Bio website",
+  "ping": "https://mohammadzama111.github.io/"
+ },
+ "work-hub": {
+  "cat": "Websites",
+  "icon": "grid",
+  "name": "Work Hub",
+  "status": "live",
+  "statusLabel": "Live"
+ },
+ "ahkam-seekho": {
+  "cat": "Content",
+  "icon": "moon",
+  "name": "Ahkam Seekho",
+  "status": "live",
+  "statusLabel": "Running daily"
+ },
+ "reels": {
+  "cat": "Content",
+  "icon": "film",
+  "name": "Reels"
+ },
+ "instagram-system": {
+  "cat": "Content",
+  "icon": "camera",
+  "name": "Instagram system",
+  "status": "live",
+  "statusLabel": "Running"
+ },
+ "moral-reels": {
+  "cat": "Content",
+  "icon": "film",
+  "name": "Moral story reels"
+ },
+ "python-reels": {
+  "cat": "Content",
+  "icon": "code",
+  "name": "Python reels"
+ },
+ "padhai": {
+  "cat": "Content",
+  "icon": "cap",
+  "name": "Padhai (Class 10 Math)"
+ },
+ "github-apps": {
+  "cat": "Content",
+  "icon": "code",
+  "name": "GitHub apps",
+  "status": "live",
+  "statusLabel": "Running daily"
+ },
+ "zama-designs": {
+  "cat": "Business",
+  "icon": "brush",
+  "name": "Zama Designs"
+ },
+ "backups": {
+  "cat": "Safety",
+  "icon": "archive",
+  "name": "Backups"
+ },
+ "reel-maker-studio": {
+  "cat": "Archive",
+  "icon": "film",
+  "name": "Reel Maker Studio"
+ }
+}
