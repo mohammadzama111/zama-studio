@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-08T15:48:53.501Z",
- "hubUpdated": "4 Dec 2026",
+ "generatedAt": "2026-12-09T17:09:14.211Z",
+ "hubUpdated": "9 Dec 2026",
  "today": {
-  "date": "7 Dec 2026",
-  "text": "Library reached 509 books (as of 10:00 PM IST). A daily auto-ingest job now adds up to 5 classical books a day (first run 8 Dec 08:47 IST); 67 items wait for the user's review. Royal Cafe got a PDF bill, owner daily earnings and a today's special banner. This hub got progress bars and this daily line. Site17 for the library is built but not live yet."
+  "date": "9 Dec 2026",
+  "text": "Library: 990 books (788 at the start of the day), a new Science category with 21 books, site18 live on both Vercel and EdgeOne (byte-identical), the free-OCR track tested and closed (search stays on existing text layers), and the Telegram read-only route working again. All 4 OCR pilots and the first production run succeeded."
  },
  "works": [
   {
@@ -53,8 +53,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 90,
-    "at": "2026-12-08T15:48:53.593Z"
+    "ms": 186,
+    "at": "2026-12-09T17:09:14.397Z"
    }
   },
   {
@@ -141,8 +141,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 138,
-    "at": "2026-12-08T15:48:53.731Z"
+    "ms": 100,
+    "at": "2026-12-09T17:09:14.497Z"
    }
   },
   {
@@ -192,16 +192,16 @@
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "Daily auto-ingest (7 Dec, live)",
-     "v": "A private GitHub repo (husaini-library-ingest) runs every day at 08:47 IST. It takes classical Shia books from the Internet Archive, max 5 a day, with a duplicate check and an allow-list. Modern or..."
+     "t": "Library count (9 Dec, 9:00 PM)",
+     "v": "1119 books live - the 1000 mark was crossed today (source: library section agent via Main, 9 Dec 9:00 PM IST). The day went 788, 883, 921, 964, 990, 1014, 1025, 1032, 1037, 1058, 1082, 1119: maablib..."
     },
     {
-     "t": "Review queue and held books (7 Dec, pending user decision)",
-     "v": "67 items wait in the review queue for the user's decision. Held: Tareekh-e-Islam (Kirpalvi), Tazkira Fatima Zehra, Sawaneh Muslim bin Aqeel. Site17 is still waiting to be deployed. Source: library..."
+     "t": "Science category (9 Dec, new)",
+     "v": "A new Science category with 21 books: pre-1975 Urdu science from archive.org (1963-1970 series, Allama Rasheed Turabi's Islam-o-Science Takween 1940 and Tibb-e-Masoomeen 1970, Hamara Aasman 1927,..."
     },
     {
-     "t": "Site17 upgrade (7 Dec, built, NOT live)",
-     "v": "Site17 is built and tested locally but not deployed. It adds: Darsi level chips, a weekly 'new' shelf, a sepia reader theme, notes, a related-books list and in-book search. Pending: one Google phone..."
+     "t": "Domain not registered yet (9 Dec)",
+     "v": "husainilibrary.com is not registered yet. It turned out the Northwest account was never actually created, so the earlier order attempts never went through. A fresh signup will be retried tomorrow..."
     }
    ],
    "links": [
@@ -221,8 +221,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 85,
-    "at": "2026-12-08T15:48:53.816Z"
+    "ms": 94,
+    "at": "2026-12-09T17:09:14.591Z"
    }
   },
   {
@@ -260,8 +260,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 114,
-    "at": "2026-12-08T15:48:53.930Z"
+    "ms": 90,
+    "at": "2026-12-09T17:09:14.681Z"
    }
   },
   {
@@ -607,16 +607,16 @@
    "eta": "New design: 5 Dec 2026 (estimate)",
    "recent": [
     {
+     "t": "Zama Studio card (8 Dec, live)",
+     "v": "A Zama Studio card was added as the last work on the bio site, linking to zama-studio.vercel.app. Commit 3d398ac, live after the Pages build, 9:22 PM IST."
+    },
+    {
      "t": "Visitor tracking (6 Dec)",
      "v": "Visitor tracking is being added to the bio website, as part of tracking on all sites (library, cafe, bio, game)."
     },
     {
      "t": "Live",
      "v": "The bio page is live on GitHub Pages (27 Nov 2026). Only Jalalpur, Ambedkar Nagar is written publicly."
-    },
-    {
-     "t": "Search",
-     "v": "Google indexing was requested, Search Console verified. Not in search results yet, no guarantee."
     }
    ],
    "links": [
@@ -632,8 +632,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 84,
-    "at": "2026-12-08T15:48:54.014Z"
+    "ms": 158,
+    "at": "2026-12-09T17:09:14.840Z"
    }
   },
   {
@@ -715,7 +715,7 @@
     },
     {
      "t": "Copy 2: Google Drive",
-     "v": "Folder Zama Backups ([email hidden]): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) and Zama Designs. The folder is not shared."
+     "v": "Folder Zama Backups ([owner email hidden]): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) and Zama Designs. The folder is not shared."
     }
    ],
    "links": []
@@ -761,6 +761,10 @@
    "start": "2 Dec 2026",
    "eta": "4 Dec 2026 (today)",
    "recent": [
+    {
+     "t": "GitHub repos for all works (8 Dec, started)",
+     "v": "The user asked at 9:23 PM that every work shown on Zama Studio gets its code in a GitHub repo. Plan approved: private by default, public only for Studio and the bio site. Work Hub and the Shia Books..."
+    },
     {
      "t": "Daily improvement rule (6 Dec)",
      "v": "New rule: every site gets one improvement each day. Every new detail of every website and work item is logged in this hub."
