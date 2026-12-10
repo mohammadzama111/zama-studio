@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T17:09:14.211Z",
+ "generatedAt": "2026-12-10T18:41:35.454Z",
  "hubUpdated": "9 Dec 2026",
  "today": {
   "date": "9 Dec 2026",
@@ -53,8 +53,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 186,
-    "at": "2026-12-09T17:09:14.397Z"
+    "ms": 95,
+    "at": "2026-12-10T18:41:35.550Z"
    }
   },
   {
@@ -141,8 +141,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 100,
-    "at": "2026-12-09T17:09:14.497Z"
+    "ms": 240,
+    "at": "2026-12-10T18:41:35.790Z"
    }
   },
   {
@@ -192,16 +192,16 @@
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "Library count (9 Dec, 9:00 PM)",
-     "v": "1119 books live - the 1000 mark was crossed today (source: library section agent via Main, 9 Dec 9:00 PM IST). The day went 788, 883, 921, 964, 990, 1014, 1025, 1032, 1037, 1058, 1082, 1119: maablib..."
+     "t": "Library count (10 Dec, 8:11 PM)",
+     "v": "The library now has 1219 books (from the 10 Dec 8:11 PM report). Batch 40 added +6: Ahl-e-Bait (Hakim Maqbool Ahmad, 1927, Tareekh), Haqiqat Mazhab Shia Imamia (risala, 1893, Aqaid), Report..."
     },
     {
-     "t": "Science category (9 Dec, new)",
-     "v": "A new Science category with 21 books: pre-1975 Urdu science from archive.org (1963-1970 series, Allama Rasheed Turabi's Islam-o-Science Takween 1940 and Tibb-e-Masoomeen 1970, Hamara Aasman 1927,..."
+     "t": "site34 live on both hosts (10 Dec, 8:11 PM)",
+     "v": "Batch 40 is live as site34, md5 match on both hosts for books.html, index.html, version.txt and sitemap.xml. version.txt: \"site[number hidden]T14:37:25Z df110157330b\". The sitemap lists 1232 URLs...."
     },
     {
-     "t": "Domain not registered yet (9 Dec)",
-     "v": "husainilibrary.com is not registered yet. It turned out the Northwest account was never actually created, so the earlier order attempts never went through. A fresh signup will be retried tomorrow..."
+     "t": "Library count (10 Dec, 7:10 PM)",
+     "v": "The library now has 1213 books (from the 10 Dec 7:10 PM report). Batch 39 added +6: Abaqat al-Anwar (jild 2, 1878, Aqaid), Abaqat al-Anwar (jild 5, 1882, Aqaid), Usul al-Shariah fi Aqaid al-Shia..."
     }
    ],
    "links": [
@@ -221,8 +221,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 94,
-    "at": "2026-12-09T17:09:14.591Z"
+    "ms": 76,
+    "at": "2026-12-10T18:41:35.866Z"
    }
   },
   {
@@ -260,8 +260,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 90,
-    "at": "2026-12-09T17:09:14.681Z"
+    "ms": 73,
+    "at": "2026-12-10T18:41:35.939Z"
    }
   },
   {
@@ -632,8 +632,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 158,
-    "at": "2026-12-09T17:09:14.840Z"
+    "ms": 249,
+    "at": "2026-12-10T18:41:36.188Z"
    }
   },
   {
