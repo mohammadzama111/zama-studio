@@ -267,7 +267,7 @@
    "tag": "Zama Assistant",
    "name": "Zama Assistant",
    "blurb": "Your own AI assistant: website, chat agent and Android app. Runs on free tools.",
-   "badge": "Live, upgrade mostly done (4 Dec)",
+   "badge": "Paused",
    "linksTitle": "Links to open",
    "state": [
     {
@@ -376,13 +376,13 @@
     ]
    },
    "st": {
-    "k": "progress",
-    "label": "Live, parts pending",
+    "k": "paused",
+    "label": "Paused (user, 8 Dec)",
     "start": "16 Nov 2026 (first mention)",
     "end": "",
     "eta": "Not set (YouTube drafts, Google login test, end-to-end test left)",
     "pct": 80,
-    "note": "Live: gateway, chat agent, PDF/DOC buttons, APK. Pending: YouTube drafts, Google login in the APK (untested), end-to-end test. 80% is an estimate."
+    "note": "Marked paused by the user on 8 Dec. Earlier: live with parts pending."
    }
   },
   {
@@ -478,9 +478,165 @@
    "tag": "Library",
    "name": "Shia Books library",
    "blurb": "A free book house. Anyone can read and download. Upload needs a login.",
-   "badge": "Live, new upgrade (4 Dec)",
+   "badge": "Live, 1,235 books (11 Dec)",
    "linksTitle": "Links",
    "state": [
+    {
+     "label": "APK check (11 Dec, 11:08 AM)",
+     "value": "The app page is live at /app.html, but the file behind its download button, /husaini-library.apk, returns 404 on both hosts right now (EdgeOne canonical and the Vercel mirror). So the download link does not work yet. Checked from outside and reported."
+    },
+    {
+     "label": "Shipped today, site41 to site55 (11 Dec)",
+     "value": "Android app card on the home page plus /app.html and /husaini-library.apk (697,941 bytes, sha256 verified, Android 5.0+); reader first page 7.4s to 3.3s; Next/Previous counter bug fixed; bookmark and continue-reading fixed; home page fetches the catalogue once instead of twice, first book ~0.64s; static-page dark mode; shared and wrong covers fixed; correct cover and og:image on static book pages; footer link moved from Vercel to EdgeOne; sideways scroll fixed on books and category pages; backup files no longer published (404); full guest upload to admin approve flow working, admin upload straight to approved; 60 underscore titles cleaned. No test data remains: 0 rows, 0 files, approved 1,241, pending 0, rejected 0."
+    },
+    {
+     "label": "Categories (11 Dec, sum 1,235)",
+     "value": "Tareekh 597, Aqaid 229, Fiqh 89, Akhlaq 74, Tafseer/Quran 68, Dua/Ziyarat 66, Darsi 53, Science 29, Ahkam 14, Arabic 10, Urdu 6."
+    },
+    {
+     "label": "Catalogue (11 Dec, 11:06 AM)",
+     "value": "1,241 rows in Supabase, 1,235 visible on the site. Six titles are held back from listing, detail pages, sitemap and in-app search on purpose. Sitemap has 1,249 URLs."
+    },
+    {
+     "label": "Host versions (11 Dec, 11:06 AM)",
+     "value": "EdgeOne site55 is canonical; Vercel is parked at site37 on purpose (no token, not git-linked) - a decision, not a blocker."
+    },
+    {
+     "label": "Still open (11 Dec)",
+     "value": "The six held titles stay held until their document dates can be checked; their PDFs are still directly downloadable from the public Hugging Face dataset even though they are unlisted."
+    },
+    {
+     "label": "Library count (10 Dec, 9:10 PM)",
+     "value": "The library now has 1225 books (from the 10 Dec 9:10 PM report). Batch 41 added +6: Khilafat o Imamat jild 3 (Aqaid), Khilafat o Imamat jild 5 (Aqaid), Marsiya-ha-e-Dabeer jild 2 (Dua/Ziyarat), Bazm-e-Matam (Mir Anees, Dua/Ziyarat), Irfan-e-Safi (musaddas on the Chaudah Masoomeen, Dua/Ziyarat), Majmua Marsiya Mir Zameer jild 1 (Dua/Ziyarat). All from archive.org, all pre-1975. The Khilafat o Imamat set is now fully live. Dated Tafseer and Tareekh titles from maablib are finished; the rest is mostly marsiya/poetry and held polemic titles. Undated titles need the user's rights decision. Today so far: +7 in the morning, +3 Science at 11:07 AM, +5 at midday, +6 by 1:08 PM, +6 by 2:09 PM, +5 by 2:15 PM, +6 by 3:07 PM, +6 by 4:07 PM, +6 by 5:08 PM, +5 by 6:14 PM, +6 by 7:10 PM, +6 by 8:11 PM and +6 by 9:10 PM. 9 Dec closed at 1152 books, the 1000 mark having been crossed that day."
+    },
+    {
+     "label": "site35 live on both hosts (10 Dec, 9:10 PM)",
+     "value": "Batch 41 is live as site35 on both hosts. version.txt: \"site35 2026-12-10T15:36:31Z 164c4330f1c8\". The sitemap lists 1238 URLs."
+    },
+    {
+     "label": "Library count (10 Dec, 8:11 PM)",
+     "value": "The library now has 1219 books (from the 10 Dec 8:11 PM report). Batch 40 added +6: Ahl-e-Bait (Hakim Maqbool Ahmad, 1927, Tareekh), Haqiqat Mazhab Shia Imamia (risala, 1893, Aqaid), Report Committee Intizamia, Ijlas Panjam All India Shia Conference (1911, Tareekh), Ansar Husain Number (hissa 1, 1960, Tareekh), Qasaaid Aziz wa Sahifa Wilayat (1936, Duas/Ziyarat), Masnavi Mir Anees (majmua kalam, marsiya, salaam, 1871, Duas/Ziyarat). All from archive.org, all pre-1975. Today so far: +7 in the morning, +3 Science at 11:07 AM, +5 at midday, +6 by 1:08 PM, +6 by 2:09 PM, +5 by 2:15 PM, +6 by 3:07 PM, +6 by 4:07 PM, +6 by 5:08 PM, +5 by 6:14 PM, +6 by 7:10 PM and +6 by 8:11 PM. 9 Dec closed at 1152 books, the 1000 mark having been crossed that day."
+    },
+    {
+     "label": "site34 live on both hosts (10 Dec, 8:11 PM)",
+     "value": "Batch 40 is live as site34, md5 match on both hosts for books.html, index.html, version.txt and sitemap.xml. version.txt: \"site34 2026-12-10T14:37:25Z df110157330b\". The sitemap lists 1232 URLs. Alerts: 0."
+    },
+    {
+     "label": "Library count (10 Dec, 7:10 PM)",
+     "value": "The library now has 1213 books (from the 10 Dec 7:10 PM report). Batch 39 added +6: Abaqat al-Anwar (jild 2, 1878, Aqaid), Abaqat al-Anwar (jild 5, 1882, Aqaid), Usul al-Shariah fi Aqaid al-Shia (1966, Aqaid), Maatain fi Maqtal al-Husain (jild 2, hissa 1, 1904, Tareekh), Tareekh Masoomi (Sindhi, 1953, Tareekh), Marsiya Nafees aur Islah-e-Anees (1954, Dua/Ziyarat). All from archive.org, all pre-1975. Today so far: +7 in the morning, +3 Science at 11:07 AM, +5 at midday, +6 by 1:08 PM, +6 by 2:09 PM, +5 by 2:15 PM, +6 by 3:07 PM, +6 by 4:07 PM, +6 by 5:08 PM, +5 by 6:14 PM and +6 by 7:10 PM. 9 Dec closed at 1152 books, the 1000 mark having been crossed that day."
+    },
+    {
+     "label": "site33 live on both hosts (10 Dec, 7:10 PM)",
+     "value": "Batch 39 is live as site33, md5 match on both hosts. version.txt: \"site33 2026-12-10T13:36:31Z 81fefb6971cf\". The sitemap lists 1226 URLs. Alerts: 0."
+    },
+    {
+     "label": "Library count (10 Dec, 6:14 PM)",
+     "value": "1207 books live (source: library worker via Main, 10 Dec 6:14 PM report). Batch 38 added +5: Nujum al-Sama (ulama-e-Imamiya tazkira, jild 1, 1883, Tareekh), Noorani Darbar (Najaf ki tareekh, 1955, Tareekh), Isbat-e-Imamat (1970, Aqaid), Hazrat Sakina (risala, 1927, Tareekh), Tazkira Zakireen Hyderabad Deccan (1941, Tareekh). All from archive.org, all pre-1975. Today so far: +7 in the morning, +3 Science at 11:07 AM, +5 at midday, +6 by 1:08 PM, +6 by 2:09 PM, +5 by 2:15 PM, +6 by 3:07 PM, +6 by 4:07 PM, +6 by 5:08 PM and +5 by 6:14 PM. 9 Dec closed at 1152 books, the 1000 mark having been crossed that day."
+    },
+    {
+     "label": "site23 live on both hosts (10 Dec)",
+     "value": "Site23 is live on both hosts and byte-identical (version 2026-12-10T05:03:43Z); the sitemap lists 1172 URLs. New on this version: a YouTube strip under the header, full width, light green, clickable, opening @ahkamseekho in a new tab. Text: \"Daily ahkam videos - YouTube: @ahkamseekho\". On a 390px phone it is one line (14px, 72px tall); on desktop 16px and 56px tall."
+    },
+    {
+     "label": "site24 live on both hosts (10 Dec)",
+     "value": "Site24 is live on both hosts; the sitemap lists 1175 URLs. The YouTube strip under the header (\"Daily ahkam videos - YouTube: @ahkamseekho\", opening in a new tab) carries over from site23."
+    },
+    {
+     "label": "site25 live on both hosts (10 Dec)",
+     "value": "Site25 is live on both hosts. version.txt reads the same on both: \"site25 2026-12-10T06:39:06Z 6d2079171d84\". The sitemap lists 1180 URLs and the deploy guard passed."
+    },
+    {
+     "label": "site26 live on both hosts (10 Dec, 1 PM)",
+     "value": "Site26 is live on both hosts. version.txt reads the same on both: \"site26 2026-12-10T07:35:39Z e319383121ac\". The sitemap lists 1186 URLs and the deploy guard passed."
+    },
+    {
+     "label": "site27 live on both hosts (10 Dec, 2 PM)",
+     "value": "Batch 33 is live on both hosts as site27. version.txt reads the same on both: \"site27 2026-12-10T08:35:10Z a3bd575bab5c\". The sitemap lists 1192 URLs and the deploy guard passed."
+    },
+    {
+     "label": "site28 live on both hosts (10 Dec, 2:15 PM)",
+     "value": "Batch 34 is live as site28, byte-identical on both hosts. version.txt: \"site28 2026-12-10T08:41:28Z 576ac161e9ed\". The deploy guard passed. The first EdgeOne attempt stopped halfway, so it was deployed again and verified - site28 is the final version."
+    },
+    {
+     "label": "site29 live on both hosts (10 Dec, 3 PM)",
+     "value": "Batch 35 is live as site29 on both hosts, verified with matching md5. version.txt: \"site29 2026-12-10T09:34:22Z c6890c9a0e55\". The sitemap lists 1203 URLs and the deploy guard passed."
+    },
+    {
+     "label": "site30 live on both hosts (10 Dec, 4 PM)",
+     "value": "Batch 36 is live as site30 on both hosts. version.txt: \"site30 2026-12-10T10:34:27Z 3527c6dddda5\". The sitemap lists 1209 URLs."
+    },
+    {
+     "label": "site31 live on both hosts (10 Dec, 5 PM)",
+     "value": "Batch 37 is live as site31 on both hosts and verified: version, sitemap, books and index md5 all match. version.txt: \"site31 2026-12-10T11:35:27Z 285bda1e353c\", sitemap 1215 URLs on both."
+    },
+    {
+     "label": "site32 live on both hosts (10 Dec, 6 PM)",
+     "value": "Batch 38 is live as site32, byte-identical on both hosts. version.txt: \"site32 2026-12-10T12:36:34Z c1f51e925ebd\". The sitemap lists 1220 URLs."
+    },
+    {
+     "label": "Upload policy change (10 Dec)",
+     "value": "The books table INSERT policy now requires uploader_id = auth.uid() even for an admin. Today's 5 books were first inserted with the admin id and then had uploader_id set to null (uploaded_by shows \"husaini_library\"), so on the site they look like the other books. RLS was not loosened."
+    },
+    {
+     "label": "Skipped and held (10 Dec)",
+     "value": "6 items were already live, so they were skipped as duplicates. 5 Urdu translations of a Christian Injeel commentary (tafseer) were rejected. \"Do Sunni Haseena\" (a Sunni-Shia debate book, about muta) is HELD. The Vercel tokens for site22, site25 and site26 were all deleted and checked - nothing pending there, and both library browser leases were released; the site27 token was also deleted and checked, its config-h lease released, so only the game agent's config-a lease is alive. After batch 35 all its tokens were deleted and its leases released too."
+    },
+    {
+     "label": "Library count (9 Dec, 11:58 PM)",
+     "value": "1152 books live - the 1000 mark was crossed today (source: library section agent via Main, 9 Dec 11:58 PM IST). The day went 788, 883, 921, 964, 990, 1014, 1025, 1032, 1037, 1058, 1082, 1119, 1147, 1149, 1152: maablib batches 12-27 (Tareekh, 1844-1950, all pre-1975), a new Science category, Barzakh Ka Safar Namah (user-requested, Aqaid) and 2 false-positive releases. Batch 22 (+7) is Tareekh/Ahlebait: Abu Dhar Ghaffari, Salman Muhammadi, Al-Ali, Maria Qibtiya, Gulduasta Sidq, Deen Ast Husain and more. Batch 23 (+5) is old maablib books from archive.org (the archive.org vein is now running): Qatilan-e-Husain ki giraftari 1968, Risala Taqiya 1921, Marasi Anees jild 4 1959, Maqtal ul Husain 1963 (Uqba bin Saman), Safar Nama Iraq 1972 (zaireen). Skipped from this batch: Saboot-e-Khilafat (Sunni) and one non-religious title. Batch 24 (+21) is from the archive.org maablib mirror (all 1975 or older): a Karbala series (8), Majlis-e-Aza, Seerat Imam Baqir/Kazim/Taqi/Raza, Syeda Alam (Fatima s.a.), Qasas ul Anbiya, Ahlebait ki Namaz and more. A vein of 602 new titles was found, 172 clean candidates - batches will continue. Batch 25 (+24) went live at 8:00 PM, and batch 26 (+37, archive.org, all pre-1975, Ahlebait/azadari) at 9:00 PM: marsiya collections (Anees, Monis jild 4 and 6, Muhazzab, Bustan-e-Rasheed, Badr-e-Kamil, Khumsa and more), majalis books (Umdat ul Majalis, Majalis ush-Shia, Muntakhab ul Masaib), azadari risale (Mahasin-e-Aza, Asbat-e-Aza, Jawaz-e-Aza, Falsafa-e-Shahadat) and Rijal-e-Nahj ul Balagha. 13 Sahaba-khilafat / Sunni-author titles were removed at the user's decision (9:51 AM); their PDFs, private text and search chunks were cleaned. 4 rule-held books rejected. Shia-authored critique books and secular histories (Akbar, Lodhi, Mysore etc.) stay live per the user's decision. Batch 27 (+28, archive.org, all pre-1975) went live at 10:01 PM: Aqaid/Imamat 12 (Ghadir Hujjat ul Qadeer, Imamat ul Quran jild 1, Ahqaq ul Haq tarjuma jild 4, Ghayat ul Maram, Isna Ashriya and more), Tareekh 11 (Uswat ur Rasool jild 2 and 3, Nafs-e-Rasool, Abdullah ibn Abbas and more), Fiqh 3, Akhlaq 2. Polemic titles HELD; 3 more big files skipped. Later, +2 at about 10:23 PM: Al-Shafi Urdu tarjuma Usul-e-Kafi jild 2 and Al-Khisal jild 2 (Aqaid), added by a user upload or another agent, not the library worker - source unverified. Both library hosts 200 OK. Then +3 Science at 11:58 PM from the archive.org 1970 series: Jadeed Science ki Kamiyabiyan, Kya Science Humein Bacha Sakti Hai?, Khidmat-e-Science. Mazhab o Science (1951, author unclear) is HELD."
+    },
+    {
+     "label": "Science category (9 Dec, new)",
+     "value": "A new Science category, now 29 books: pre-1975 Urdu science from archive.org (1963-1970 series, Allama Rasheed Turabi's Islam-o-Science Takween 1940 and Tibb-e-Masoomeen 1970, Hamara Aasman 1927, Raket ki kahani and more) plus 2 from Telegram. Rule: Shia or neutral authors only; astrology/occult and Arabic skipped. Category counts (10 Dec): Tareekh 596, Aqaid 226, Fiqh 89, Akhlaq 74, Tafseer/Quran 67, Duas/Ziyarat 62, Darsi 53, Science 29, Ahkam 13, Arabic 10, Urdu 6."
+    },
+    {
+     "label": "Domain status (10 Dec)",
+     "value": "husainilibrary.com is still not registered. Northwest has sent no mail in 14 days, the order failed three times and the account was never created. Research for a new route: no new free .com exists (Freenom is shut; the others come only with paid plans). Cheapest paid .com options: IONOS $1 for the first year (renews at about $20), Namecheap $6.48, Cloudflare Registrar $11.17 a year (prices from 8 Dec, topleveldata). All of them need a card, so this is the user's money decision - nothing has been bought."
+    },
+    {
+     "label": "Pending (10 Dec)",
+     "value": "Meta description trim to about 155 characters in the next library deploy (SEO); the Telegram science cluster (6 titles; the in-chat search still does not open, the next try is with keystrokes); 57 polemic titles are HELD, waiting for the user's decision; Abu Hurayra (mb1824) is HELD, not live; Mazhab o Science (1951, author unclear) is HELD; \"Do Sunni Haseena\" is HELD; 2 files over 70 MB skipped, plus 3 more big files skipped in batch 27. \"Khilafat o Imamat\" jild 1 (1935), jild 2 (1935), jild 4 (1938) and jild 6 (1941) are live, while a separate 6-volume polemic set with the same name sits among the held titles - the user's decision is pending."
+    },
+    {
+     "label": "OCR track closed (9 Dec)",
+     "value": "4 pilot runs and 1 production run tested free OCR for scanned Urdu books (tesseract, Kraken, PP-OCRv6, run on GitHub Actions). Kraken scored best but only 1 of 10 books passed the quality gate (mb4718, 28 chunks in the search index, tagged [best-effort OCR]). The search index now holds 178,158 chunks from 167 books (398 MB in Neon). Decision: OCR will not be expanded; search stays on title, description, 'EN:' text and the ~166 books that already have a text layer."
+    },
+    {
+     "label": "site18 live on both hosts (9 Dec)",
+     "value": "Site18 went live on Vercel first (mammoth.js upgraded 1.6.0 to 1.13.1 and pinned with SRI, deploy guard and loader tests passed, no .docx books) and then on EdgeOne at 9:53 AM. The EdgeOne live HTML is byte-identical to Vercel. Both hosts now run site18. During the EdgeOne work the provider asked for a card; nothing was entered."
+    },
+    {
+     "label": "Telegram route working again (9 Dec)",
+     "value": "The Telegram read-only route (search and download only, never posting) is working again and a big cluster of Urdu science PDFs was found. Sunni/doubtful titles are filtered out and religious-angle titles are held. Telegram books carry no publication year, so only government/educational or clearly old/secular ones go live; the rest are held for rights."
+    },
+    {
+     "label": "Tabsirat and Hidayat PDFs sent (9 Dec)",
+     "value": "At the user's request, the Tabsirat al-Mutallimin Part 1+2 and Hidayat al-Nahw PDFs (the 6 Dec files) were sent to him again."
+    },
+    {
+     "label": "Still pending (9 Dec)",
+     "value": "A new archive.org maablib mirror vein of 602 titles was found (172 clean candidates); batches will continue. After that: the Telegram science cluster and the hadees/seerah gaps, plus English books. Ibn Sina's Canon in Urdu (159 MB, over the size cap) will come later compressed."
+    },
+    {
+     "label": "Library count (8 Dec, 9:30 PM)",
+     "value": "522 books as of 1:49 PM IST (library agent via Main). Since then the library worker reported two more batches: batch 1 (+15) and batch 2 (+22, mostly pre-1975 Fiqh, Aqaid, Tafsir and Duas, 9:08 PM). That would make 559, but the exact count from the database is not confirmed yet. 3 files failed or were over 110 MB and were skipped. All are old scans without search text. Pace is about 25 books an hour."
+    },
+    {
+     "label": "Tanzeem school books (8 Dec, approved)",
+     "value": "The user named Tanzeem books. They were found in a Telegram group the worker had already joined (read-only, nothing posted): Imamia Deeniyat class 1 to 5, Tajweed, Urdu Reader. The user said yes at 9:19 PM, so they are being added as category Darsi, logged as modern, published free by Tanzeem, user-approved."
+    },
+    {
+     "label": "Kitabon mein search API (8 Dec)",
+     "value": "A free search service (Neon, Singapore) is live. It holds 480 live books and 178,130 text chunks with page numbers. Keyword search, key-gated (401 without a key), max 5 results, about 30 a minute. The key was given to Jarvis through a file. No key is stored here. Limits: 42 live books have no text yet (scanned or deferred), Roman-Urdu queries do not match the index directly, OCR errors are possible. Database is 398 MB of 1 GB. Source: library worker, 8 Dec 5:01 PM IST."
+    },
+    {
+     "label": "Auto-ingest (8 Dec)",
+     "value": "Auto-ingest runs, max 5 books a run. The 08:47 cron did not fire by itself, so manual runs were done (9:27 AM, 12:00 PM). GitHub cron is still pending. Held for review: Al-Kalaam ul-Mufeed, Al-Akhlaq fi al-Quran (3 vol), Manaqib Imam Hasan, Mufeed ul Anaam. 56 text files that were wrongly in the public dataset were removed (incident closed). Pending for the user: Site17 deploy, Tazkirat al-Athar and Al-Dam'a al-Sakiba OK."
+    },
+    {
+     "label": "Text for search (8 Dec)",
+     "value": "Public repo husaini-library-ocr holds code only. It runs every 6 hours. About 480 books of text sit in a private dataset. Urdu OCR is deferred and Q&A is not built."
+    },
     {
      "label": "Daily auto-ingest (7 Dec, live)",
      "value": "A private GitHub repo (husaini-library-ingest) runs every day at 08:47 IST. It takes classical Shia books from the Internet Archive, max 5 a day, with a duplicate check and an allow-list. Modern or unknown books go to a review queue instead of going live. It also has a health check, a backup (509 books) and a daily summary. Telegram automation is off. First real run: 8 Dec 08:47 IST. A test run published one modern and one unclear book; both were removed to the review queue. Source: library worker, 7 Dec 8:35 to 10:00 PM IST."
@@ -643,7 +799,7 @@
     },
     {
      "label": "Contact email (3 Dec, live)",
-     "value": "The contact email mohammadzama000@gmail.com is now live on both library links: inside About in Settings, in both English and Urdu, with a mailto link. Identical on both hosts."
+     "value": "The contact email [owner email hidden] is now live on both library links: inside About in Settings, in both English and Urdu, with a mailto link. Identical on both hosts."
     },
     {
      "label": "In progress / pending",
@@ -651,7 +807,7 @@
     },
     {
      "label": "Admin",
-     "value": "Admin is your own account: mohammadzama000@gmail.com (three zeros). Verified through the email inbox. Admin can remove other people's books, tested on the old version. A live admin test on the new version is still pending."
+     "value": "Admin is your own account: [owner email hidden] (three zeros). Verified through the email inbox. Admin can remove other people's books, tested on the old version. A live admin test on the new version is still pending."
     },
     {
      "label": "Privacy",
@@ -688,19 +844,23 @@
    ],
    "links": [
     {
-     "label": "Open library (new link)",
+     "label": "Open library (EdgeOne, main)",
+     "href": "https://zama-shai-book-library.edgeone.app/",
+     "note": "Open to everyone, but not opening on your phone network right now"
+    },
+    {
+     "label": "Open library (Vercel copy)",
      "href": "https://zama-shia-book-library.vercel.app/",
      "note": "Open to everyone. It should open on your phone"
+    },
+    {
+     "label": "Android app page",
+     "href": "https://zama-shai-book-library.edgeone.app/app.html"
     },
     {
      "label": "Hosting dashboard (Vercel)",
      "href": "https://vercel.com/mohammadzama000-7959s-projects/zama-shia-book-library",
      "note": "Control panel of the new hosting. Only for you, needs Google login"
-    },
-    {
-     "label": "Open library (EdgeOne link)",
-     "href": "https://zama-shai-book-library.edgeone.app/",
-     "note": "Open to everyone, but not opening on your phone network right now"
     },
     {
      "label": "Hosting dashboard (EdgeOne)",
@@ -766,7 +926,7 @@
     "details": [
      {
       "label": "Hosting",
-      "value": "EdgeOne (main) and Vercel project zama-shia-book-library, both under mohammadzama000@gmail.com."
+      "value": "EdgeOne (main) and Vercel project zama-shia-book-library, both under [owner email hidden]."
      },
      {
       "label": "Backend",
@@ -784,13 +944,14 @@
    },
    "st": {
     "k": "live",
-    "label": "Live, new upgrade (4 Dec)",
+    "label": "Live, 1,235 books (11 Dec)",
     "start": "28 Nov 2026",
     "end": "",
     "eta": "Complete once books are uploaded",
     "pct": null,
-    "note": "Upgrade went live on 4 Dec: install on phone (PWA), a \"How it works\" page, share button, canonical link on EdgeOne. Books: 239 at 5 Dec ~3:50 PM IST. New books go to Hugging Face because Supabase storage is full (see Storage and new book host)."
-   }
+    "note": "1,235 books visible of 1,241 rows (6 held back on purpose) on 11 Dec. EdgeOne site55 canonical, Vercel parked at site37 on purpose. Android app page live; its APK file returns 404 right now."
+   },
+   "closing": "Library 10 Dec 2026, up to 9:10 PM IST (1225 books). Other pages up to 9 Dec 2026."
   },
   {
    "slug": "restaurant",
@@ -911,7 +1072,7 @@
     "details": [
      {
       "label": "Hosting",
-      "value": "Vercel project the-spice-table, on your Google account mohammadzama000@gmail.com."
+      "value": "Vercel project the-spice-table, on your Google account [owner email hidden]."
      },
      {
       "label": "Backend",
@@ -1668,6 +1829,10 @@
    "linksTitle": "Links",
    "state": [
     {
+     "label": "Zama Studio card (8 Dec, live)",
+     "value": "A Zama Studio card was added as the last work on the bio site, linking to zama-studio.vercel.app. Commit 3d398ac, live after the Pages build, 9:22 PM IST."
+    },
+    {
      "label": "Visitor tracking (6 Dec)",
      "value": "Visitor tracking is being added to the bio website, as part of tracking on all sites (library, cafe, bio, game)."
     },
@@ -1743,9 +1908,9 @@
   {
    "slug": "jarvis",
    "tag": "Jarvis",
-   "name": "Jarvis voice assistant (paused)",
-   "blurb": "An Android app that controls the phone by voice.",
-   "badge": "Paused",
+   "name": "Jarvis voice assistant",
+   "blurb": "An Android app that controls the phone by voice. Live as of 8 Dec.",
+   "badge": "Live",
    "linksTitle": "Links",
    "state": [
     {
@@ -1754,35 +1919,40 @@
     },
     {
      "label": "Situation",
-     "value": "A first test APK was made, install failed. You paused it on 27 Nov, the master prompt .txt has been given."
+     "value": "Live. The user marked it live on 8 Dec. History: a first test APK was made and the install failed, it was paused on 27 Nov, and the master prompt .txt was given."
     },
     {
-     "label": "4 Dec",
-     "value": "Restarting was discussed, then you kept Zama Assistant, Jarvis and restaurant payment all OFF. No work right now."
+     "label": "8 Dec",
+     "value": "The user marked Jarvis live. Earlier on 4 Dec it was OFF with no work. Zama Assistant stays paused."
     }
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "Open Jarvis (PWA)",
+     "href": "https://jarvis-sigma-lac.vercel.app"
+    }
+   ],
    "notes": [
-    "Paused, not closed."
+    "Live as of 8 Dec (user, via Main)."
    ],
    "asks": [
     {
-     "label": "Jarvis voice assistant (paused) status",
-     "text": "Tell me the current status of the Jarvis voice assistant (paused)."
+     "label": "Jarvis status",
+     "text": "Tell me the current status of the Jarvis voice assistant."
     },
     {
      "label": "Change something",
-     "text": "Change this in the Jarvis voice assistant (paused): "
+     "text": "Change this in the Jarvis voice assistant: "
     }
    ],
    "st": {
-    "k": "paused",
-    "label": "Paused",
+    "k": "live",
+    "label": "Live (user, 8 Dec)",
     "start": "27 Nov 2026 (first mention)",
     "end": "",
     "eta": "When you say",
     "pct": null,
-    "note": "On 4 Dec you kept it paused again."
+    "note": "Marked live by the user on 8 Dec. Earlier note: paused on 4 Dec."
    }
   },
   {
@@ -1852,7 +2022,7 @@
     },
     {
      "label": "Copy 2: Google Drive",
-     "value": "Folder Zama Backups (mohammadzama000@gmail.com): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) and Zama Designs. The folder is not shared."
+     "value": "Folder Zama Backups ([owner email hidden]): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) and Zama Designs. The folder is not shared."
     },
     {
      "label": "Copy 3: Work Hub",
@@ -1963,6 +2133,14 @@
    "linksTitle": "Links",
    "state": [
     {
+     "label": "GitHub repos for all works (8 Dec, started)",
+     "value": "The user asked at 9:23 PM that every work shown on Zama Studio gets its code in a GitHub repo. Plan approved: private by default, public only for Studio and the bio site. Work Hub and the Shia Books library code will be private. GitHub apps are other people's repos and are not copied. Every repo is scanned for keys, emails and phone numbers before a push. Done batch by batch, one repo at a time. Status will be listed here as repos go up."
+    },
+    {
+     "label": "Zama Studio public (8 Dec, 9:16 PM)",
+     "value": "Zama Studio at zama-studio.vercel.app is public with no password, after the user's clear yes at 9:16 PM. Private links and email addresses are removed from its data by a filter. Hidden from Google (noindex) for now."
+    },
+    {
      "label": "Daily improvement rule (6 Dec)",
      "value": "New rule: every site gets one improvement each day. Every new detail of every website and work item is logged in this hub."
     },
@@ -2016,10 +2194,117 @@
     "pct": 70,
     "note": "This page. New look with colour, progress and time."
    }
+  },
+  {
+   "slug": "zama-share",
+   "tag": "App",
+   "name": "Zama Share",
+   "blurb": "Your own data, shared with your own devices. New Android app, in build.",
+   "badge": "In build (11 Dec)",
+   "linksTitle": "Links",
+   "state": [
+    {
+     "label": "Started (11 Dec)",
+     "value": "Asked for on 11 Dec 2026. First proof to build: two phones, your data, one page opens. Relay, provider and receiver come after that."
+    },
+    {
+     "label": "Decisions",
+     "value": "Named Zama Share, described honestly as data sharing (not free internet). Server: free route first, a paid one only if it is really needed."
+    }
+   ],
+   "links": [],
+   "notes": [
+    "Nothing is live yet; no public URL."
+   ],
+   "asks": [
+    {
+     "label": "Zama Share me kuch badalna hai",
+     "text": "Zama Share me ye badlo: "
+    }
+   ],
+   "st": {
+    "k": "progress",
+    "label": "In build",
+    "start": "11 Dec 2026",
+    "end": "",
+    "eta": "No date set",
+    "pct": null,
+    "note": "Started 11 Dec 2026. First proof: two phones, one page opens."
+   }
+  },
+  {
+   "slug": "online-hotspot",
+   "tag": "App",
+   "name": "Online Hotspot",
+   "blurb": "One phone shares its internet with your other phones, over an encrypted tunnel. New app, in build.",
+   "badge": "In build (11 Dec)",
+   "linksTitle": "Links",
+   "state": [
+    {
+     "label": "Started (11 Dec)",
+     "value": "Asked for on 11 Dec 2026 and a full build spec was written the same morning. Provider phone shares its mobile data; receiver phone uses it through a tunnel."
+    },
+    {
+     "label": "Decisions",
+     "value": "Free only. Server: a free relay first (Cloudflare worker / Supabase), a card-hosting VPS only if a 24x7 tunnel is really needed."
+    }
+   ],
+   "links": [],
+   "notes": [
+    "Nothing is live yet; no public URL."
+   ],
+   "asks": [
+    {
+     "label": "Online Hotspot me kuch badalna hai",
+     "text": "Online Hotspot me ye badlo: "
+    }
+   ],
+   "st": {
+    "k": "progress",
+    "label": "In build",
+    "start": "11 Dec 2026",
+    "end": "",
+    "eta": "No date set",
+    "pct": null,
+    "note": "Spec written 11 Dec 2026; server choice pending. Nothing live yet."
+   }
+  },
+  {
+   "slug": "status-site",
+   "tag": "Tracker",
+   "name": "Zama City Status",
+   "blurb": "Private tracker for every Zama City request, release and test report.",
+   "badge": "Live (private)",
+   "linksTitle": "Links",
+   "state": [
+    {
+     "label": "Live",
+     "value": "Private page with live / built-not-live / not-built split and per-update details. Grows with every release."
+    }
+   ],
+   "links": [
+    {
+     "label": "Open status site (private)",
+     "href": "https://files.instinct.com/k98njsy274kl-zama-city-status"
+    }
+   ],
+   "notes": [
+    "Private to you; the Studio keeps it unlinked."
+   ],
+   "asks": [],
+   "st": {
+    "k": "live",
+    "label": "Live (private)",
+    "start": "16 Nov 2026",
+    "end": "",
+    "eta": "",
+    "pct": null,
+    "note": "Private tracker, kept off the public Studio page."
+   }
   }
  ],
  "WA_NUMBER": "16508702892",
- "closing": "Zama City, Street Empire, AI Gateway, Ahkam Seekho, Zama Designs up to 4 Dec 2026. Library up to 7 Dec 2026, 10:00 PM IST. Royal Cafe up to 5 Dec 2026. Other pages 27 Nov to 3 Dec 2026. Running work keeps changing, so this does not update live by itself. The hub is refreshed every week.",
+ "closing": "Library 11 Dec 2026, up to 11:06 AM IST (1,235 books visible of 1,241 rows). Other pages up to 10 Dec 2026.",
  "inventory": [
   {
    "name": "Zama City game",
@@ -2113,7 +2398,7 @@
    "backup": "Not live"
   }
  ],
- "updated": "4 Dec 2026",
+ "updated": "11 Dec 2026",
  "copies": {
   "title": "Two copies: everything safe in two places",
   "items": [
@@ -2125,7 +2410,7 @@
    {
     "label": "Copy 2: Google Drive, folder Zama Backups",
     "href": "https://drive.google.com/drive/folders/1-M3Ja-EpCNPlTU52AWySCNyMgX75wxiU",
-    "note": "In Gmail mohammadzama000@gmail.com. All the same in one zip (16 MB), and the design document separately."
+    "note": "In Gmail [owner email hidden]. All the same in one zip (16 MB), and the design document separately."
    },
    {
     "label": "Copy 3: Zips inside this hub",
@@ -2143,7 +2428,7 @@
   ]
  },
  "today": {
-  "date": "7 Dec 2026",
-  "text": "Library reached 509 books (as of 10:00 PM IST). A daily auto-ingest job now adds up to 5 classical books a day (first run 8 Dec 08:47 IST); 67 items wait for the user's review. Royal Cafe got a PDF bill, owner daily earnings and a today's special banner. This hub got progress bars and this daily line. Site17 for the library is built but not live yet."
+  "date": "9 Dec 2026",
+  "text": "Library: 990 books (788 at the start of the day), a new Science category with 21 books, site18 live on both Vercel and EdgeOne (byte-identical), the free-OCR track tested and closed (search stays on existing text layers), and the Telegram read-only route working again. All 4 OCR pilots and the first production run succeeded."
  }
 }

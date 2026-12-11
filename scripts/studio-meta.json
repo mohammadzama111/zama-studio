@@ -30,7 +30,8 @@
   "name": "Jarvis",
   "status": "live",
   "statusLabel": "Live",
-  "statusNote": "Live (user, 8 Dec)."
+  "statusNote": "App is live (11 Dec). AI answers are down today: the server's AI key is missing. Being fixed.",
+  "ping": "https://jarvis-sigma-lac.vercel.app"
  },
  "ai-bots": {
   "cat": "Apps and AI",
@@ -45,9 +46,10 @@
  "library": {
   "cat": "Websites",
   "icon": "book",
-  "name": "Shia Books",
-  "ping": "https://zama-shia-book-library.vercel.app/",
-  "statusNote": "509 live books (7 Dec, 10:00 PM IST). A daily auto-ingest adds up to 5 classical books a day. 67 items wait for your review. Site17 upgrade is built but not live."
+  "name": "Husaini Library",
+  "ping": "https://zama-shai-book-library.edgeone.app/",
+  "statusNote": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app page is live; its APK download is broken right now. Guest upload with admin approval, dark mode.",
+  "statusLabel": "Live"
  },
  "restaurant": {
   "cat": "Websites",
@@ -66,7 +68,8 @@
   "icon": "grid",
   "name": "Work Hub",
   "status": "live",
-  "statusLabel": "Live"
+  "statusLabel": "Live",
+  "statusNote": "Password-protected hub: every work's details, code and backups."
  },
  "ahkam-seekho": {
   "cat": "Content",
@@ -123,5 +126,29 @@
   "cat": "Archive",
   "icon": "film",
   "name": "Reel Maker Studio"
+ },
+ "zama-share": {
+  "cat": "Apps and AI",
+  "icon": "out",
+  "name": "Zama Share",
+  "status": "building",
+  "statusLabel": "In build",
+  "statusNote": "New app, started 11 Dec 2026: your own data shared with your own devices. First proof: two phones, one page opens. Nothing live yet."
+ },
+ "online-hotspot": {
+  "cat": "Apps and AI",
+  "icon": "pulse",
+  "name": "Online Hotspot",
+  "status": "building",
+  "statusLabel": "In build",
+  "statusNote": "New app, spec written 11 Dec 2026: one phone shares its internet with your other phones through an encrypted tunnel. Free relay still being chosen. Nothing live yet."
+ },
+ "status-site": {
+  "cat": "Websites",
+  "icon": "info",
+  "name": "Zama City Status",
+  "status": "live",
+  "statusLabel": "Live (private)",
+  "statusNote": "Private tracker for Zama City: every request, release and test report. Kept private, so no public link here."
  }
 }
