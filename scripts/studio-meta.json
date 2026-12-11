@@ -54,7 +54,7 @@
     "icon": "book",
     "name": "Husaini Library",
     "ping": "https://zama-shai-book-library.edgeone.app/",
-    "statusNote": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app page is live, but its APK download is being fixed right now. Guest upload with admin approval, dark mode.",
+    "statusNote": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app is live: 698 KB APK, signed. Guest upload with admin approval, dark mode.",
     "statusLabel": "Live",
     "links": [
       {
@@ -66,7 +66,7 @@
         "href": "https://zama-shia-book-library.vercel.app/"
       },
       {
-        "label": "Android app page",
+        "label": "Android app page (APK 698 KB)",
         "href": "https://zama-shai-book-library.edgeone.app/app.html"
       }
     ]
