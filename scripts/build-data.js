@@ -20,6 +20,13 @@ async function ping(url) {
 }
 (async () => {
   const hub = await load();
+  // Works newer than the live hub deploy: keep them from the local snapshot so they never drop off.
+  try {
+    const extra = require('./extra-works.json').slugs || [];
+    const local = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/hub-data.json'), 'utf8'));
+    const have = new Set((hub.projects || []).map(p => p.slug));
+    for (const p of local.projects || []) if (extra.includes(p.slug) && !have.has(p.slug)) hub.projects.push(p);
+  } catch (e) { console.error('extra works merge skipped', e.message); }
   const out = { generatedAt: new Date().toISOString(), hubUpdated: hub.updated || null, today: hub.today || null, works: [] };
   for (const p of hub.projects) {
     const m = meta[p.slug] || { cat: 'Other', icon: 'grid', name: p.name };

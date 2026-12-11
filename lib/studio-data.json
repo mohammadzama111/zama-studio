@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T05:40:44.933Z",
- "hubUpdated": "9 Dec 2026",
+ "generatedAt": "2026-12-11T05:41:27.652Z",
+ "hubUpdated": "11 Dec 2026",
  "today": {
   "date": "9 Dec 2026",
   "text": "Library: 990 books (788 at the start of the day), a new Science category with 21 books, site18 live on both Vercel and EdgeOne (byte-identical), the free-OCR track tested and closed (search stays on existing text layers), and the Telegram read-only route working again. All 4 OCR pilots and the first production run succeeded."
@@ -53,8 +53,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 190,
-    "at": "2026-12-11T05:40:45.124Z"
+    "ms": 93,
+    "at": "2026-12-11T05:41:27.746Z"
    }
   },
   {
@@ -141,8 +141,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 184,
-    "at": "2026-12-11T05:40:45.308Z"
+    "ms": 56,
+    "at": "2026-12-11T05:41:27.802Z"
    }
   },
   {
@@ -192,37 +192,37 @@
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "Library count (10 Dec, 8:11 PM)",
-     "v": "The library now has 1219 books (from the 10 Dec 8:11 PM report). Batch 40 added +6: Ahl-e-Bait (Hakim Maqbool Ahmad, 1927, Tareekh), Haqiqat Mazhab Shia Imamia (risala, 1893, Aqaid), Report..."
+     "t": "APK check (11 Dec, 11:08 AM)",
+     "v": "The app page is live at /app.html, but the file behind its download button, /husaini-library.apk, returns 404 on both hosts right now (EdgeOne canonical and the Vercel mirror). So the download link..."
     },
     {
-     "t": "site34 live on both hosts (10 Dec, 8:11 PM)",
-     "v": "Batch 40 is live as site34, md5 match on both hosts for books.html, index.html, version.txt and sitemap.xml. version.txt: \"site[number hidden]T14:37:25Z df110157330b\". The sitemap lists 1232 URLs...."
+     "t": "Shipped today, site41 to site55 (11 Dec)",
+     "v": "Android app card on the home page plus /app.html and /husaini-library.apk (697,941 bytes, sha256 verified, Android 5.0+); reader first page 7.4s to 3.3s; Next/Previous counter bug fixed; bookmark..."
     },
     {
-     "t": "Library count (10 Dec, 7:10 PM)",
-     "v": "The library now has 1213 books (from the 10 Dec 7:10 PM report). Batch 39 added +6: Abaqat al-Anwar (jild 2, 1878, Aqaid), Abaqat al-Anwar (jild 5, 1882, Aqaid), Usul al-Shariah fi Aqaid al-Shia..."
+     "t": "Categories (11 Dec, sum 1,235)",
+     "v": "Tareekh 597, Aqaid 229, Fiqh 89, Akhlaq 74, Tafseer/Quran 68, Dua/Ziyarat 66, Darsi 53, Science 29, Ahkam 14, Arabic 10, Urdu 6."
     }
    ],
    "links": [
     {
-     "label": "Open library (new link)",
-     "href": "https://zama-shia-book-library.vercel.app/"
-    },
-    {
-     "label": "Open library (EdgeOne link)",
+     "label": "Open library (EdgeOne, main)",
      "href": "https://zama-shai-book-library.edgeone.app/"
     },
     {
-     "label": "Old Arena site",
-     "href": "https://019cfd4e-8298-7caa-b610-99c31952eee6.arena.site/"
+     "label": "Open library (Vercel copy)",
+     "href": "https://zama-shia-book-library.vercel.app/"
+    },
+    {
+     "label": "Android app page",
+     "href": "https://zama-shai-book-library.edgeone.app/app.html"
     }
    ],
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1936,
-    "at": "2026-12-11T05:40:47.245Z"
+    "ms": 360,
+    "at": "2026-12-11T05:41:28.162Z"
    }
   },
   {
@@ -260,8 +260,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 160,
-    "at": "2026-12-11T05:40:47.405Z"
+    "ms": 53,
+    "at": "2026-12-11T05:41:28.215Z"
    }
   },
   {
@@ -632,8 +632,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 145,
-    "at": "2026-12-11T05:40:47.550Z"
+    "ms": 115,
+    "at": "2026-12-11T05:41:28.330Z"
    }
   },
   {
@@ -662,12 +662,17 @@
      "v": "The user marked Jarvis live. Earlier on 4 Dec it was OFF with no work. Zama Assistant stays paused."
     }
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "Open Jarvis (PWA)",
+     "href": "https://jarvis-sigma-lac.vercel.app"
+    }
+   ],
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 226,
-    "at": "2026-12-11T05:40:47.776Z"
+    "ms": 52,
+    "at": "2026-12-11T05:41:28.382Z"
    }
   },
   {
@@ -778,6 +783,74 @@
     {
      "t": "Full inventory",
      "v": "On 4 Dec 2026 pages for all works were added: Street Empire, AI Gateway, Security watcher, Backups, Instagram system, Moral reels, Python reels, Reel Maker Studio, Jarvis. A full report every..."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "zama-share",
+   "name": "Zama Share",
+   "cat": "Apps and AI",
+   "icon": "out",
+   "blurb": "Your own data, shared with your own devices. New Android app, in build.",
+   "status": "building",
+   "statusLabel": "In build",
+   "note": "New app, started 11 Dec 2026: your own data shared with your own devices. First proof: two phones, one page opens. Nothing live yet.",
+   "pct": null,
+   "start": "11 Dec 2026",
+   "eta": "No date set",
+   "recent": [
+    {
+     "t": "Started (11 Dec)",
+     "v": "Asked for on 11 Dec 2026. First proof to build: two phones, your data, one page opens. Relay, provider and receiver come after that."
+    },
+    {
+     "t": "Decisions",
+     "v": "Named Zama Share, described honestly as data sharing (not free internet). Server: free route first, a paid one only if it is really needed."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "online-hotspot",
+   "name": "Online Hotspot",
+   "cat": "Apps and AI",
+   "icon": "pulse",
+   "blurb": "One phone shares its internet with your other phones, over an encrypted tunnel. New app, in build.",
+   "status": "building",
+   "statusLabel": "In build",
+   "note": "New app, spec written 11 Dec 2026: one phone shares its internet with your other phones through an encrypted tunnel. Free relay still being chosen. Nothing live yet.",
+   "pct": null,
+   "start": "11 Dec 2026",
+   "eta": "No date set",
+   "recent": [
+    {
+     "t": "Started (11 Dec)",
+     "v": "Asked for on 11 Dec 2026 and a full build spec was written the same morning. Provider phone shares its mobile data; receiver phone uses it through a tunnel."
+    },
+    {
+     "t": "Decisions",
+     "v": "Free only. Server: a free relay first (Cloudflare worker / Supabase), a card-hosting VPS only if a 24x7 tunnel is really needed."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "status-site",
+   "name": "Zama City Status",
+   "cat": "Websites",
+   "icon": "info",
+   "blurb": "Private tracker for every Zama City request, release and test report.",
+   "status": "live",
+   "statusLabel": "Live (private)",
+   "note": "Private tracker for Zama City: every request, release and test report. Kept private, so no public link here.",
+   "pct": null,
+   "start": "16 Nov 2026",
+   "eta": "",
+   "recent": [
+    {
+     "t": "Live",
+     "v": "Private page with live / built-not-live / not-built split and per-update details. Grows with every release."
     }
    ],
    "links": []
