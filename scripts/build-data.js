@@ -38,7 +38,7 @@ async function ping(url) {
       note: clip(m.statusNote || st.note, 260), pct: typeof st.pct === 'number' && status === 'building' ? st.pct : null,
       start: st.start || '', eta: st.eta || '',
       recent: (p.state || []).filter(s => !/password|token|secret|api key/i.test(s.label + ' ' + s.value)).slice(0, 3).map(s => ({ t: clip(s.label, 70), v: clip(s.value, 200) })),
-      links: (p.links || []).slice(0, 6).map(l => ({ label: l.label, href: l.href }))
+      links: (m.links || p.links || []).slice(0, 6).map(l => ({ label: l.label, href: l.href }))
     };
     if (m.ping && process.env.NO_PING !== '1') w.check = await ping(m.ping);
     out.works.push(w);

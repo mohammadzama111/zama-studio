@@ -31,7 +31,13 @@
   "status": "live",
   "statusLabel": "Live",
   "statusNote": "App is live (11 Dec). AI answers are down today: the server's AI key is missing. Being fixed.",
-  "ping": "https://jarvis-sigma-lac.vercel.app"
+  "ping": "https://jarvis-sigma-lac.vercel.app",
+  "links": [
+   {
+    "label": "Open Jarvis",
+    "href": "https://jarvis-sigma-lac.vercel.app"
+   }
+  ]
  },
  "ai-bots": {
   "cat": "Apps and AI",
@@ -49,7 +55,21 @@
   "name": "Husaini Library",
   "ping": "https://zama-shai-book-library.edgeone.app/",
   "statusNote": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app page is live; its APK download is broken right now. Guest upload with admin approval, dark mode.",
-  "statusLabel": "Live"
+  "statusLabel": "Live",
+  "links": [
+   {
+    "label": "Open library (main)",
+    "href": "https://zama-shai-book-library.edgeone.app/"
+   },
+   {
+    "label": "Open library (Vercel copy)",
+    "href": "https://zama-shia-book-library.vercel.app/"
+   },
+   {
+    "label": "Android app page",
+    "href": "https://zama-shai-book-library.edgeone.app/app.html"
+   }
+  ]
  },
  "restaurant": {
   "cat": "Websites",
