@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T05:41:27.652Z",
- "hubUpdated": "11 Dec 2026",
+ "generatedAt": "2026-12-11T05:41:50.735Z",
+ "hubUpdated": "9 Dec 2026",
  "today": {
   "date": "9 Dec 2026",
   "text": "Library: 990 books (788 at the start of the day), a new Science category with 21 books, site18 live on both Vercel and EdgeOne (byte-identical), the free-OCR track tested and closed (search stays on existing text layers), and the Telegram read-only route working again. All 4 OCR pilots and the first production run succeeded."
@@ -53,8 +53,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 93,
-    "at": "2026-12-11T05:41:27.746Z"
+    "ms": 437,
+    "at": "2026-12-11T05:41:51.173Z"
    }
   },
   {
@@ -141,8 +141,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 56,
-    "at": "2026-12-11T05:41:27.802Z"
+    "ms": 419,
+    "at": "2026-12-11T05:41:51.592Z"
    }
   },
   {
@@ -192,37 +192,37 @@
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "APK check (11 Dec, 11:08 AM)",
-     "v": "The app page is live at /app.html, but the file behind its download button, /husaini-library.apk, returns 404 on both hosts right now (EdgeOne canonical and the Vercel mirror). So the download link..."
+     "t": "Library count (10 Dec, 8:11 PM)",
+     "v": "The library now has 1219 books (from the 10 Dec 8:11 PM report). Batch 40 added +6: Ahl-e-Bait (Hakim Maqbool Ahmad, 1927, Tareekh), Haqiqat Mazhab Shia Imamia (risala, 1893, Aqaid), Report..."
     },
     {
-     "t": "Shipped today, site41 to site55 (11 Dec)",
-     "v": "Android app card on the home page plus /app.html and /husaini-library.apk (697,941 bytes, sha256 verified, Android 5.0+); reader first page 7.4s to 3.3s; Next/Previous counter bug fixed; bookmark..."
+     "t": "site34 live on both hosts (10 Dec, 8:11 PM)",
+     "v": "Batch 40 is live as site34, md5 match on both hosts for books.html, index.html, version.txt and sitemap.xml. version.txt: \"site[number hidden]T14:37:25Z df110157330b\". The sitemap lists 1232 URLs...."
     },
     {
-     "t": "Categories (11 Dec, sum 1,235)",
-     "v": "Tareekh 597, Aqaid 229, Fiqh 89, Akhlaq 74, Tafseer/Quran 68, Dua/Ziyarat 66, Darsi 53, Science 29, Ahkam 14, Arabic 10, Urdu 6."
+     "t": "Library count (10 Dec, 7:10 PM)",
+     "v": "The library now has 1213 books (from the 10 Dec 7:10 PM report). Batch 39 added +6: Abaqat al-Anwar (jild 2, 1878, Aqaid), Abaqat al-Anwar (jild 5, 1882, Aqaid), Usul al-Shariah fi Aqaid al-Shia..."
     }
    ],
    "links": [
     {
-     "label": "Open library (EdgeOne, main)",
-     "href": "https://zama-shai-book-library.edgeone.app/"
-    },
-    {
-     "label": "Open library (Vercel copy)",
+     "label": "Open library (new link)",
      "href": "https://zama-shia-book-library.vercel.app/"
     },
     {
-     "label": "Android app page",
-     "href": "https://zama-shai-book-library.edgeone.app/app.html"
+     "label": "Open library (EdgeOne link)",
+     "href": "https://zama-shai-book-library.edgeone.app/"
+    },
+    {
+     "label": "Old Arena site",
+     "href": "https://019cfd4e-8298-7caa-b610-99c31952eee6.arena.site/"
     }
    ],
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 360,
-    "at": "2026-12-11T05:41:28.162Z"
+    "ms": 1375,
+    "at": "2026-12-11T05:41:52.967Z"
    }
   },
   {
@@ -260,8 +260,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 53,
-    "at": "2026-12-11T05:41:28.215Z"
+    "ms": 248,
+    "at": "2026-12-11T05:41:53.215Z"
    }
   },
   {
@@ -632,8 +632,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 115,
-    "at": "2026-12-11T05:41:28.330Z"
+    "ms": 182,
+    "at": "2026-12-11T05:41:53.397Z"
    }
   },
   {
@@ -662,17 +662,12 @@
      "v": "The user marked Jarvis live. Earlier on 4 Dec it was OFF with no work. Zama Assistant stays paused."
     }
    ],
-   "links": [
-    {
-     "label": "Open Jarvis (PWA)",
-     "href": "https://jarvis-sigma-lac.vercel.app"
-    }
-   ],
+   "links": [],
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 52,
-    "at": "2026-12-11T05:41:28.382Z"
+    "ms": 139,
+    "at": "2026-12-11T05:41:53.536Z"
    }
   },
   {
