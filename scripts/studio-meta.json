@@ -153,15 +153,7 @@
   "name": "Zama Share",
   "status": "building",
   "statusLabel": "In build",
-  "statusNote": "New app, started 11 Dec 2026: your own data shared with your own devices. First proof: two phones, one page opens. Nothing live yet."
- },
- "online-hotspot": {
-  "cat": "Apps and AI",
-  "icon": "pulse",
-  "name": "Online Hotspot",
-  "status": "building",
-  "statusLabel": "In build",
-  "statusNote": "New app, spec written 11 Dec 2026: one phone shares its internet with your other phones through an encrypted tunnel. Free relay still being chosen. Nothing live yet."
+  "statusNote": "Share your own data with your own devices. One app, started 11 Dec 2026 (earlier called Online Hotspot). First proof: two phones, one page opens. Nothing live yet."
  },
  "status-site": {
   "cat": "Websites",

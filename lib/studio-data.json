@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-11T05:45:21.171Z",
- "hubUpdated": "9 Dec 2026",
+ "generatedAt": "2026-12-11T05:45:51.064Z",
+ "hubUpdated": "11 Dec 2026",
  "today": {
   "date": "11 Dec 2026",
-  "text": "Husaini Library: 1,235 books visible of 1,241 rows (6 held back on purpose), site55 on EdgeOne with Vercel parked at site37 on purpose; Android app page live, guest upload with admin approval working, 60 underscore titles fixed. Zama Studio now lists every work (24 tiles), including the new Zama Share and Online Hotspot, both in build. Jarvis answers are down today: the server's AI key is missing."
+  "text": "Husaini Library: 1,235 books visible of 1,241 rows (6 held back on purpose), site55 on EdgeOne with Vercel parked at site37 on purpose; Android app page live, guest upload with admin approval working, 60 underscore titles fixed. Zama Studio now lists every work (23 tiles), including the new Zama Share app, in build. Jarvis answers are down today: the server's AI key is missing."
  },
  "works": [
   {
@@ -53,8 +53,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 134,
-    "at": "2026-12-11T05:45:21.305Z"
+    "ms": 92,
+    "at": "2026-12-11T05:45:51.156Z"
    }
   },
   {
@@ -141,8 +141,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 227,
-    "at": "2026-12-11T05:45:21.532Z"
+    "ms": 50,
+    "at": "2026-12-11T05:45:51.206Z"
    }
   },
   {
@@ -192,16 +192,16 @@
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "Library count (10 Dec, 8:11 PM)",
-     "v": "The library now has 1219 books (from the 10 Dec 8:11 PM report). Batch 40 added +6: Ahl-e-Bait (Hakim Maqbool Ahmad, 1927, Tareekh), Haqiqat Mazhab Shia Imamia (risala, 1893, Aqaid), Report..."
+     "t": "APK check (11 Dec, 11:08 AM)",
+     "v": "The app page is live at /app.html, but the file behind its download button, /husaini-library.apk, returns 404 on both hosts right now (EdgeOne canonical and the Vercel mirror). So the download link..."
     },
     {
-     "t": "site34 live on both hosts (10 Dec, 8:11 PM)",
-     "v": "Batch 40 is live as site34, md5 match on both hosts for books.html, index.html, version.txt and sitemap.xml. version.txt: \"site[number hidden]T14:37:25Z df110157330b\". The sitemap lists 1232 URLs...."
+     "t": "Shipped today, site41 to site55 (11 Dec)",
+     "v": "Android app card on the home page plus /app.html and /husaini-library.apk (697,941 bytes, sha256 verified, Android 5.0+); reader first page 7.4s to 3.3s; Next/Previous counter bug fixed; bookmark..."
     },
     {
-     "t": "Library count (10 Dec, 7:10 PM)",
-     "v": "The library now has 1213 books (from the 10 Dec 7:10 PM report). Batch 39 added +6: Abaqat al-Anwar (jild 2, 1878, Aqaid), Abaqat al-Anwar (jild 5, 1882, Aqaid), Usul al-Shariah fi Aqaid al-Shia..."
+     "t": "Categories (11 Dec, sum 1,235)",
+     "v": "Tareekh 597, Aqaid 229, Fiqh 89, Akhlaq 74, Tafseer/Quran 68, Dua/Ziyarat 66, Darsi 53, Science 29, Ahkam 14, Arabic 10, Urdu 6."
     }
    ],
    "links": [
@@ -221,8 +221,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1826,
-    "at": "2026-12-11T05:45:23.359Z"
+    "ms": 453,
+    "at": "2026-12-11T05:45:51.659Z"
    }
   },
   {
@@ -260,8 +260,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 338,
-    "at": "2026-12-11T05:45:23.697Z"
+    "ms": 49,
+    "at": "2026-12-11T05:45:51.708Z"
    }
   },
   {
@@ -632,8 +632,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 128,
-    "at": "2026-12-11T05:45:23.825Z"
+    "ms": 30,
+    "at": "2026-12-11T05:45:51.738Z"
    }
   },
   {
@@ -671,8 +671,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 283,
-    "at": "2026-12-11T05:45:24.108Z"
+    "ms": 50,
+    "at": "2026-12-11T05:45:51.788Z"
    }
   },
   {
@@ -795,42 +795,22 @@
    "blurb": "Your own data, shared with your own devices. New Android app, in build.",
    "status": "building",
    "statusLabel": "In build",
-   "note": "New app, started 11 Dec 2026: your own data shared with your own devices. First proof: two phones, one page opens. Nothing live yet.",
+   "note": "Share your own data with your own devices. One app, started 11 Dec 2026 (earlier called Online Hotspot). First proof: two phones, one page opens. Nothing live yet.",
    "pct": null,
    "start": "11 Dec 2026",
    "eta": "No date set",
    "recent": [
     {
      "t": "Started (11 Dec)",
-     "v": "Asked for on 11 Dec 2026. First proof to build: two phones, your data, one page opens. Relay, provider and receiver come after that."
+     "v": "Asked for on 11 Dec 2026 as an \"online hotspot\" app, then named Zama Share: one phone shares its own data with your other devices through an encrypted tunnel. Zama Share and Online Hotspot are the..."
+    },
+    {
+     "t": "First proof",
+     "v": "Two phones, your data, one page opens. Relay, provider and receiver come after that."
     },
     {
      "t": "Decisions",
-     "v": "Named Zama Share, described honestly as data sharing (not free internet). Server: free route first, a paid one only if it is really needed."
-    }
-   ],
-   "links": []
-  },
-  {
-   "slug": "online-hotspot",
-   "name": "Online Hotspot",
-   "cat": "Apps and AI",
-   "icon": "pulse",
-   "blurb": "One phone shares its internet with your other phones, over an encrypted tunnel. New app, in build.",
-   "status": "building",
-   "statusLabel": "In build",
-   "note": "New app, spec written 11 Dec 2026: one phone shares its internet with your other phones through an encrypted tunnel. Free relay still being chosen. Nothing live yet.",
-   "pct": null,
-   "start": "11 Dec 2026",
-   "eta": "No date set",
-   "recent": [
-    {
-     "t": "Started (11 Dec)",
-     "v": "Asked for on 11 Dec 2026 and a full build spec was written the same morning. Provider phone shares its mobile data; receiver phone uses it through a tunnel."
-    },
-    {
-     "t": "Decisions",
-     "v": "Free only. Server: a free relay first (Cloudflare worker / Supabase), a card-hosting VPS only if a 24x7 tunnel is really needed."
+     "v": "Named Zama Share and described honestly as data sharing, not free internet. Free only: a free relay first, a paid VPS only if a 24x7 tunnel is really needed."
     }
    ],
    "links": []

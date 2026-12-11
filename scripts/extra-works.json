@@ -2,7 +2,6 @@
  "note": "Works that are newer than the live Work Hub deploy. Merged in by slug so they never drop off the Studio. Remove a slug once the Work Hub itself lists it.",
  "slugs": [
   "zama-share",
-  "online-hotspot",
   "status-site"
  ]
 }

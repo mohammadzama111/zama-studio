@@ -2205,11 +2205,15 @@
    "state": [
     {
      "label": "Started (11 Dec)",
-     "value": "Asked for on 11 Dec 2026. First proof to build: two phones, your data, one page opens. Relay, provider and receiver come after that."
+     "value": "Asked for on 11 Dec 2026 as an \"online hotspot\" app, then named Zama Share: one phone shares its own data with your other devices through an encrypted tunnel. Zama Share and Online Hotspot are the same app, not two."
+    },
+    {
+     "label": "First proof",
+     "value": "Two phones, your data, one page opens. Relay, provider and receiver come after that."
     },
     {
      "label": "Decisions",
-     "value": "Named Zama Share, described honestly as data sharing (not free internet). Server: free route first, a paid one only if it is really needed."
+     "value": "Named Zama Share and described honestly as data sharing, not free internet. Free only: a free relay first, a paid VPS only if a 24x7 tunnel is really needed."
     }
    ],
    "links": [],
@@ -2229,44 +2233,7 @@
     "end": "",
     "eta": "No date set",
     "pct": null,
-    "note": "Started 11 Dec 2026. First proof: two phones, one page opens."
-   }
-  },
-  {
-   "slug": "online-hotspot",
-   "tag": "App",
-   "name": "Online Hotspot",
-   "blurb": "One phone shares its internet with your other phones, over an encrypted tunnel. New app, in build.",
-   "badge": "In build (11 Dec)",
-   "linksTitle": "Links",
-   "state": [
-    {
-     "label": "Started (11 Dec)",
-     "value": "Asked for on 11 Dec 2026 and a full build spec was written the same morning. Provider phone shares its mobile data; receiver phone uses it through a tunnel."
-    },
-    {
-     "label": "Decisions",
-     "value": "Free only. Server: a free relay first (Cloudflare worker / Supabase), a card-hosting VPS only if a 24x7 tunnel is really needed."
-    }
-   ],
-   "links": [],
-   "notes": [
-    "Nothing is live yet; no public URL."
-   ],
-   "asks": [
-    {
-     "label": "Online Hotspot me kuch badalna hai",
-     "text": "Online Hotspot me ye badlo: "
-    }
-   ],
-   "st": {
-    "k": "progress",
-    "label": "In build",
-    "start": "11 Dec 2026",
-    "end": "",
-    "eta": "No date set",
-    "pct": null,
-    "note": "Spec written 11 Dec 2026; server choice pending. Nothing live yet."
+    "note": "Started 11 Dec 2026. One app (earlier called Online Hotspot). First proof: two phones, one page opens."
    }
   },
   {
@@ -2429,6 +2396,6 @@
  },
  "today": {
   "date": "11 Dec 2026",
-  "text": "Husaini Library: 1,235 books visible of 1,241 rows (6 held back on purpose), site55 on EdgeOne with Vercel parked at site37 on purpose; Android app page live, guest upload with admin approval working, 60 underscore titles fixed. Zama Studio now lists every work (24 tiles), including the new Zama Share and Online Hotspot, both in build. Jarvis answers are down today: the server's AI key is missing."
+  "text": "Husaini Library: 1,235 books visible of 1,241 rows (6 held back on purpose), site55 on EdgeOne with Vercel parked at site37 on purpose; Android app page live, guest upload with admin approval working, 60 underscore titles fixed. Zama Studio now lists every work (23 tiles), including the new Zama Share app, in build. Jarvis answers are down today: the server's AI key is missing."
  }
 }
