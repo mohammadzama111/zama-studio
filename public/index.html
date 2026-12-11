@@ -156,9 +156,9 @@ const ago=iso=>{if(!iso)return'';const m=Math.max(1,Math.round((Date.now()-new D
 function tile(w,n){return `<button class="glass tile" style="--n:${n}" data-s="${w.slug}"><div class="ti">${ic(w.icon)}</div><h3>${esc(w.name)}</h3><p>${esc(w.blurb)}</p>${w.pct!=null?`<div class="bar"><i data-w="${w.pct}"></i></div>`:''}<span class="pill s-${w.status}">${esc(w.statusLabel)}</span></button>`}
 function worksView(){
   const W=D.works,cnt=s=>W.filter(w=>w.status===s).length;
-  const live=cnt('live'),bld=cnt('building'),pau=cnt('paused');
+  const live=cnt('live'),bld=cnt('building'),pau=cnt('paused'),idea=cnt('idea'),blk=cnt('blocked'),clo=cnt('closed');
   let list=W.filter(w=>(cat==='All'?w.cat!=='Archive':w.cat===cat)&&(!q||(w.name+' '+w.blurb+' '+w.cat).toLowerCase().includes(q)));
-  let h=`<div class="stats"><div class="glass stat"><b>${live}</b><span>Live</span></div><div class="glass stat"><b>${bld}</b><span>Building</span></div><div class="glass stat"><b>${pau}</b><span>Paused</span></div></div>`;
+  let h=`<div class="stats"><div class="glass stat"><b>${live}</b><span>Live</span></div><div class="glass stat"><b>${bld}</b><span>Building</span></div><div class="glass stat"><b>${pau}</b><span>Paused</span></div><div class="glass stat"><b>${idea}</b><span>Idea</span></div><div class="glass stat"><b>${blk}</b><span>Blocked</span></div><div class="glass stat"><b>${clo}</b><span>Closed</span></div></div>`;
   if(D.today)h+=`<div class="glass today"><em>Today · ${esc(D.today.date)}</em><p>${esc(D.today.text)}</p></div>`;
   h+=`<label class="glass search">${ic('search')}<input id="q" placeholder="Search websites, apps, bots" value="${esc(q)}"></label>`;
   h+=`<div class="chips">${['All',...CATS].map(c=>`<button class="chip ${c===cat?'on':''}" data-c="${c}">${c}</button>`).join('')}</div>`;
@@ -177,7 +177,7 @@ function statusView(){
 function aboutView(){return `<div class="about"><h2 class="sec">How this stays fresh</h2><div class="glass" style="padding:18px"><p><b>Self-updating.</b> A GitHub Action reads the Work Hub data every day, rebuilds this app and checks which sites are up. No one has to click anything.</p><p><b>Last build:</b> ${esc(ago(D.generatedAt))}</p><p><b>Public view.</b> No keys, logins or private links are stored here.</p><p><b>Works:</b> ${D.works.length} items from the Work Hub.</p></div></div>`}
 function render(){
   const v=tab==='works'?worksView():tab==='status'?statusView():aboutView();
-  $('#view').innerHTML=v;$('#sub').textContent=D.works.filter(w=>w.cat!=='Archive').length+' works · updated '+ago(D.generatedAt);
+  $('#view').innerHTML=v;$('#sub').textContent=D.works.length+' works · updated '+ago(D.generatedAt);
   $('#nav').innerHTML=[['works','grid','Works'],['status','pulse','Status'],['about','info','About']].map(([k,i,l])=>`<button class="${tab===k?'on':''}" data-t="${k}">${ic(i)}${l}</button>`).join('');
   requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.bar i').forEach(b=>b.style.width=b.dataset.w+'%')));
 }

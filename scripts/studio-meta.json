@@ -1,166 +1,166 @@
 {
- "zama-city": {
-  "cat": "Games",
-  "icon": "gamepad",
-  "name": "Zama City",
-  "ping": "https://zamacity.vercel.app/"
- },
- "street-empire": {
-  "cat": "Games",
-  "icon": "car",
-  "name": "Street Empire"
- },
- "assistant": {
-  "cat": "Apps and AI",
-  "icon": "bot",
-  "name": "Zama Assistant",
-  "ping": "https://zama-assistant.vercel.app",
-  "status": "paused",
-  "statusLabel": "Paused",
-  "statusNote": "Paused by the user (8 Dec)."
- },
- "ai-gateway": {
-  "cat": "Apps and AI",
-  "icon": "chip",
-  "name": "AI Gateway"
- },
- "jarvis": {
-  "cat": "Apps and AI",
-  "icon": "mic",
-  "name": "Jarvis",
-  "status": "live",
-  "statusLabel": "Live",
-  "statusNote": "App is live (11 Dec). AI answers are down today: the server's AI key is missing. Being fixed.",
-  "ping": "https://jarvis-sigma-lac.vercel.app",
-  "links": [
-   {
-    "label": "Open Jarvis",
-    "href": "https://jarvis-sigma-lac.vercel.app"
-   }
-  ]
- },
- "ai-bots": {
-  "cat": "Apps and AI",
-  "icon": "chat",
-  "name": "WhatsApp AI bots"
- },
- "security-watcher": {
-  "cat": "Apps and AI",
-  "icon": "shield",
-  "name": "Security watcher"
- },
- "library": {
-  "cat": "Websites",
-  "icon": "book",
-  "name": "Husaini Library",
-  "ping": "https://zama-shai-book-library.edgeone.app/",
-  "statusNote": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app page is live; its APK download is broken right now. Guest upload with admin approval, dark mode.",
-  "statusLabel": "Live",
-  "links": [
-   {
-    "label": "Open library (main)",
-    "href": "https://zama-shai-book-library.edgeone.app/"
-   },
-   {
-    "label": "Open library (Vercel copy)",
-    "href": "https://zama-shia-book-library.vercel.app/"
-   },
-   {
-    "label": "Android app page",
-    "href": "https://zama-shai-book-library.edgeone.app/app.html"
-   }
-  ]
- },
- "restaurant": {
-  "cat": "Websites",
-  "icon": "utensils",
-  "name": "Royal Cafe",
-  "ping": "https://the-spice-table-theta.vercel.app"
- },
- "bio-site": {
-  "cat": "Websites",
-  "icon": "user",
-  "name": "Bio website",
-  "ping": "https://mohammadzama111.github.io/"
- },
- "work-hub": {
-  "cat": "Websites",
-  "icon": "grid",
-  "name": "Work Hub",
-  "status": "live",
-  "statusLabel": "Live",
-  "statusNote": "Password-protected hub: every work's details, code and backups."
- },
- "ahkam-seekho": {
-  "cat": "Content",
-  "icon": "moon",
-  "name": "Ahkam Seekho",
-  "status": "live",
-  "statusLabel": "Running daily"
- },
- "reels": {
-  "cat": "Content",
-  "icon": "film",
-  "name": "Reels"
- },
- "instagram-system": {
-  "cat": "Content",
-  "icon": "camera",
-  "name": "Instagram system",
-  "status": "live",
-  "statusLabel": "Running"
- },
- "moral-reels": {
-  "cat": "Content",
-  "icon": "film",
-  "name": "Moral story reels"
- },
- "python-reels": {
-  "cat": "Content",
-  "icon": "code",
-  "name": "Python reels"
- },
- "padhai": {
-  "cat": "Content",
-  "icon": "cap",
-  "name": "Padhai (Class 10 Math)"
- },
- "github-apps": {
-  "cat": "Content",
-  "icon": "code",
-  "name": "GitHub apps",
-  "status": "live",
-  "statusLabel": "Running daily"
- },
- "zama-designs": {
-  "cat": "Business",
-  "icon": "brush",
-  "name": "Zama Designs"
- },
- "backups": {
-  "cat": "Safety",
-  "icon": "archive",
-  "name": "Backups"
- },
- "reel-maker-studio": {
-  "cat": "Archive",
-  "icon": "film",
-  "name": "Reel Maker Studio"
- },
- "zama-share": {
-  "cat": "Apps and AI",
-  "icon": "out",
-  "name": "Zama Share",
-  "status": "building",
-  "statusLabel": "In build",
-  "statusNote": "Share your own data with your own devices. One app, started 11 Dec 2026 (earlier called Online Hotspot). First proof: two phones, one page opens. Nothing live yet."
- },
- "status-site": {
-  "cat": "Websites",
-  "icon": "info",
-  "name": "Zama City Status",
-  "status": "live",
-  "statusLabel": "Live (private)",
-  "statusNote": "Private tracker for Zama City: every request, release and test report. Kept private, so no public link here."
- }
+  "zama-city": {
+    "cat": "Games",
+    "icon": "gamepad",
+    "name": "Zama City",
+    "ping": "https://zamacity.vercel.app/"
+  },
+  "street-empire": {
+    "cat": "Games",
+    "icon": "car",
+    "name": "Street Empire"
+  },
+  "assistant": {
+    "cat": "Apps and AI",
+    "icon": "bot",
+    "name": "Zama Assistant",
+    "ping": "https://zama-assistant.vercel.app",
+    "status": "paused",
+    "statusLabel": "Paused",
+    "statusNote": "Paused by the user (8 Dec)."
+  },
+  "ai-gateway": {
+    "cat": "Apps and AI",
+    "icon": "chip",
+    "name": "AI Gateway"
+  },
+  "jarvis": {
+    "cat": "Apps and AI",
+    "icon": "mic",
+    "name": "Jarvis",
+    "status": "live",
+    "statusLabel": "Live",
+    "statusNote": "App is live (11 Dec). Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that.",
+    "ping": "https://jarvis-sigma-lac.vercel.app",
+    "links": [
+      {
+        "label": "Open Jarvis",
+        "href": "https://jarvis-sigma-lac.vercel.app"
+      }
+    ]
+  },
+  "ai-bots": {
+    "cat": "Apps and AI",
+    "icon": "chat",
+    "name": "WhatsApp AI bots"
+  },
+  "security-watcher": {
+    "cat": "Apps and AI",
+    "icon": "shield",
+    "name": "Security watcher"
+  },
+  "library": {
+    "cat": "Websites",
+    "icon": "book",
+    "name": "Husaini Library",
+    "ping": "https://zama-shai-book-library.edgeone.app/",
+    "statusNote": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app page is live, but its APK download is being fixed right now. Guest upload with admin approval, dark mode.",
+    "statusLabel": "Live",
+    "links": [
+      {
+        "label": "Open library (main)",
+        "href": "https://zama-shai-book-library.edgeone.app/"
+      },
+      {
+        "label": "Open library (Vercel copy)",
+        "href": "https://zama-shia-book-library.vercel.app/"
+      },
+      {
+        "label": "Android app page",
+        "href": "https://zama-shai-book-library.edgeone.app/app.html"
+      }
+    ]
+  },
+  "restaurant": {
+    "cat": "Websites",
+    "icon": "utensils",
+    "name": "Royal Cafe",
+    "ping": "https://the-spice-table-theta.vercel.app"
+  },
+  "bio-site": {
+    "cat": "Websites",
+    "icon": "user",
+    "name": "Bio website",
+    "ping": "https://mohammadzama111.github.io/"
+  },
+  "work-hub": {
+    "cat": "Websites",
+    "icon": "grid",
+    "name": "Work Hub",
+    "status": "live",
+    "statusLabel": "Live",
+    "statusNote": "Password-protected hub: every work's details, code and backups."
+  },
+  "ahkam-seekho": {
+    "cat": "Content",
+    "icon": "moon",
+    "name": "Ahkam Seekho",
+    "status": "live",
+    "statusLabel": "Running daily"
+  },
+  "reels": {
+    "cat": "Content",
+    "icon": "film",
+    "name": "Reels"
+  },
+  "instagram-system": {
+    "cat": "Content",
+    "icon": "camera",
+    "name": "Instagram system",
+    "status": "live",
+    "statusLabel": "Running"
+  },
+  "moral-reels": {
+    "cat": "Content",
+    "icon": "film",
+    "name": "Moral story reels"
+  },
+  "python-reels": {
+    "cat": "Content",
+    "icon": "code",
+    "name": "Python reels"
+  },
+  "padhai": {
+    "cat": "Content",
+    "icon": "cap",
+    "name": "Padhai (Class 10 Math)"
+  },
+  "github-apps": {
+    "cat": "Content",
+    "icon": "code",
+    "name": "GitHub apps",
+    "status": "live",
+    "statusLabel": "Running daily"
+  },
+  "zama-designs": {
+    "cat": "Business",
+    "icon": "brush",
+    "name": "Zama Designs"
+  },
+  "backups": {
+    "cat": "Safety",
+    "icon": "archive",
+    "name": "Backups"
+  },
+  "reel-maker-studio": {
+    "cat": "Archive",
+    "icon": "film",
+    "name": "Reel Maker Studio"
+  },
+  "zama-share": {
+    "cat": "Apps and AI",
+    "icon": "out",
+    "name": "Zama Share",
+    "status": "building",
+    "statusLabel": "In build",
+    "statusNote": "Share your own data with your own devices. One app, started 11 Dec 2026 (earlier called Online Hotspot). First proof: two phones, one page opens. Nothing live yet."
+  },
+  "status-site": {
+    "cat": "Websites",
+    "icon": "info",
+    "name": "Zama City Status",
+    "status": "live",
+    "statusLabel": "Live (private)",
+    "statusNote": "Private tracker for Zama City: every request, release and test report. Kept private, so no public link here."
+  }
 }

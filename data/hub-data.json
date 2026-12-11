@@ -949,7 +949,7 @@
     "end": "",
     "eta": "Complete once books are uploaded",
     "pct": null,
-    "note": "1,235 books visible of 1,241 rows (6 held back on purpose) on 11 Dec. EdgeOne site55 canonical, Vercel parked at site37 on purpose. Android app page live; its APK file returns 404 right now."
+    "note": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app page is live; its APK download is being fixed right now. Guest upload with admin approval, dark mode."
    },
    "closing": "Library 10 Dec 2026, up to 9:10 PM IST (1225 books). Other pages up to 9 Dec 2026."
   },
@@ -1952,7 +1952,7 @@
     "end": "",
     "eta": "When you say",
     "pct": null,
-    "note": "Marked live by the user on 8 Dec. Earlier note: paused on 4 Dec."
+    "note": "Marked live by the user on 8 Dec. App is live (11 Dec). Online voice runs on a free daily limit: short windows of answers, then the phone voice takes over."
    }
   },
   {
@@ -2396,6 +2396,6 @@
  },
  "today": {
   "date": "11 Dec 2026",
-  "text": "Husaini Library: 1,235 books visible of 1,241 rows (6 held back on purpose), site55 on EdgeOne with Vercel parked at site37 on purpose; Android app page live, guest upload with admin approval working, 60 underscore titles fixed. Zama Studio now lists every work, including the new Zama Share app, in build. Jarvis answers are down today: the server's AI key is missing."
+  "text": "Husaini Library: 1,235 books visible of 1,241 rows (6 held back on purpose), site55 on EdgeOne with Vercel parked at site37 on purpose; Android app page live, its APK download is being fixed, guest upload with admin approval working, 60 underscore titles fixed. Zama Studio now lists every work, including the new Zama Share app, in build. Jarvis online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that."
  }
 }
