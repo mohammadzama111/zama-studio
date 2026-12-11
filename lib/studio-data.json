@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T05:45:51.064Z",
- "hubUpdated": "11 Dec 2026",
+ "generatedAt": "2026-12-11T05:46:16.036Z",
+ "hubUpdated": "9 Dec 2026",
  "today": {
   "date": "11 Dec 2026",
   "text": "Husaini Library: 1,235 books visible of 1,241 rows (6 held back on purpose), site55 on EdgeOne with Vercel parked at site37 on purpose; Android app page live, guest upload with admin approval working, 60 underscore titles fixed. Zama Studio now lists every work (23 tiles), including the new Zama Share app, in build. Jarvis answers are down today: the server's AI key is missing."
@@ -53,8 +53,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 92,
-    "at": "2026-12-11T05:45:51.156Z"
+    "ms": 105,
+    "at": "2026-12-11T05:46:16.142Z"
    }
   },
   {
@@ -141,8 +141,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 50,
-    "at": "2026-12-11T05:45:51.206Z"
+    "ms": 106,
+    "at": "2026-12-11T05:46:16.248Z"
    }
   },
   {
@@ -192,16 +192,16 @@
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "APK check (11 Dec, 11:08 AM)",
-     "v": "The app page is live at /app.html, but the file behind its download button, /husaini-library.apk, returns 404 on both hosts right now (EdgeOne canonical and the Vercel mirror). So the download link..."
+     "t": "Library count (10 Dec, 8:11 PM)",
+     "v": "The library now has 1219 books (from the 10 Dec 8:11 PM report). Batch 40 added +6: Ahl-e-Bait (Hakim Maqbool Ahmad, 1927, Tareekh), Haqiqat Mazhab Shia Imamia (risala, 1893, Aqaid), Report..."
     },
     {
-     "t": "Shipped today, site41 to site55 (11 Dec)",
-     "v": "Android app card on the home page plus /app.html and /husaini-library.apk (697,941 bytes, sha256 verified, Android 5.0+); reader first page 7.4s to 3.3s; Next/Previous counter bug fixed; bookmark..."
+     "t": "site34 live on both hosts (10 Dec, 8:11 PM)",
+     "v": "Batch 40 is live as site34, md5 match on both hosts for books.html, index.html, version.txt and sitemap.xml. version.txt: \"site[number hidden]T14:37:25Z df110157330b\". The sitemap lists 1232 URLs...."
     },
     {
-     "t": "Categories (11 Dec, sum 1,235)",
-     "v": "Tareekh 597, Aqaid 229, Fiqh 89, Akhlaq 74, Tafseer/Quran 68, Dua/Ziyarat 66, Darsi 53, Science 29, Ahkam 14, Arabic 10, Urdu 6."
+     "t": "Library count (10 Dec, 7:10 PM)",
+     "v": "The library now has 1213 books (from the 10 Dec 7:10 PM report). Batch 39 added +6: Abaqat al-Anwar (jild 2, 1878, Aqaid), Abaqat al-Anwar (jild 5, 1882, Aqaid), Usul al-Shariah fi Aqaid al-Shia..."
     }
    ],
    "links": [
@@ -221,8 +221,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 453,
-    "at": "2026-12-11T05:45:51.659Z"
+    "ms": 1537,
+    "at": "2026-12-11T05:46:17.785Z"
    }
   },
   {
@@ -260,8 +260,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 49,
-    "at": "2026-12-11T05:45:51.708Z"
+    "ms": 224,
+    "at": "2026-12-11T05:46:18.009Z"
    }
   },
   {
@@ -632,8 +632,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 30,
-    "at": "2026-12-11T05:45:51.738Z"
+    "ms": 188,
+    "at": "2026-12-11T05:46:18.197Z"
    }
   },
   {
@@ -671,8 +671,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 50,
-    "at": "2026-12-11T05:45:51.788Z"
+    "ms": 103,
+    "at": "2026-12-11T05:46:18.300Z"
    }
   },
   {
