@@ -26,8 +26,15 @@ async function ping(url) {
     const local = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/hub-data.json'), 'utf8'));
     const have = new Set((hub.projects || []).map(p => p.slug));
     for (const p of local.projects || []) if (extra.includes(p.slug) && !have.has(p.slug)) hub.projects.push(p);
+    const ist = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
+    if (local.today && local.today.date && String(local.today.date).trim() === ist) hub.today = local.today;
   } catch (e) { console.error('extra works merge skipped', e.message); }
   const out = { generatedAt: new Date().toISOString(), hubUpdated: hub.updated || null, today: hub.today || null, works: [] };
+  // A stale "today" line is worse than none: keep it only when it is today in India.
+  try {
+    const istNow = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
+    if (!out.today || !out.today.date || String(out.today.date).trim() !== istNow) out.today = null;
+  } catch (e) { out.today = null; }
   for (const p of hub.projects) {
     const m = meta[p.slug] || { cat: 'Other', icon: 'grid', name: p.name };
     const st = p.st || {};

@@ -2428,7 +2428,7 @@
   ]
  },
  "today": {
-  "date": "9 Dec 2026",
-  "text": "Library: 990 books (788 at the start of the day), a new Science category with 21 books, site18 live on both Vercel and EdgeOne (byte-identical), the free-OCR track tested and closed (search stays on existing text layers), and the Telegram read-only route working again. All 4 OCR pilots and the first production run succeeded."
+  "date": "11 Dec 2026",
+  "text": "Husaini Library: 1,235 books visible of 1,241 rows (6 held back on purpose), site55 on EdgeOne with Vercel parked at site37 on purpose; Android app page live, guest upload with admin approval working, 60 underscore titles fixed. Zama Studio now lists every work (24 tiles), including the new Zama Share and Online Hotspot, both in build. Jarvis answers are down today: the server's AI key is missing."
  }
 }
