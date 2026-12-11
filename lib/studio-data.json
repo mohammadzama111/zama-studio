@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T05:51:40.797Z",
- "hubUpdated": "9 Dec 2026",
+ "generatedAt": "2026-12-11T06:15:34.759Z",
+ "hubUpdated": "11 Dec 2026",
  "today": {
   "date": "11 Dec 2026",
   "text": "Husaini Library: 1,235 books visible of 1,241 rows (6 held back on purpose), site55 on EdgeOne with Vercel parked at site37 on purpose; Android app is live with a 698 KB APK, guest upload with admin approval working, 60 underscore titles fixed. Zama Studio now lists every work, including the new Zama Share app, in build. Jarvis online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that."
@@ -14,7 +14,7 @@
    "blurb": "Your first open-world game. The new rebuild has its own page: Street Empire.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "Website v308 live. Maintenance only now, new features go into Street Empire.",
+   "note": "Website v5.308 live. APK V2 12.6 MB and APK V3 18.8 MB, both checked 8 Dec. Maintenance only now; new features go into Street Empire.",
    "pct": null,
    "start": "16 Nov 2026 (first mention)",
    "eta": "",
@@ -34,14 +34,6 @@
    ],
    "links": [
     {
-     "label": "Open the game",
-     "href": "https://zamacity.vercel.app/"
-    },
-    {
-     "label": "Download V2 APK",
-     "href": "https://zamacity.vercel.app/apk/zamacity-v2.apk"
-    },
-    {
      "label": "itch.io page",
      "href": "https://zamacity.itch.io/zama-city"
     },
@@ -53,8 +45,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 326,
-    "at": "2026-12-11T05:51:41.123Z"
+    "ms": 105,
+    "at": "2026-12-11T06:15:34.864Z"
    }
   },
   {
@@ -65,7 +57,7 @@
    "blurb": "Your new 3D open-world game. Being built in Godot, in phases.",
    "status": "building",
    "statusLabel": "Building",
-   "note": "Phase 1: done up to v0.1.16, roadmap goes to v0.1.20 (80% estimate). Next: v0.1.17 controls.",
+   "note": "In build, v0.1.188, APK 94 MB (10 Dec). Mission, bike and car are still being built; not yet tested on a real phone.",
    "pct": 80,
    "start": "2 Dec 2026",
    "eta": "5 to 6 Dec 2026 (estimate, up to v0.1.20)",
@@ -85,16 +77,12 @@
    ],
    "links": [
     {
-     "label": "APK v0.1.16",
-     "href": "https://github.com/mohammadzama111/zamacity/releases/download/v0.1.0-phase1/street-empire-v0.1.16-universal.apk"
+     "label": "Play on itch.io",
+     "href": "https://zamacity.itch.io/street-empire"
     },
     {
-     "label": "APK v0.1.15",
-     "href": "https://github.com/mohammadzama111/zamacity/releases/download/v0.1.0-phase1/street-empire-v0.1.15-universal.apk"
-    },
-    {
-     "label": "GitHub repo (private)",
-     "href": "https://github.com/mohammadzama111/zamacity"
+     "label": "Web preview",
+     "href": "https://zamacity.itch.io/zama-city-preview"
     }
    ]
   },
@@ -106,7 +94,7 @@
    "blurb": "Your own AI assistant: website, chat agent and Android app. Runs on free tools.",
    "status": "paused",
    "statusLabel": "Paused",
-   "note": "Paused by the user (8 Dec).",
+   "note": "Paused on your word (10 Dec). Website and APK 2.9 MB are still up; the work moved to Jarvis.",
    "pct": null,
    "start": "16 Nov 2026 (first mention)",
    "eta": "Not set (YouTube drafts, Google login test, end-to-end test left)",
@@ -127,22 +115,18 @@
    "links": [
     {
      "label": "Open Zama Assistant",
-     "href": "https://zama-assistant.vercel.app"
+     "href": "https://zama-assistant.vercel.app/"
     },
     {
-     "label": "Download APK",
+     "label": "APK 2.9 MB",
      "href": "https://zama-assistant.vercel.app/downloads/zama-assistant.apk"
-    },
-    {
-     "label": "Gateway test page",
-     "href": "https://zama-assistant.vercel.app/gateway-test"
     }
    ],
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 248,
-    "at": "2026-12-11T05:51:41.372Z"
+    "ms": 69,
+    "at": "2026-12-11T06:15:34.933Z"
    }
   },
   {
@@ -153,7 +137,7 @@
    "blurb": "Your own AI \"brain\" link. All apps, sites and bots can use it.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "Running with limits of 20 requests/min and 600/day, fallback chain of 4 free providers.",
+   "note": "Live (11 Dec): one AI route for all apps, 4 free providers, 20 requests a minute. Test page included.",
    "pct": null,
    "start": "4 Dec 2026",
    "eta": "",
@@ -186,27 +170,27 @@
    "blurb": "A free book house. Anyone can read and download. Upload needs a login.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app is live: 698 KB APK, signed. Guest upload with admin approval, dark mode.",
+   "note": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app live with a 698 KB signed APK. Both hosts run the same build. Guest upload with admin approval, dark mode.",
    "pct": null,
    "start": "28 Nov 2026",
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "Library count (10 Dec, 8:11 PM)",
-     "v": "The library now has 1219 books (from the 10 Dec 8:11 PM report). Batch 40 added +6: Ahl-e-Bait (Hakim Maqbool Ahmad, 1927, Tareekh), Haqiqat Mazhab Shia Imamia (risala, 1893, Aqaid), Report..."
+     "t": "APK check (11 Dec, 11:08 AM)",
+     "v": "The app page is live at /app.html, but the file behind its download button, /husaini-library.apk, returns 404 on both hosts right now (EdgeOne canonical and the Vercel mirror). So the download link..."
     },
     {
-     "t": "site34 live on both hosts (10 Dec, 8:11 PM)",
-     "v": "Batch 40 is live as site34, md5 match on both hosts for books.html, index.html, version.txt and sitemap.xml. version.txt: \"site[number hidden]T14:37:25Z df110157330b\". The sitemap lists 1232 URLs...."
+     "t": "Shipped today, site41 to site55 (11 Dec)",
+     "v": "Android app card on the home page plus /app.html and /husaini-library.apk (697,941 bytes, sha256 verified, Android 5.0+); reader first page 7.4s to 3.3s; Next/Previous counter bug fixed; bookmark..."
     },
     {
-     "t": "Library count (10 Dec, 7:10 PM)",
-     "v": "The library now has 1213 books (from the 10 Dec 7:10 PM report). Batch 39 added +6: Abaqat al-Anwar (jild 2, 1878, Aqaid), Abaqat al-Anwar (jild 5, 1882, Aqaid), Usul al-Shariah fi Aqaid al-Shia..."
+     "t": "Categories (11 Dec, sum 1,235)",
+     "v": "Tareekh 597, Aqaid 229, Fiqh 89, Akhlaq 74, Tafseer/Quran 68, Dua/Ziyarat 66, Darsi 53, Science 29, Ahkam 14, Arabic 10, Urdu 6."
     }
    ],
    "links": [
     {
-     "label": "Open library (main)",
+     "label": "Open library (EdgeOne, main)",
      "href": "https://zama-shai-book-library.edgeone.app/"
     },
     {
@@ -214,15 +198,15 @@
      "href": "https://zama-shia-book-library.vercel.app/"
     },
     {
-     "label": "Android app page (APK 698 KB)",
+     "label": "Android app page",
      "href": "https://zama-shai-book-library.edgeone.app/app.html"
     }
    ],
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1117,
-    "at": "2026-12-11T05:51:42.489Z"
+    "ms": 455,
+    "at": "2026-12-11T06:15:35.388Z"
    }
   },
   {
@@ -233,7 +217,7 @@
    "blurb": "QR menu, orders, kitchen, staff, bill. The website is real and runs on the internet, still in test stage.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "The new Royal Cafe design went live on 4 Dec. Real UPI and cash payments went live on 5 Dec. Real menu and photos are still pending. 7 Dec: PDF bill, owner daily earnings and today's special banner went live (PDF button and owner Settings not yet clicked on...",
+   "note": "Live in test stage (10 Dec): QR menu, order, kitchen, staff, bill, UPI and cash. Real menu and photos still to come.",
    "pct": null,
    "start": "27 Nov 2026",
    "eta": "Real menu, photos, payment: depends on your data, no date set",
@@ -260,8 +244,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 341,
-    "at": "2026-12-11T05:51:42.830Z"
+    "ms": 57,
+    "at": "2026-12-11T06:15:35.445Z"
    }
   },
   {
@@ -272,7 +256,7 @@
    "blurb": "Daily content on Shia rulings, Ahlebait history and Islamic knowledge. YouTube, Instagram and Facebook.",
    "status": "live",
    "statusLabel": "Running daily",
-   "note": "11 videos ready, 5 live. YouTube + Instagram + Facebook. Backup done on 4 Dec.",
+   "note": "22 videos on YouTube. Instagram locked since 10 Dec, the code goes to your phone. Facebook page live.",
    "pct": null,
    "start": "2 Dec 2026",
    "eta": "1 to 3 videos a day, no end date",
@@ -292,15 +276,15 @@
    ],
    "links": [
     {
-     "label": "Instagram",
-     "href": "https://instagram.com/ahkamseekho"
-    },
-    {
      "label": "YouTube",
-     "href": "https://youtube.com/@ahkamseekho"
+     "href": "https://www.youtube.com/@ahkamseekho"
     },
     {
-     "label": "Facebook Page",
+     "label": "Instagram (locked)",
+     "href": "https://www.instagram.com/ahkamseekho/"
+    },
+    {
+     "label": "Facebook page",
      "href": "https://www.facebook.com/profile.php?id=[number hidden]"
     }
    ]
@@ -313,7 +297,7 @@
    "blurb": "Your freelance design brand: video editing, posters, banners, YouTube thumbnails, reels editing.",
    "status": "blocked",
    "statusLabel": "Needs attention",
-   "note": "Instagram closed the account permanently on 4 Dec. Truelancer and HunarBox are running. No orders yet.",
+   "note": "Instagram was permanently disabled on 4 Dec. Truelancer gigs are in moderation; Threads is running.",
    "pct": null,
    "start": "Nov 2026 (date not certain)",
    "eta": "New Instagram: from your phone, no date set",
@@ -333,12 +317,8 @@
    ],
    "links": [
     {
-     "label": "Truelancer profile",
+     "label": "Truelancer",
      "href": "https://truelancer.com/freelancer/sayyedzama"
-    },
-    {
-     "label": "HunarBox (join page)",
-     "href": "https://hunarbox.in/become-freelancer/"
     },
     {
      "label": "Threads",
@@ -423,7 +403,7 @@
    "blurb": "AI cartoon moral story reels with a Hindi voice.",
    "status": "paused",
    "statusLabel": "Paused",
-   "note": "Paused on your word.",
+   "note": "Paused on your word; the profile is hidden right now.",
    "pct": null,
    "start": "13 Nov 2026 (first mention)",
    "eta": "When you say",
@@ -441,7 +421,12 @@
      "v": "Needs a new original story, not a retelling of an old one. Stories with human characters are also needed. Reel in the same format as the page."
     }
    ],
-   "links": []
+   "links": [
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/themoralstory_ai/"
+    }
+   ]
   },
   {
    "slug": "python-reels",
@@ -451,7 +436,7 @@
    "blurb": "Python typography reels, without faces.",
    "status": "paused",
    "statusLabel": "Paused",
-   "note": "Paused on your word.",
+   "note": "Paused on your word. Lessons 1 to 3 are made.",
    "pct": null,
    "start": "12 Nov 2026 (first mention)",
    "eta": "When you say",
@@ -479,7 +464,7 @@
    "blurb": "Hindi medium Math. Important board chapters and questions.",
    "status": "paused",
    "statusLabel": "Paused",
-   "note": "Class 10 Math (UP Board). When you say.",
+   "note": "Day 2 quiz sent on 10 Dec; waiting for your answers.",
    "pct": null,
    "start": "8 Nov 2026 (first mention)",
    "eta": "When you say",
@@ -507,7 +492,7 @@
    "blurb": "Free Android apps every day. Download links from the official release.",
    "status": "live",
    "statusLabel": "Running daily",
-   "note": "Daily search for free GitHub apps and bots.",
+   "note": "Daily list in chat: PocketPal, YTDLnis, NewPipe and Markor so far.",
    "pct": null,
    "start": "27 Nov 2026 (first mention)",
    "eta": "No end date (daily search)",
@@ -556,7 +541,7 @@
    "blurb": "Free bots that work in India, with privacy notes.",
    "status": "idea",
    "statusLabel": "Waiting",
-   "note": "3 new options found, your decision is needed.",
+   "note": "3 new options are waiting on your decision.",
    "pct": null,
    "start": "",
    "eta": "When you choose",
@@ -601,7 +586,7 @@
    "blurb": "Your public bio and search presence page, on GitHub Pages.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "Upgrade of all works' details and a professional look is in progress. It goes live only after a screenshot.",
+   "note": "Live (9 Dec) on GitHub Pages: your public profile and every work, for Google. Also linked from your X profile.",
    "pct": null,
    "start": "27 Nov 2026",
    "eta": "New design: 5 Dec 2026 (estimate)",
@@ -632,8 +617,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 162,
-    "at": "2026-12-11T05:51:42.992Z"
+    "ms": 326,
+    "at": "2026-12-11T06:15:35.771Z"
    }
   },
   {
@@ -644,7 +629,7 @@
    "blurb": "An Android app that controls the phone by voice. Live as of 8 Dec.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "App is live (11 Dec). Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that.",
+   "note": "App is live (11 Dec), APK 89.4 MB. Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that. The new Home, Chat and Voice update is not live yet.",
    "pct": null,
    "start": "27 Nov 2026 (first mention)",
    "eta": "When you say",
@@ -665,14 +650,18 @@
    "links": [
     {
      "label": "Open Jarvis",
-     "href": "https://jarvis-sigma-lac.vercel.app"
+     "href": "https://jarvis-sigma-lac.vercel.app/"
+    },
+    {
+     "label": "APK 89.4 MB",
+     "href": "https://jarvis-sigma-lac.vercel.app/jarvis.apk"
     }
    ],
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 165,
-    "at": "2026-12-11T05:51:43.157Z"
+    "ms": 359,
+    "at": "2026-12-11T06:15:36.131Z"
    }
   },
   {
@@ -683,7 +672,7 @@
    "blurb": "A bot that watches all your websites.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "First scan was at 2:53 on 4 Dec. A report every morning.",
+   "note": "Runs every morning and reports whether each site is up.",
    "pct": null,
    "start": "4 Dec 2026",
    "eta": "",
@@ -711,7 +700,7 @@
    "blurb": "Each site's code and important files kept safe in two places.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "Two copies: GitHub and Drive. Some things are still pending, written on the backups page.",
+   "note": "14 repos plus the library and the cafe, on GitHub and in Drive, every night.",
    "pct": null,
    "start": "4 Dec 2026",
    "eta": "Next refresh: 11 Dec 2026 (estimate, every week)",
@@ -767,7 +756,7 @@
    "blurb": "This private hub. Every work's code, details and backup is here.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "Password-protected hub: every work's details, code and backups.",
+   "note": "Live and password protected (11 Dec). Every work's code, details and backups sit behind it.",
    "pct": null,
    "start": "2 Dec 2026",
    "eta": "4 Dec 2026 (today)",
@@ -795,7 +784,7 @@
    "blurb": "Your own data, shared with your own devices. New Android app, in build.",
    "status": "building",
    "statusLabel": "In build",
-   "note": "Share your own data with your own devices. One app, started 11 Dec 2026 (earlier called Online Hotspot). First proof: two phones, one page opens. Nothing live yet.",
+   "note": "Started 11 Dec 2026. One app (earlier called Online Hotspot). First proof: two phones, one page opens.",
    "pct": null,
    "start": "11 Dec 2026",
    "eta": "No date set",
@@ -823,7 +812,7 @@
    "blurb": "Private tracker for every Zama City request, release and test report.",
    "status": "live",
    "statusLabel": "Live (private)",
-   "note": "Private tracker for Zama City: every request, release and test report. Kept private, so no public link here.",
+   "note": "Live, private. Every Zama City request, release and test report.",
    "pct": null,
    "start": "16 Nov 2026",
    "eta": "",
@@ -831,6 +820,227 @@
     {
      "t": "Live",
      "v": "Private page with live / built-not-live / not-built split and per-update details. Grows with every release."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "zama-studio",
+   "name": "Zama Studio",
+   "cat": "Websites",
+   "icon": "grid",
+   "blurb": "All works in one app: tiles, true status, links and search.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Live (11 Dec). Reads the same data file as the Work Hub.",
+   "pct": null,
+   "start": "",
+   "eta": "",
+   "recent": [
+    {
+     "t": "What it is",
+     "v": "Every work in one place: tile, status, what it does, links and search. Built from the hub data file."
+    }
+   ],
+   "links": [
+    {
+     "label": "Open Zama Studio",
+     "href": "https://zama-studio.vercel.app/"
+    }
+   ],
+   "check": {
+    "ok": true,
+    "code": 200,
+    "ms": 308,
+    "at": "2026-12-11T06:15:36.440Z"
+   }
+  },
+  {
+   "slug": "zama-agents",
+   "name": "Zama Agents",
+   "cat": "Apps and AI",
+   "icon": "code",
+   "blurb": "Public repo of the agent personas used for the game, site, library and reels.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Public repo since 8 Dec.",
+   "pct": null,
+   "start": "",
+   "eta": "",
+   "recent": [
+    {
+     "t": "What it is",
+     "v": "The agent personas behind the game, site, library and reels, kept in one public repo."
+    }
+   ],
+   "links": [
+    {
+     "label": "GitHub repo",
+     "href": "https://github.com/mohammadzama111/zama-agents"
+    }
+   ],
+   "check": {
+    "ok": true,
+    "code": 200,
+    "ms": 421,
+    "at": "2026-12-11T06:15:36.861Z"
+   }
+  },
+  {
+   "slug": "ethical-hacker",
+   "name": "Ethical Hacker app",
+   "cat": "Apps and AI",
+   "icon": "shield",
+   "blurb": "An app that teaches ethical hacking in a hacker-style interface.",
+   "status": "building",
+   "statusLabel": "In build",
+   "note": "Started 10 Dec. Design screens done; no working app yet.",
+   "pct": null,
+   "start": "",
+   "eta": "",
+   "recent": [
+    {
+     "t": "Where it is",
+     "v": "Design screens only (10 Dec). No link to share yet."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "library-app",
+   "name": "Husaini Library app",
+   "cat": "Apps and AI",
+   "icon": "book",
+   "blurb": "The Husaini Library on your phone: 1,235 books inside the app, synced with the site.",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Live (11 Dec): 698 KB signed APK.",
+   "pct": null,
+   "start": "",
+   "eta": "",
+   "recent": [
+    {
+     "t": "What it is",
+     "v": "Library app for Android. Books travel inside the app and it syncs with the site, so new books reach the phone."
+    },
+    {
+     "t": "Download",
+     "v": "698 KB signed APK, Android 5.0 and later. The same file is on the site and on the mirror."
+    }
+   ],
+   "links": [
+    {
+     "label": "Android app page",
+     "href": "https://zama-shai-book-library.edgeone.app/app.html"
+    },
+    {
+     "label": "APK 698 KB",
+     "href": "https://zama-shai-book-library.edgeone.app/husaini-library.apk"
+    }
+   ],
+   "check": {
+    "ok": true,
+    "code": 200,
+    "ms": 252,
+    "at": "2026-12-11T06:15:37.113Z"
+   }
+  },
+  {
+   "slug": "work-hub-old",
+   "name": "Work Hub (old page)",
+   "cat": "Websites",
+   "icon": "grid",
+   "blurb": "The older hub page: one shortcut per work, with a message button.",
+   "status": "live",
+   "statusLabel": "Live (private)",
+   "note": "Private Files page, kept for old shortcuts.",
+   "pct": null,
+   "start": "",
+   "eta": "",
+   "recent": [
+    {
+     "t": "What it is",
+     "v": "Older shortcut page, one per work, with a message button. Still works, private."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "islam-ki-tareekh",
+   "name": "Islam Ki Tareekh",
+   "cat": "Content",
+   "icon": "video",
+   "blurb": "Second YouTube channel: Nabi Ibrahim, Nabi Yunus, Ashab-e-Kahf.",
+   "status": "live",
+   "statusLabel": "Live, link missing",
+   "note": "8 videos by 10 Dec (4 unlisted). Link not found yet.",
+   "pct": null,
+   "start": "",
+   "eta": "",
+   "recent": [
+    {
+     "t": "Where it is",
+     "v": "YouTube channel running, 8 videos by 10 Dec, 4 unlisted. Link not found, so none is shown."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "kitab-pdf",
+   "name": "Kitab tarjuma PDFs",
+   "cat": "Content",
+   "icon": "book",
+   "blurb": "Urdu translations with irab: Tabsirat al-Mutallimin (420 pages) and Hidayat-un-Nahw (2 parts, 312 pages).",
+   "status": "live",
+   "statusLabel": "In Drive",
+   "note": "In Drive, no public link.",
+   "pct": null,
+   "start": "",
+   "eta": "",
+   "recent": [
+    {
+     "t": "What it is",
+     "v": "Tabsirat al-Mutallimin (420 pages) and Hidayat-un-Nahw (2 parts, 312 pages), Urdu translation with irab."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "class10-pdf",
+   "name": "Class 10 PDFs",
+   "cat": "Content",
+   "icon": "file",
+   "blurb": "Math 58 lessons with an exam toolkit, and 5 Science sets from Basics to Environment.",
+   "status": "live",
+   "statusLabel": "In chat",
+   "note": "Sent in chat, no public link.",
+   "pct": null,
+   "start": "",
+   "eta": "",
+   "recent": [
+    {
+     "t": "What it is",
+     "v": "Math: 58 lessons plus an exam toolkit. Science: 5 sets, Basics to Environment."
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "documents-set",
+   "name": "Documents set",
+   "cat": "Business",
+   "icon": "file",
+   "blurb": "Resume, cover letter, invoice, quotation, privacy policy, portfolio and the rest of the work papers.",
+   "status": "live",
+   "statusLabel": "In Drive",
+   "note": "In Drive, no public link.",
+   "pct": null,
+   "start": "",
+   "eta": "",
+   "recent": [
+    {
+     "t": "What it is",
+     "v": "Resume, cover letter, invoice, quotation, privacy policy, portfolio and the other work papers."
     }
    ],
    "links": []
