@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-12T00:12:14.297Z",
- "hubUpdated": "11 Dec 2026",
+ "generatedAt": "2026-12-12T18:42:34.189Z",
+ "hubUpdated": "12 Dec 2026",
  "today": null,
- "countNote": "32 works: the 29 in the list (25 works plus 4 with no link yet) and 3 more that are not on it (Reels, the Instagram system, and Reel Maker Studio, which is closed).",
+ "countNote": "33 works: the 30 in the list (20 works plus 10 with no link yet) and 3 more that are not on it (Reels, the Instagram system, and Reel Maker Studio, which is closed).",
  "works": [
   {
    "slug": "zama-city",
@@ -18,16 +18,16 @@
    "eta": "",
    "recent": [
     {
-     "t": "Itch page date stamp (11 Dec, 12:40 PM)",
-     "v": "The itch.io page now carries a build date: \"build uploaded to itch.io on 8 December 2026\", so a visitor can see how fresh the build is. Nothing else on the page changed."
-    },
-    {
      "t": "Visitor tracking (6 Dec)",
      "v": "Visitor tracking is being added to the game, as part of tracking on all sites (library, cafe, bio, game)."
     },
     {
      "t": "New rebuild",
      "v": "On 2 Dec 2026 you decided to rebuild Zama City from scratch. The new game is being made under the name Street Empire and has its own page. The old game stays live until the new one is ready."
+    },
+    {
+     "t": "Live on the website",
+     "v": "Version 308"
     }
    ],
    "links": [
@@ -43,8 +43,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 122,
-    "at": "2026-12-12T00:12:14.420Z"
+    "ms": 168,
+    "at": "2026-12-12T18:42:34.358Z"
    }
   },
   {
@@ -58,19 +58,19 @@
    "note": "In build. itch.io serves v0.1.194 at 96 MB, checked from outside on 11 Dec; the older 0.1.188 is hidden there. The browser build on that page is still 0.1.188, so web and download are not the same build. The zama-city-preview page was deleted. Not yet tested...",
    "pct": 80,
    "start": "2 Dec 2026",
-   "eta": "5 to 6 Dec 2026 (estimate, up to v0.1.20)",
+   "eta": "",
    "recent": [
     {
-     "t": "Itch builds (11 Dec, 12:40 PM)",
-     "v": "zamacity/street-empire serves v0.1.194, 96 MB, verified from outside (the page shows v0.1.194 and 96 MB). The old 0.1.188 is hidden on itch. The browser build on that page is still 0.1.188. The..."
+     "t": "v0.1.207 live on itch (12 Dec, 9:08 PM)",
+     "v": "Checked on the itch page at 9:08 PM IST: three APKs are published together, all uploaded minutes before - street-empire-v0.1.207-armv7.apk (140 MB), street-empire-v0.1.207-arm64.apk (139 MB) and..."
+    },
+    {
+     "t": "Old builds removed from this page (12 Dec)",
+     "v": "The v0.1.15 and v0.1.16 APK links were removed on purpose, so nobody taps an old file and installs a month-old build. The itch page is the only build link here now."
     },
     {
      "t": "Visitor tracking (6 Dec)",
      "v": "Visitor tracking is being added to the game, as part of tracking on all sites (library, cafe, bio, game)."
-    },
-    {
-     "t": "Mixamo and animations (6 Dec)",
-     "v": "The Mixamo Adobe ID was approved. Work on realistic animations has started."
     }
    ],
    "links": [
@@ -119,8 +119,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 64,
-    "at": "2026-12-12T00:12:14.484Z"
+    "ms": 149,
+    "at": "2026-12-12T18:42:34.507Z"
    }
   },
   {
@@ -170,16 +170,16 @@
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "Host versions (11 Dec, 4:11 PM)",
-     "v": "Both hosts now serve the same build, checked by fetching version.txt at 4:11 PM. Earlier today the Vercel copy was parked behind live; it caught up this afternoon. Same APK bytes on both. Still not..."
+     "t": "Listen detail (12 Dec, 11:13 PM)",
+     "v": "babf15c21510 (کتاب توحید شیخ صدوق, 1,137 pages, 4,592 chunks) me ek chunk voice service ne refuse kiya - 4,593 me se 1, yaani 0.02%. Baaki kitab poori chalti hai. Chaudahvin kitab b09cafe437 (اعمال..."
     },
     {
-     "t": "Open risk: the repo cannot restore what is live (11 Dec)",
-     "v": "The repo's newest build folder is many builds behind what the live site serves, and VERCEL_MIRROR.md is not committed. A restore from the repo today would bring back an old version, so the repo is..."
+     "t": "Publish gate (12 Dec, 11:13 PM)",
+     "v": "Repo ab sirf backup nahi, publish gate bhi hai. Husaini Library canonical host: the build 2026-12-12T17:07:02Z ba216b64fef5 (EdgeOne), shelf 1,320, 14 listenable books. Vercel mirror: the build. (Ye..."
     },
     {
-     "t": "Read aloud and OCR (11 Dec, live)",
-     "v": "Read aloud is live: sentence-level audio, Urdu neural voice, whole book or one page, with the first queued book finished. Scanned Urdu books now have a tested OCR route (page images with markers..."
+     "t": "Listen (12 Dec, 10:18 PM)",
+     "v": "Listen: 13 kitabein live aur chal rahi hain. Aakhri approved kitab babf15c21510 (کتاب توحید شیخ صدوق) bhi poori hui - 1,137 pages, 4,592 chunks. Ek hi chunk (page 3, chunk 5) voice service har baar..."
     }
    ],
    "links": [
@@ -199,8 +199,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 497,
-    "at": "2026-12-12T00:12:14.981Z"
+    "ms": 971,
+    "at": "2026-12-12T18:42:35.478Z"
    }
   },
   {
@@ -238,8 +238,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 100,
-    "at": "2026-12-12T00:12:15.081Z"
+    "ms": 127,
+    "at": "2026-12-12T18:42:35.605Z"
    }
   },
   {
@@ -586,16 +586,16 @@
    "eta": "New design: 5 Dec 2026 (estimate)",
    "recent": [
     {
+     "t": "Zama Designs card closed (12 Dec)",
+     "v": "The Zama Designs card now says the Instagram account was permanently disabled on 4 Dec 2026 and no new orders are taken. The disabled handle was removed from the page, the Follow grid and the..."
+    },
+    {
      "t": "Zama Studio card (8 Dec, live)",
      "v": "A Zama Studio card was added as the last work on the bio site, linking to zama-studio.vercel.app. Commit 3d398ac, live after the Pages build, 9:22 PM IST."
     },
     {
      "t": "Visitor tracking (6 Dec)",
      "v": "Visitor tracking is being added to the bio website, as part of tracking on all sites (library, cafe, bio, game)."
-    },
-    {
-     "t": "Live",
-     "v": "The bio page is live on GitHub Pages (27 Nov 2026). Only Jalalpur, Ambedkar Nagar is written publicly."
     }
    ],
    "links": [
@@ -611,8 +611,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 148,
-    "at": "2026-12-12T00:12:15.229Z"
+    "ms": 188,
+    "at": "2026-12-12T18:42:35.794Z"
    }
   },
   {
@@ -629,16 +629,16 @@
    "eta": "When you say",
    "recent": [
     {
-     "t": "APK download broken (11 Dec)",
-     "v": "The site is live, but its own Download APK button and the /jarvis.apk link point at a file that is not there: the URL returns 404 and the repo has no .apk. Checked 11 Dec 2:22 PM. It needs the real..."
-    },
-    {
-     "t": "Settings rebuild (11 Dec, 12:40 PM)",
-     "v": "Settings are being rebuilt to a standard app settings layout. In progress, not live, not finished."
+     "t": "APK moved (12 Dec)",
+     "v": "The APK left the website: it is now at huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/jarvis-builds/jarvis-3.2-universal.apk, 89.4 MB, Android build 3.2 universal. The old..."
     },
     {
      "t": "What it is",
      "v": "Online and offline assistant: realistic voice, answers any question, controls the phone by voice (messages, YouTube, apps, reels scrolling). Hindi, English, Roman Hindi. Hacking-style UI."
+    },
+    {
+     "t": "Situation",
+     "v": "Live. The user marked it live on 8 Dec. History: a first test APK was made and the install failed, it was paused on 27 Nov, and the master prompt .txt was given."
     }
    ],
    "links": [
@@ -650,8 +650,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 67,
-    "at": "2026-12-12T00:12:15.296Z"
+    "ms": 342,
+    "at": "2026-12-12T18:42:36.136Z"
    }
   },
   {
@@ -752,16 +752,16 @@
    "eta": "4 Dec 2026 (today)",
    "recent": [
     {
-     "t": "Vercel deploy cap - standing note (11 Dec)",
-     "v": "The free plan allows 100 deployments a day for the whole account, not per project. When it is spent every project is refused for 24 hours, so a plan that needs a deploy checks the cap first. One..."
-    },
-    {
      "t": "GitHub repos for all works (8 Dec, started)",
      "v": "The user asked at 9:23 PM that every work shown on Zama Studio gets its code in a GitHub repo. Plan approved: private by default, public only for Studio and the bio site. Work Hub and the Shia Books..."
     },
     {
      "t": "Daily improvement rule (6 Dec)",
      "v": "New rule: every site gets one improvement each day. Every new detail of every website and work item is logged in this hub."
+    },
+    {
+     "t": "Full inventory",
+     "v": "On 4 Dec 2026 pages for all works were added: Street Empire, AI Gateway, Security watcher, Backups, Instagram system, Moral reels, Python reels, Reel Maker Studio, Jarvis. A full report every..."
     }
    ],
    "links": []
@@ -771,28 +771,33 @@
    "name": "Zama Share",
    "cat": "Apps and AI",
    "icon": "out",
-   "blurb": "Your own data, shared with your own devices. New Android app, in build.",
+   "blurb": "Share data and internet between your own phones over an encrypted tunnel. It was earlier called Online...",
    "status": "building",
    "statusLabel": "In build",
    "note": "Started 11 Dec 2026. One app (earlier called Online Hotspot). First proof: two phones, one page opens.",
    "pct": null,
    "start": "11 Dec 2026",
-   "eta": "No date set",
+   "eta": "",
    "recent": [
     {
-     "t": "Started (11 Dec)",
-     "v": "Asked for on 11 Dec 2026 as an \"online hotspot\" app, then named Zama Share: one phone shares its own data with your other devices through an encrypted tunnel. Zama Share and Online Hotspot are the..."
+     "t": "Situation",
+     "v": "Started 11 Dec 2026. An APK exists and was sent to you directly at 10:18 AM on 12 Dec: Zama Share 0.6.7, 25 MB, universal debug build. There is no public page for it yet, and it is a debug build,..."
     },
     {
-     "t": "First proof",
-     "v": "Two phones, your data, one page opens. Relay, provider and receiver come after that."
+     "t": "Where the APK is",
+     "v": "huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/zama-share-builds/1-ZamaShare-0.6.7-universal-debug.apk (checked 12 Dec, 200, 25 MB)."
     },
     {
-     "t": "Decisions",
-     "v": "Named Zama Share and described honestly as data sharing, not free internet. Free only: a free relay first, a paid VPS only if a 24x7 tunnel is really needed."
+     "t": "Same app",
+     "v": "Zama Share and Online Hotspot are the same app. Do not count them twice."
     }
    ],
-   "links": []
+   "links": [
+    {
+     "label": "APK 0.6.7 (debug, direct link)",
+     "href": "https://huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/zama-share-builds/1-ZamaShare-0.6.7-universal-debug.apk"
+    }
+   ]
   },
   {
    "slug": "status-site",
@@ -829,7 +834,7 @@
    "recent": [
     {
      "t": "What it is",
-     "v": "Every work in one place: tile, status, what it does, links and search. Built from the hub data file."
+     "v": "Every work in one place: tile, status, what it does, links and search. The hub's data file is baked into the page when it is deployed."
     }
    ],
    "links": [
@@ -841,8 +846,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 334,
-    "at": "2026-12-12T00:12:15.631Z"
+    "ms": 300,
+    "at": "2026-12-12T18:42:36.436Z"
    }
   },
   {
@@ -872,8 +877,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 854,
-    "at": "2026-12-12T00:12:16.485Z"
+    "ms": 686,
+    "at": "2026-12-12T18:42:37.122Z"
    }
   },
   {
@@ -931,8 +936,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 56,
-    "at": "2026-12-12T00:12:16.541Z"
+    "ms": 933,
+    "at": "2026-12-12T18:42:38.056Z"
    }
   },
   {
@@ -950,7 +955,11 @@
    "recent": [
     {
      "t": "What it is",
-     "v": "Older shortcut page, one per work, with a message button. Still works, private."
+     "v": "Older shortcut page, one per work, with a message button."
+    },
+    {
+     "t": "Checked (12 Dec 2026)",
+     "v": "The link opens and the page works. It is private: it opens for you, not for anyone else. Its header still says 32 projects, though the cards under it show current status, so trust the cards and not..."
     }
    ],
    "links": []
@@ -1034,6 +1043,59 @@
     }
    ],
    "links": []
+  },
+  {
+   "slug": "site-apps",
+   "name": "Android apps for my websites",
+   "cat": "Other",
+   "icon": "grid",
+   "blurb": "Real Android apps for five live websites: The Royal Cafe, Zama Studio, Zama Work Hub, the bio site and Zama...",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Waiting on one real-phone install test.",
+   "pct": null,
+   "start": "12 Dec 2026",
+   "eta": "",
+   "recent": [
+    {
+     "t": "What is built",
+     "v": "Five apps, v1.0.0 (Zama Studio v1.0.1): com.zama.royalcafe, com.zama.studio, com.zama.workhub, com.zama.bio, com.zama.assistant. Built 12 Dec 2026."
+    },
+    {
+     "t": "Why not a shortcut",
+     "v": "Each app has its own launcher icon at every density, a branded splash with the site logo, no browser bar, back that walks the site history then asks for a second press to exit, a \"You are offline\"..."
+    },
+    {
+     "t": "Checked",
+     "v": "Every APK: package, label and launcher activity resolve; Android 5.0+; signed v1+v2+v3; no native libraries, so it runs on a 32-bit phone like the Infinix. The sites answer 200 to an Android WebView..."
+    }
+   ],
+   "links": [
+    {
+     "label": "The Royal Cafe app (APK)",
+     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/royalcafe-1.0.0.apk"
+    },
+    {
+     "label": "Zama Studio app (APK)",
+     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/studio-1.0.1.apk"
+    },
+    {
+     "label": "Zama Work Hub app (APK)",
+     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/workhub-1.0.0.apk"
+    },
+    {
+     "label": "Bio site app (APK)",
+     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/bio-1.0.0.apk"
+    },
+    {
+     "label": "Zama Assistant app (APK)",
+     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/assistant-1.0.0.apk"
+    },
+    {
+     "label": "All APKs on GitHub",
+     "href": "https://github.com/mohammadzama111/zama-apps"
+    }
+   ]
   }
  ]
 }
