@@ -20,15 +20,11 @@
     "cat": "Games",
     "icon": "car",
     "name": "Street Empire",
-    "statusNote": "In build, v0.1.188, APK 94 MB (10 Dec). Mission, bike and car are still being built; not yet tested on a real phone.",
+    "statusNote": "In build. itch.io serves v0.1.194 at 96 MB, checked from outside on 11 Dec; the older 0.1.188 is hidden there. The browser build on that page is still 0.1.188, so web and download are not the same build. The zama-city-preview page was deleted. Not yet tested on a real phone. The old web preview (zamacity.itch.io/zama-city-preview) was deleted from itch and returns 404 on 11 Dec, so its link is gone.",
     "links": [
       {
         "label": "Play on itch.io",
         "href": "https://zamacity.itch.io/street-empire"
-      },
-      {
-        "label": "Web preview",
-        "href": "https://zamacity.itch.io/zama-city-preview"
       }
     ]
   },
@@ -69,16 +65,12 @@
     "name": "Jarvis",
     "status": "live",
     "statusLabel": "Live",
-    "statusNote": "App is live (11 Dec), APK 89.4 MB. Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that. The new Home, Chat and Voice update is not live yet.",
+    "statusNote": "App is live (11 Dec), APK 89.4 MB. Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that. Settings are being rebuilt to a standard app settings layout; that is in progress, not done. The new Home, Chat and Voice update is not live yet. APK download is broken as of 11 Dec: /jarvis.apk returns 404 and the repo has no .apk file, only the header rule. The site itself is up.",
     "ping": "https://jarvis-sigma-lac.vercel.app",
     "links": [
       {
         "label": "Open Jarvis",
         "href": "https://jarvis-sigma-lac.vercel.app/"
-      },
-      {
-        "label": "APK 89.4 MB",
-        "href": "https://jarvis-sigma-lac.vercel.app/jarvis.apk"
       }
     ]
   },
@@ -137,7 +129,7 @@
     "icon": "book",
     "name": "Husaini Library",
     "ping": "https://zama-shai-book-library.edgeone.app/",
-    "statusNote": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app live with a 698 KB signed APK. Both hosts run the same build. Guest upload with admin approval, dark mode.",
+    "statusNote": "1,235 books visible of 1,241 rows, 11 Dec. Both hosts now serve the same build (checked 4:11 PM). Read aloud is live (sentence-level, Urdu neural voice), the Android app is live with a 698 KB signed APK, guest upload goes to admin approval, and the slow reader cause is fixed. Open risk: the repo is many builds behind live and would restore an old build.",
     "statusLabel": "Live",
     "links": [
       {
@@ -421,8 +413,8 @@
     "cat": "Apps and AI",
     "icon": "code",
     "name": "Zama Agents",
-    "status": "live",
-    "statusLabel": "Live",
+    "status": "done",
+    "statusLabel": "Public repo, no site",
     "ping": "https://github.com/mohammadzama111/zama-agents",
     "statusNote": "Public repo since 8 Dec.",
     "links": [
@@ -479,7 +471,7 @@
     "cat": "Content",
     "icon": "book",
     "name": "Kitab tarjuma PDFs",
-    "status": "live",
+    "status": "done",
     "statusLabel": "In Drive",
     "statusNote": "In Drive, no public link."
   },
@@ -487,7 +479,7 @@
     "cat": "Content",
     "icon": "file",
     "name": "Class 10 PDFs",
-    "status": "live",
+    "status": "done",
     "statusLabel": "In chat",
     "statusNote": "Sent in chat, no public link."
   },
@@ -495,7 +487,7 @@
     "cat": "Business",
     "icon": "file",
     "name": "Documents set",
-    "status": "live",
+    "status": "done",
     "statusLabel": "In Drive",
     "statusNote": "In Drive, no public link."
   }

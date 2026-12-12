@@ -1,7 +1,8 @@
 {
- "generatedAt": "2026-12-11T19:55:55.195Z",
+ "generatedAt": "2026-12-12T00:12:14.297Z",
  "hubUpdated": "11 Dec 2026",
  "today": null,
+ "countNote": "32 works: the 29 in the list (25 works plus 4 with no link yet) and 3 more that are not on it (Reels, the Instagram system, and Reel Maker Studio, which is closed).",
  "works": [
   {
    "slug": "zama-city",
@@ -17,16 +18,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "Itch page date stamp (11 Dec, 12:40 PM)",
+     "v": "The itch.io page now carries a build date: \"build uploaded to itch.io on 8 December 2026\", so a visitor can see how fresh the build is. Nothing else on the page changed."
+    },
+    {
      "t": "Visitor tracking (6 Dec)",
      "v": "Visitor tracking is being added to the game, as part of tracking on all sites (library, cafe, bio, game)."
     },
     {
      "t": "New rebuild",
      "v": "On 2 Dec 2026 you decided to rebuild Zama City from scratch. The new game is being made under the name Street Empire and has its own page. The old game stays live until the new one is ready."
-    },
-    {
-     "t": "Live on the website",
-     "v": "Version 308"
     }
    ],
    "links": [
@@ -42,8 +43,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 109,
-    "at": "2026-12-11T19:55:55.305Z"
+    "ms": 122,
+    "at": "2026-12-12T00:12:14.420Z"
    }
   },
   {
@@ -54,11 +55,15 @@
    "blurb": "Your new 3D open-world game. Being built in Godot, in phases.",
    "status": "building",
    "statusLabel": "Building",
-   "note": "In build, v0.1.188, APK 94 MB (10 Dec). Mission, bike and car are still being built; not yet tested on a real phone.",
+   "note": "In build. itch.io serves v0.1.194 at 96 MB, checked from outside on 11 Dec; the older 0.1.188 is hidden there. The browser build on that page is still 0.1.188, so web and download are not the same build. The zama-city-preview page was deleted. Not yet tested...",
    "pct": 80,
    "start": "2 Dec 2026",
    "eta": "5 to 6 Dec 2026 (estimate, up to v0.1.20)",
    "recent": [
+    {
+     "t": "Itch builds (11 Dec, 12:40 PM)",
+     "v": "zamacity/street-empire serves v0.1.194, 96 MB, verified from outside (the page shows v0.1.194 and 96 MB). The old 0.1.188 is hidden on itch. The browser build on that page is still 0.1.188. The..."
+    },
     {
      "t": "Visitor tracking (6 Dec)",
      "v": "Visitor tracking is being added to the game, as part of tracking on all sites (library, cafe, bio, game)."
@@ -66,20 +71,12 @@
     {
      "t": "Mixamo and animations (6 Dec)",
      "v": "The Mixamo Adobe ID was approved. Work on realistic animations has started."
-    },
-    {
-     "t": "Name",
-     "v": "You chose the name 'Street Empire Open World City', not 'Zama'."
     }
    ],
    "links": [
     {
      "label": "Play on itch.io",
      "href": "https://zamacity.itch.io/street-empire"
-    },
-    {
-     "label": "Web preview",
-     "href": "https://zamacity.itch.io/zama-city-preview"
     }
    ]
   },
@@ -122,8 +119,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 106,
-    "at": "2026-12-11T19:55:55.412Z"
+    "ms": 64,
+    "at": "2026-12-12T00:12:14.484Z"
    }
   },
   {
@@ -167,22 +164,22 @@
    "blurb": "A free book house. Anyone can read and download. Upload needs a login.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "1,235 books visible of 1,241 rows (6 held back on purpose), 11 Dec. Android app live with a 698 KB signed APK. Both hosts run the same build. Guest upload with admin approval, dark mode.",
+   "note": "1,235 books visible of 1,241 rows, 11 Dec. Both hosts now serve the same build (checked 4:11 PM). Read aloud is live (sentence-level, Urdu neural voice), the Android app is live with a 698 KB signed APK, guest upload goes to admin approval, and the slow...",
    "pct": null,
    "start": "28 Nov 2026",
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "APK check (11 Dec, 11:08 AM)",
-     "v": "The app page is live at /app.html, but the file behind its download button, /husaini-library.apk, returns 404 on both hosts right now (EdgeOne canonical and the Vercel mirror). So the download link..."
+     "t": "Host versions (11 Dec, 4:11 PM)",
+     "v": "Both hosts now serve the same build, checked by fetching version.txt at 4:11 PM. Earlier today the Vercel copy was parked behind live; it caught up this afternoon. Same APK bytes on both. Still not..."
     },
     {
-     "t": "Shipped today, site41 to site55 (11 Dec)",
-     "v": "Android app card on the home page plus /app.html and /husaini-library.apk (697,941 bytes, sha256 verified, Android 5.0+); reader first page 7.4s to 3.3s; Next/Previous counter bug fixed; bookmark..."
+     "t": "Open risk: the repo cannot restore what is live (11 Dec)",
+     "v": "The repo's newest build folder is many builds behind what the live site serves, and VERCEL_MIRROR.md is not committed. A restore from the repo today would bring back an old version, so the repo is..."
     },
     {
-     "t": "Categories (11 Dec, sum 1,235)",
-     "v": "Tareekh 597, Aqaid 229, Fiqh 89, Akhlaq 74, Tafseer/Quran 68, Dua/Ziyarat 66, Darsi 53, Science 29, Ahkam 14, Arabic 10, Urdu 6."
+     "t": "Read aloud and OCR (11 Dec, live)",
+     "v": "Read aloud is live: sentence-level audio, Urdu neural voice, whole book or one page, with the first queued book finished. Scanned Urdu books now have a tested OCR route (page images with markers..."
     }
    ],
    "links": [
@@ -202,8 +199,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1814,
-    "at": "2026-12-11T19:55:57.226Z"
+    "ms": 497,
+    "at": "2026-12-12T00:12:14.981Z"
    }
   },
   {
@@ -241,8 +238,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 59,
-    "at": "2026-12-11T19:55:57.285Z"
+    "ms": 100,
+    "at": "2026-12-12T00:12:15.081Z"
    }
   },
   {
@@ -282,7 +279,7 @@
     },
     {
      "label": "Facebook page",
-     "href": "https://www.facebook.com/profile.php?id=[number hidden]"
+     "href": "https://www.facebook.com/profile.php?id=61597217308558"
     }
    ]
   },
@@ -614,8 +611,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 74,
-    "at": "2026-12-11T19:55:57.359Z"
+    "ms": 148,
+    "at": "2026-12-12T00:12:15.229Z"
    }
   },
   {
@@ -626,39 +623,35 @@
    "blurb": "An Android app that controls the phone by voice. Live as of 8 Dec.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "App is live (11 Dec), APK 89.4 MB. Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that. The new Home, Chat and Voice update is not live yet.",
+   "note": "App is live (11 Dec), APK 89.4 MB. Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that. Settings are being rebuilt to a standard app settings layout; that is in progress, not done. The new Home,...",
    "pct": null,
    "start": "27 Nov 2026 (first mention)",
    "eta": "When you say",
    "recent": [
     {
+     "t": "APK download broken (11 Dec)",
+     "v": "The site is live, but its own Download APK button and the /jarvis.apk link point at a file that is not there: the URL returns 404 and the repo has no .apk. Checked 11 Dec 2:22 PM. It needs the real..."
+    },
+    {
+     "t": "Settings rebuild (11 Dec, 12:40 PM)",
+     "v": "Settings are being rebuilt to a standard app settings layout. In progress, not live, not finished."
+    },
+    {
      "t": "What it is",
      "v": "Online and offline assistant: realistic voice, answers any question, controls the phone by voice (messages, YouTube, apps, reels scrolling). Hindi, English, Roman Hindi. Hacking-style UI."
-    },
-    {
-     "t": "Situation",
-     "v": "Live. The user marked it live on 8 Dec. History: a first test APK was made and the install failed, it was paused on 27 Nov, and the master prompt .txt was given."
-    },
-    {
-     "t": "8 Dec",
-     "v": "The user marked Jarvis live. Earlier on 4 Dec it was OFF with no work. Zama Assistant stays paused."
     }
    ],
    "links": [
     {
      "label": "Open Jarvis",
      "href": "https://jarvis-sigma-lac.vercel.app/"
-    },
-    {
-     "label": "APK 89.4 MB",
-     "href": "https://jarvis-sigma-lac.vercel.app/jarvis.apk"
     }
    ],
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 56,
-    "at": "2026-12-11T19:55:57.415Z"
+    "ms": 67,
+    "at": "2026-12-12T00:12:15.296Z"
    }
   },
   {
@@ -695,8 +688,8 @@
    "cat": "Safety",
    "icon": "archive",
    "blurb": "Each site's code and important files kept safe in two places.",
-   "status": "live",
-   "statusLabel": "Live",
+   "status": "done",
+   "statusLabel": "Done",
    "note": "14 repos plus the library and the cafe, on GitHub and in Drive, every night.",
    "pct": null,
    "start": "4 Dec 2026",
@@ -759,16 +752,16 @@
    "eta": "4 Dec 2026 (today)",
    "recent": [
     {
+     "t": "Vercel deploy cap - standing note (11 Dec)",
+     "v": "The free plan allows 100 deployments a day for the whole account, not per project. When it is spent every project is refused for 24 hours, so a plan that needs a deploy checks the cap first. One..."
+    },
+    {
      "t": "GitHub repos for all works (8 Dec, started)",
      "v": "The user asked at 9:23 PM that every work shown on Zama Studio gets its code in a GitHub repo. Plan approved: private by default, public only for Studio and the bio site. Work Hub and the Shia Books..."
     },
     {
      "t": "Daily improvement rule (6 Dec)",
      "v": "New rule: every site gets one improvement each day. Every new detail of every website and work item is logged in this hub."
-    },
-    {
-     "t": "Full inventory",
-     "v": "On 4 Dec 2026 pages for all works were added: Street Empire, AI Gateway, Security watcher, Backups, Instagram system, Moral reels, Python reels, Reel Maker Studio, Jarvis. A full report every..."
     }
    ],
    "links": []
@@ -848,8 +841,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 78,
-    "at": "2026-12-11T19:55:57.493Z"
+    "ms": 334,
+    "at": "2026-12-12T00:12:15.631Z"
    }
   },
   {
@@ -858,8 +851,8 @@
    "cat": "Apps and AI",
    "icon": "code",
    "blurb": "Public repo of the agent personas used for the game, site, library and reels.",
-   "status": "live",
-   "statusLabel": "Live",
+   "status": "done",
+   "statusLabel": "Public repo, no site",
    "note": "Public repo since 8 Dec.",
    "pct": null,
    "start": "",
@@ -879,8 +872,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 568,
-    "at": "2026-12-11T19:55:58.061Z"
+    "ms": 854,
+    "at": "2026-12-12T00:12:16.485Z"
    }
   },
   {
@@ -938,8 +931,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 756,
-    "at": "2026-12-11T19:55:58.817Z"
+    "ms": 56,
+    "at": "2026-12-12T00:12:16.541Z"
    }
   },
   {
@@ -988,7 +981,7 @@
    "cat": "Content",
    "icon": "book",
    "blurb": "Urdu translations with irab: Tabsirat al-Mutallimin (420 pages) and Hidayat-un-Nahw (2 parts, 312 pages).",
-   "status": "live",
+   "status": "done",
    "statusLabel": "In Drive",
    "note": "In Drive, no public link.",
    "pct": null,
@@ -1008,7 +1001,7 @@
    "cat": "Content",
    "icon": "file",
    "blurb": "Math 58 lessons with an exam toolkit, and 5 Science sets from Basics to Environment.",
-   "status": "live",
+   "status": "done",
    "statusLabel": "In chat",
    "note": "Sent in chat, no public link.",
    "pct": null,
@@ -1028,7 +1021,7 @@
    "cat": "Business",
    "icon": "file",
    "blurb": "Resume, cover letter, invoice, quotation, privacy policy, portfolio and the rest of the work papers.",
-   "status": "live",
+   "status": "done",
    "statusLabel": "In Drive",
    "note": "In Drive, no public link.",
    "pct": null,

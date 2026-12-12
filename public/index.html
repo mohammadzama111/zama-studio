@@ -47,7 +47,7 @@ h2.sec{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--
 .tile p{font-size:12.5px;color:var(--mut);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1;max-height:2.7em;min-height:2.7em}
 .pill{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;padding:4px 10px 4px 8px;border-radius:99px;align-self:flex-start;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c)}
 .pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
-.s-live{--c:#2fbf84}.s-building{--c:#5b9cf5}.s-paused{--c:#9b94a8}.s-blocked{--c:#f0627a}.s-idea{--c:#b183f0}.s-closed{--c:#7d776e}
+.s-live{--c:#2fbf84}.s-building{--c:#5b9cf5}.s-paused{--c:#9b94a8}.s-blocked{--c:#f0627a}.s-idea{--c:#b183f0}.s-closed{--c:#7d776e}.s-done{--c:#14907c}
 html[data-theme=light] .s-live{--c:#13805a}html[data-theme=light] .s-building{--c:#2f6fd0}html[data-theme=light] .s-paused{--c:#6f6879}html[data-theme=light] .s-blocked{--c:#c8374f}html[data-theme=light] .s-idea{--c:#8a52d1}
 .s-live.pill:before{animation:pulse 2.2s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 60%,transparent)}70%,100%{box-shadow:0 0 0 7px transparent}}
 .bar{height:5px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--ac),var(--ac2));width:0;transition:width 1s var(--ease)}
@@ -118,7 +118,7 @@ html[data-theme=light] .s-live{--c:#13805a}html[data-theme=light] .s-building{--
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
 </defs></svg>
 
-<div class="login" id="login"><div class="glass box"><div class="logo"><svg class="i"><use href="#spark"/></svg></div><h1>Zama Studio</h1><p>All my works in one place.</p><div class="err" id="err"></div></div></div>
+<div class="login" id="login"><div class="glass box"><div class="logo"><svg class="i"><use href="#spark"/></svg></div><h1>Zama Studio</h1><p>All my works in one place.</p><div class="err" id="err"></div><input id="pw" type="password" placeholder="Password" autocomplete="current-password"><button class="btn p" id="go" style="width:100%">Open</button></div></div>
 
 <div id="app" class="hide">
  <div class="top"><div class="logo"><svg class="i"><use href="#spark"/></svg></div><div class="grow"><h1>Zama Studio</h1><small id="sub"></small></div><button class="ibtn" id="theme" aria-label="Switch theme"><svg class="i"><use href="#sun"/></svg></button></div>
@@ -140,14 +140,15 @@ root.dataset.theme=saved||(matchMedia('(prefers-color-scheme: light)').matches?'
 $('#theme').onclick=()=>setTheme(root.dataset.theme==='dark'?'light':'dark',true);
 /* auth + data */
 async function unlock(pw){
-  const r=await fetch('/api/studio',{cache:'no-store'});
+  const r=await fetch('/api/studio-full',{method:'POST',cache:'no-store',headers:{'content-type':'application/json'},body:JSON.stringify({password:String(pw||'')})});
   if(!r.ok)throw new Error('bad');return r.json();
 }
 function start(d){D=d;$('#login').classList.add('hide');$('#app').classList.remove('hide');$('#nav').classList.remove('hide');setTheme(root.dataset.theme);render();route()}
 async function tryGo(pw){
-  $('#err').textContent='';
-  try{const d=await unlock(pw);try{sessionStorage.setItem('zs-k',pw)}catch(e){}start(d)}
-  catch(e){$('#err').textContent='Wrong password';$('#pw').value='';}
+  const e=$('#err');if(e)e.textContent='';
+  const b=$('#go');if(b){b.disabled=true;b.textContent='Opening...'}
+  try{const d=await unlock(pw);try{sessionStorage.setItem('zs-k',pw)}catch(e2){}start(d)}
+  catch(err){if(e)e.textContent='Wrong password';const b2=$('#go');if(b2){b2.disabled=false;b2.textContent='Open'}const i=$('#pw');if(i){i.value='';i.focus()}}
 }
 
 /* render */
@@ -156,10 +157,11 @@ const ago=iso=>{if(!iso)return'';const m=Math.max(1,Math.round((Date.now()-new D
 function tile(w,n){return `<button class="glass tile" style="--n:${n}" data-s="${w.slug}"><div class="ti">${ic(w.icon)}</div><h3>${esc(w.name)}</h3><p>${esc(w.blurb)}</p>${w.pct!=null?`<div class="bar"><i data-w="${w.pct}"></i></div>`:''}<span class="pill s-${w.status}">${esc(w.statusLabel)}</span></button>`}
 function worksView(){
   const W=D.works,cnt=s=>W.filter(w=>w.status===s).length;
-  const live=cnt('live'),bld=cnt('building'),pau=cnt('paused'),idea=cnt('idea'),blk=cnt('blocked'),clo=cnt('closed');
+  const live=cnt('live'),bld=cnt('building'),pau=cnt('paused'),idea=cnt('idea'),blk=cnt('blocked'),clo=cnt('closed'),don=cnt('done');
   let list=W.filter(w=>(cat==='All'?w.cat!=='Archive':w.cat===cat)&&(!q||(w.name+' '+w.blurb+' '+w.cat).toLowerCase().includes(q)));
-  let h=`<div class="stats"><div class="glass stat"><b>${live}</b><span>Live</span></div><div class="glass stat"><b>${bld}</b><span>Building</span></div><div class="glass stat"><b>${pau}</b><span>Paused</span></div><div class="glass stat"><b>${idea}</b><span>Idea</span></div><div class="glass stat"><b>${blk}</b><span>Blocked</span></div><div class="glass stat"><b>${clo}</b><span>Closed</span></div></div>`;
+  let h=`<div class="stats"><div class="glass stat"><b>${live}</b><span>Live</span></div><div class="glass stat"><b>${bld}</b><span>Building</span></div><div class="glass stat"><b>${pau}</b><span>Paused</span></div><div class="glass stat"><b>${idea}</b><span>Idea</span></div><div class="glass stat"><b>${blk}</b><span>Blocked</span></div><div class="glass stat"><b>${clo}</b><span>Closed</span></div><div class="glass stat"><b>${don}</b><span>Done</span></div></div>`;
   if(D.today)h+=`<div class="glass today"><em>Today · ${esc(D.today.date)}</em><p>${esc(D.today.text)}</p></div>`;
+  if(D.countNote)h+=`<p style="margin:-2px 4px 12px;font-size:12px;color:var(--mut)">${esc(D.countNote)}</p>`;
   h+=`<label class="glass search">${ic('search')}<input id="q" placeholder="Search websites, apps, bots" value="${esc(q)}"></label>`;
   h+=`<div class="chips">${['All',...CATS].map(c=>`<button class="chip ${c===cat?'on':''}" data-c="${c}">${c}</button>`).join('')}</div>`;
   if(!list.length)return h+`<div class="empty">Nothing matches.</div>`;
@@ -170,7 +172,7 @@ function worksView(){
 }
 function statusView(){
   const ck=D.works.filter(w=>w.check);
-  let h=`<h2 class="sec">Live checks</h2>`+ck.map(w=>`<div class="glass chk"><div class="ti">${ic(w.icon)}</div><div><b>${esc(w.name)}</b><small>Checked ${ago(w.check.at)}</small></div><div class="ms"><span class="pill ${w.check.ok?'s-live':'s-blocked'}">${w.check.ok?'Up':'Down'}</span><small style="display:block;color:var(--mut);margin-top:3px">${w.check.ms} ms</small></div></div>`).join('');
+  let h=(ck.length?`<h2 class="sec">Live checks</h2>`:'')+ck.map(w=>`<div class="glass chk"><div class="ti">${ic(w.icon)}</div><div><b>${esc(w.name)}</b><small>Checked ${ago(w.check.at)}</small></div><div class="ms"><span class="pill ${w.check.ok?'s-live':'s-blocked'}">${w.check.ok?'Up':'Down'}</span><small style="display:block;color:var(--mut);margin-top:3px">${w.check.ms} ms</small></div></div>`).join('');
   h+=`<h2 class="sec">All works</h2>`+D.works.filter(w=>w.cat!=='Archive').map(w=>`<button class="glass chk" style="width:100%;text-align:left" data-s="${w.slug}"><div class="ti">${ic(w.icon)}</div><div><b>${esc(w.name)}</b><small>${esc(w.cat)}</small></div><div class="ms"><span class="pill s-${w.status}">${esc(w.statusLabel)}</span></div></button>`).join('');
   return h;
 }
@@ -191,21 +193,26 @@ document.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value.tri
 document.addEventListener('keydown',e=>{if(e.key==='Escape')location.hash=''});
 /* sheet */
 function route(){
-  const slug=location.hash.slice(1),w=D&&D.works.find(x=>x.slug===slug);
+  const slug=location.hash.slice(1);
+  const w=D&&D.works.find(x=>x.slug===slug);
+  const det=w;
   if(!w){$('#back').classList.remove('on');$('#sheet').classList.remove('on');return}
   const main=w.links[0];
   $('#sheet').innerHTML=`<div class="grab"></div><div class="sh-h"><div class="ti">${ic(w.icon)}</div><div><h2>${esc(w.name)}</h2><span class="pill s-${w.status}">${esc(w.statusLabel)}</span></div><button class="ibtn x" data-x aria-label="Close">${ic('x')}</button></div>
   <p class="sh-b">${esc(w.blurb)}</p>${w.pct!=null?`<div class="bar"><i data-w="${w.pct}" style="width:${w.pct}%"></i></div><small style="color:var(--mut)">${w.pct}% (estimate)</small>`:''}
   ${main?`<div class="acts"><a class="btn p" href="${esc(main.href)}" target="_blank" rel="noopener">${ic('out')}${esc(main.label)}</a></div>`:''}
-  ${w.note?`<div class="blk"><h4>Status</h4><div class="sh-b" style="margin:0">${esc(w.note)}</div></div>`:''}
-  ${w.check?`<div class="blk"><h4>Live check</h4><div class="kv"><span>Site</span><b>${w.check.ok?'Up':'Down'} (HTTP ${w.check.code})</b><span>Speed</span><b>${w.check.ms} ms</b><span>Checked</span><b>${ago(w.check.at)}</b></div></div>`:''}
-  ${w.recent.length?`<div class="blk"><h4>Recent</h4>${w.recent.map(r=>`<div class="row"><b>${esc(r.t)}</b><span>${esc(r.v)}</span></div>`).join('')}</div>`:''}
-  ${w.links.length>1?`<div class="blk"><h4>Links</h4>${w.links.slice(1).map(l=>`<a class="lnk" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}<i>${ic('arrow')}</i></a>`).join('')}</div>`:''}
-  ${(w.start||w.eta)?`<div class="blk"><h4>Dates</h4><div class="kv">${w.start?`<span>Started</span><b>${esc(w.start)}</b>`:''}${w.eta?`<span>Plan</span><b>${esc(w.eta)}</b>`:''}</div></div>`:''}`;
+  ${(!w.links||!w.links.length)?`<div class="blk"><h4>Link</h4><div class="sh-b" style="margin:0">Is kaam ka link private hai, yahan nahi dikhaya.</div></div>`:''}
+  ${w.links&&w.links.length>1?`<div class="blk"><h4>Links</h4>${w.links.slice(1).map(l=>`<a class="lnk" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}<i>${ic('arrow')}</i></a>`).join('')}</div>`:''}
+  ${det&&det.note?`<div class="blk"><h4>Status</h4><div class="sh-b" style="margin:0">${esc(det.note)}</div></div>`:''}
+  ${det&&det.check?`<div class="blk"><h4>Live check</h4><div class="kv"><span>Site</span><b>${det.check.ok?'Up':'Down'} (HTTP ${det.check.code})</b><span>Speed</span><b>${det.check.ms} ms</b><span>Checked</span><b>${ago(det.check.at)}</b></div></div>`:''}
+  ${det&&(det.recent||[]).length?`<div class="blk"><h4>Recent</h4>${det.recent.map(r=>`<div class="row"><b>${esc(r.t)}</b><span>${esc(r.v)}</span></div>`).join('')}</div>`:''}
+  ${det&&(det.start||det.eta)?`<div class="blk"><h4>Dates</h4><div class="kv">${det.start?`<span>Started</span><b>${esc(det.start)}</b>`:''}${det.eta?`<span>Plan</span><b>${esc(det.eta)}</b>`:''}</div></div>`:''}`;
   $('#back').classList.add('on');$('#sheet').classList.add('on');$('#sheet').scrollTop=0;
 }
 addEventListener('hashchange',route);
-if(window.__STUDIO){start(window.__STUDIO)}else{unlock().then(start).catch(()=>{$('#err').textContent='Could not load. Please refresh.'})}
+document.addEventListener('click',e=>{const b=e.target.closest('#go');if(b){const i=$('#pw');tryGo(i?i.value:'')}});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&document.activeElement&&document.activeElement.id==='pw'){tryGo(document.activeElement.value)}});
+if(window.__STUDIO){start(window.__STUDIO)}else{let k='';try{k=sessionStorage.getItem('zs-k')||''}catch(e){}if(k){tryGo(k)}else{const i=$('#pw');if(i)i.focus()}}
 </script>
 </body>
 </html>

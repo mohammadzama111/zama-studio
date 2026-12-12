@@ -3,8 +3,6 @@ on:
   schedule:
     - cron: '30 3 * * *'   # every day, 09:00 IST
   workflow_dispatch:
-  push:
-    paths: ['data/hub-data.json', 'scripts/**']
 permissions:
   contents: write
 jobs:
