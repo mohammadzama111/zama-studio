@@ -1,8 +1,54 @@
 {
- "generatedAt": "2026-12-12T18:42:34.189Z",
- "hubUpdated": "12 Dec 2026",
- "today": null,
- "countNote": "33 works: the 30 in the list (20 works plus 10 with no link yet) and 3 more that are not on it (Reels, the Instagram system, and Reel Maker Studio, which is closed).",
+ "generatedAt": "2026-12-13T18:09:42.439Z",
+ "hubUpdated": "13 Dec 2026",
+ "today": {
+  "date": "13 Dec 2026",
+  "sections": [
+   {
+    "title": "Zama OS",
+    "items": [
+     "1,000 tools live hain. Offline bug mil gaya: site offline par sirf 5 file save kar rahi thi, isliye offline me 520 tools dikhte the. Ab poora offline copy chalta hai, network band karke test kiya.",
+     "Ek jagah se kaam: jo chahiye likho, wo tool ya tools ki chain chun kar chala deta hai, ek jawab deta hai. Live page par test kiya.",
+     "Android app me sab andar hai: 1,000 tools aur saari files APK me, isliye naya install bina internet chalega. Packaged build par test hua; tumhare phone par install hi ek step bacha hai.",
+     "Backend free plan par: accounts ban gaye, aur isolation attack karke test kiya - doosra account pehle account ka data nahi khol sakta, hard 403.",
+     "Public site live hai - zamaos.vercel.app. Android button abhi band hai, kyunki 1.3 tumhare phone par test nahi hui."
+    ]
+   },
+   {
+    "title": "Husaini Library",
+    "items": [
+     "46 kitabein badhi, dono hosts par. Batch se 7 kitabein rok di gayin aur permanently block hain: anti-Shia aur polemical material jo title screen se nikal gaya tha.",
+     "134 kitabein kisi bhi section me nahi thin, sirf search se milti thin. Ab saari browse hoti hain, aur ek dead link bhi hata diya.",
+     "Urdu titles me 12 harf khaali dabbe ban rahe the (844 kitabon me). Ab sahi font lagi hai, aur nayi kitab aaye to publish khud rok kar bata dega."
+    ]
+   },
+   {
+    "title": "Security",
+    "items": [
+     "Dono password gates ab baar-baar galat try par 429 dete hain, library ke public logs par rate cap hai, avatar bucket list nahi ho sakta, security headers Zama Studio se shuru ho rahe hain, aur roz 6:30 AM ka guard nau sites check karta hai aur sirf change par alert karta hai."
+    ]
+   },
+   {
+    "title": "Street Empire",
+    "items": [
+     "0.1.209 live hai. First Shift mission: kaam karo, paisa mile, garage me kharch karo - pehli baar poora loop chalta hai."
+    ]
+   },
+   {
+    "title": "Jarvis",
+    "items": [
+     "Wo bug mil gaya jiski wajah se \"kuch bhi nahi hota\" tha. Ab date, help, search sab jawab dete hain."
+    ]
+   },
+   {
+    "title": "Promotion",
+    "items": [
+     "Aaj 6 free posts live hue DEV.to aur Hashnode par - library, bio site aur Zama OS ke liye. Kisi me bhi book count nahi likha, jo ek din me purana ho jaye."
+    ]
+   }
+  ]
+ },
+ "countNote": null,
  "works": [
   {
    "slug": "zama-city",
@@ -43,8 +89,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 168,
-    "at": "2026-12-12T18:42:34.358Z"
+    "ms": 363,
+    "at": "2026-12-13T18:09:42.803Z"
    }
   },
   {
@@ -61,16 +107,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "v0.1.209 live on itch (13 Dec, 12:15 PM)",
+     "v": "Live on itch across all three Android channels, as of the 12:15 report. The First Shift mission shipped: mission, then wallet, then garage repaint, then delivery, with one wallet in both directions..."
+    },
+    {
      "t": "v0.1.207 live on itch (12 Dec, 9:08 PM)",
      "v": "Checked on the itch page at 9:08 PM IST: three APKs are published together, all uploaded minutes before - street-empire-v0.1.207-armv7.apk (140 MB), street-empire-v0.1.207-arm64.apk (139 MB) and..."
     },
     {
      "t": "Old builds removed from this page (12 Dec)",
      "v": "The v0.1.15 and v0.1.16 APK links were removed on purpose, so nobody taps an old file and installs a month-old build. The itch page is the only build link here now."
-    },
-    {
-     "t": "Visitor tracking (6 Dec)",
-     "v": "Visitor tracking is being added to the game, as part of tracking on all sites (library, cafe, bio, game)."
     }
    ],
    "links": [
@@ -119,8 +165,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 149,
-    "at": "2026-12-12T18:42:34.507Z"
+    "ms": 75,
+    "at": "2026-12-13T18:09:42.879Z"
    }
   },
   {
@@ -157,6 +203,35 @@
    ]
   },
   {
+   "slug": "zama-os",
+   "name": "Zama OS",
+   "cat": "Other",
+   "icon": "grid",
+   "blurb": "One place for everyday small jobs: caption length, cleaning text, counting, formatting, and the tools behind...",
+   "status": "live",
+   "statusLabel": "Live",
+   "note": "Public landing page live. The Android download stays disabled until 1.3 is confirmed on his phone.",
+   "pct": null,
+   "start": "13 Dec 2026",
+   "eta": "",
+   "recent": [
+    {
+     "t": "Landing page (13 Dec, 12:49 PM)",
+     "v": "Public at https://zamaos.vercel.app/ and checked signed out. The page carries an honest limits block and no tool counts anywhere, so nothing on it goes stale when the tool list changes."
+    },
+    {
+     "t": "Android download (13 Dec, 12:49 PM)",
+     "v": "The download button is deliberately a non-clickable \"JALD\" state: version 1.3 is not yet confirmed on his own phone, so no APK is published on this domain."
+    }
+   ],
+   "links": [
+    {
+     "label": "Zama OS site",
+     "href": "https://zamaos.vercel.app/"
+    }
+   ]
+  },
+  {
    "slug": "library",
    "name": "Husaini Library",
    "cat": "Websites",
@@ -170,16 +245,16 @@
    "eta": "Complete once books are uploaded",
    "recent": [
     {
-     "t": "Listen detail (12 Dec, 11:13 PM)",
-     "v": "babf15c21510 (کتاب توحید شیخ صدوق, 1,137 pages, 4,592 chunks) me ek chunk voice service ne refuse kiya - 4,593 me se 1, yaani 0.02%. Baaki kitab poori chalti hai. Chaudahvin kitab b09cafe437 (اعمال..."
+     "t": "Search Console (13 Dec)",
+     "v": "Search Console: the library is a verified property in the account we can open, verified by an HTML file kept in the repo, so a deploy cannot drop the verification. The sitemap is submitted and reads..."
     },
     {
-     "t": "Publish gate (12 Dec, 11:13 PM)",
-     "v": "Repo ab sirf backup nahi, publish gate bhi hai. Husaini Library canonical host: the build 2026-12-12T17:07:02Z ba216b64fef5 (EdgeOne), shelf 1,320, 14 listenable books. Vercel mirror: the build. (Ye..."
+     "t": "Homepage server-render (13 Dec)",
+     "v": "Homepage now server-renders real content: 3,451 characters and 12 book links in the HTML that arrives, eleven section links with their true counts, twelve newest books with title, category and..."
     },
     {
-     "t": "Listen (12 Dec, 10:18 PM)",
-     "v": "Listen: 13 kitabein live aur chal rahi hain. Aakhri approved kitab babf15c21510 (کتاب توحید شیخ صدوق) bhi poori hui - 1,137 pages, 4,592 chunks. Ek hi chunk (page 3, chunk 5) voice service har baar..."
+     "t": "Category pages (13 Dec, 12:49 PM)",
+     "v": "The eleven category pages were stale files listing 1,235 of 1,368, so 134 books sat in no browsable section at all, and one page linked a deleted page that 404'd. They are generated from the same..."
     }
    ],
    "links": [
@@ -199,8 +274,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 971,
-    "at": "2026-12-12T18:42:35.478Z"
+    "ms": 1364,
+    "at": "2026-12-13T18:09:44.244Z"
    }
   },
   {
@@ -238,8 +313,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 127,
-    "at": "2026-12-12T18:42:35.605Z"
+    "ms": 136,
+    "at": "2026-12-13T18:09:44.380Z"
    }
   },
   {
@@ -256,16 +331,16 @@
    "eta": "1 to 3 videos a day, no end date",
    "recent": [
     {
+     "t": "Imam Ali Naqi Short public (13 Dec, 1:00 PM)",
+     "v": "The Imam Ali Naqi (a.s.) Short went public at 1 PM today: https://youtube.com/shorts/dePMfeT3Tqo . The link was opened and checked at 1:14 PM; the page shows the title \"Imam Ali Naqi (a.s.) ko..."
+    },
+    {
+     "t": "Promotion: YouTube posts (13 Dec, 10:47 AM)",
+     "v": "Two free placements went live on the channel today, both posted from the channel itself. Poll, \"Agla video kis par chahiye?\", four options - niyyat, wuzu, khums, namaz e janaza:..."
+    },
+    {
      "t": "YouTube and reels schedule (6 Dec)",
      "v": "The YouTube sign-in problem is fixed. Reels for 7, 9 and 10 Dec are scheduled on both platforms."
-    },
-    {
-     "t": "What this is",
-     "v": "Your brand: Shia rulings, events of Ahlebait a.s. and important Shia questions, in simple Roman Hindi, citing Ayatullah Sistani d.z. 1 to 3 videos a day."
-    },
-    {
-     "t": "Platforms",
-     "v": "YouTube @ahkamseekho, Instagram @ahkamseekho, Facebook Page Ahkam Seekho. All three are linked to each other."
     }
    ],
    "links": [
@@ -611,8 +686,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 188,
-    "at": "2026-12-12T18:42:35.794Z"
+    "ms": 174,
+    "at": "2026-12-13T18:09:44.554Z"
    }
   },
   {
@@ -629,16 +704,16 @@
    "eta": "When you say",
    "recent": [
     {
+     "t": "v156 and v157 live (13 Dec, 12:15 PM)",
+     "v": "Command Centre and Smart Search screens are live. The real bug behind \"kuch bhi nahi hota\" was a promise that always looked truthy and returned null, which stopped every built-in command below that..."
+    },
+    {
      "t": "APK moved (12 Dec)",
      "v": "The APK left the website: it is now at huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/jarvis-builds/jarvis-3.2-universal.apk, 89.4 MB, Android build 3.2 universal. The old..."
     },
     {
      "t": "What it is",
      "v": "Online and offline assistant: realistic voice, answers any question, controls the phone by voice (messages, YouTube, apps, reels scrolling). Hindi, English, Roman Hindi. Hacking-style UI."
-    },
-    {
-     "t": "Situation",
-     "v": "Live. The user marked it live on 8 Dec. History: a first test APK was made and the install failed, it was paused on 27 Nov, and the master prompt .txt was given."
     }
    ],
    "links": [
@@ -650,8 +725,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 342,
-    "at": "2026-12-12T18:42:36.136Z"
+    "ms": 53,
+    "at": "2026-12-13T18:09:44.607Z"
    }
   },
   {
@@ -846,8 +921,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 300,
-    "at": "2026-12-12T18:42:36.436Z"
+    "ms": 40,
+    "at": "2026-12-13T18:09:44.647Z"
    }
   },
   {
@@ -877,8 +952,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 686,
-    "at": "2026-12-12T18:42:37.122Z"
+    "ms": 553,
+    "at": "2026-12-13T18:09:45.201Z"
    }
   },
   {
@@ -906,7 +981,7 @@
    "name": "Husaini Library app",
    "cat": "Apps and AI",
    "icon": "book",
-   "blurb": "The Husaini Library on your phone: 1,235 books inside the app, synced with the site.",
+   "blurb": "The Husaini Library on your phone: the 1,236 books that were in its 11 Dec build; the site has the live count.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Live (11 Dec): 698 KB signed APK.",
@@ -916,7 +991,7 @@
    "recent": [
     {
      "t": "What it is",
-     "v": "Library app for Android. Books travel inside the app and it syncs with the site, so new books reach the phone."
+     "v": "Library app for Android. Books travel inside the app and it syncs with the site, so new books reach the phone. The 11 Dec build bundles 1,236 book entries; that number is fixed at build time, and..."
     },
     {
      "t": "Download",
@@ -936,8 +1011,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 933,
-    "at": "2026-12-12T18:42:38.056Z"
+    "ms": 916,
+    "at": "2026-12-13T18:09:46.117Z"
    }
   },
   {
