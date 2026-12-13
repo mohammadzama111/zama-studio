@@ -6,6 +6,23 @@ const fs = require('fs');
 const path = require('path');
 const data = require('../lib/studio-data.json');
 
+// Per-IP attempt limit on the password check: 8 tries a minute, then 429 until the window ends.
+const buckets = new Map();
+const WINDOW_MS = 60000;
+const MAX_ATTEMPTS = 8;
+function clientIp(req) {
+  const f = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+  return f || (req.socket && req.socket.remoteAddress) || 'unknown';
+}
+function tooMany(ip) {
+  const now = Date.now();
+  let b = buckets.get(ip);
+  if (!b || now >= b.reset) { b = { n: 0, reset: now + WINDOW_MS }; buckets.set(ip, b); }
+  b.n += 1;
+  if (buckets.size > 5000) { for (const [k, v] of buckets) { if (now >= v.reset) buckets.delete(k); } }
+  return b.n > MAX_ATTEMPTS;
+}
+
 function storedHash() {
   const env = String(process.env.STUDIO_PW_HASH || '').trim();
   if (env) return env;
@@ -22,6 +39,13 @@ module.exports = async (req, res) => {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     res.status(405).json({ ok: false });
+    return;
+  }
+  const ip = clientIp(req);
+  if (tooMany(ip)) {
+    res.setHeader('Retry-After', '60');
+    res.setHeader('X-RateLimit-Limit', String(MAX_ATTEMPTS));
+    res.status(429).json({ ok: false, error: 'too_many_attempts' });
     return;
   }
   const want = storedHash();
@@ -48,5 +72,6 @@ module.exports = async (req, res) => {
     res.status(401).json({ ok: false });
     return;
   }
+  buckets.delete(ip);
   res.status(200).json(data);
 };
