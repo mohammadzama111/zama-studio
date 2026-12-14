@@ -1,53 +1,7 @@
 {
- "generatedAt": "2026-12-13T18:09:42.439Z",
- "hubUpdated": "13 Dec 2026",
- "today": {
-  "date": "13 Dec 2026",
-  "sections": [
-   {
-    "title": "Zama OS",
-    "items": [
-     "1,000 tools live hain. Offline bug mil gaya: site offline par sirf 5 file save kar rahi thi, isliye offline me 520 tools dikhte the. Ab poora offline copy chalta hai, network band karke test kiya.",
-     "Ek jagah se kaam: jo chahiye likho, wo tool ya tools ki chain chun kar chala deta hai, ek jawab deta hai. Live page par test kiya.",
-     "Android app me sab andar hai: 1,000 tools aur saari files APK me, isliye naya install bina internet chalega. Packaged build par test hua; tumhare phone par install hi ek step bacha hai.",
-     "Backend free plan par: accounts ban gaye, aur isolation attack karke test kiya - doosra account pehle account ka data nahi khol sakta, hard 403.",
-     "Public site live hai - zamaos.vercel.app. Android button abhi band hai, kyunki 1.3 tumhare phone par test nahi hui."
-    ]
-   },
-   {
-    "title": "Husaini Library",
-    "items": [
-     "46 kitabein badhi, dono hosts par. Batch se 7 kitabein rok di gayin aur permanently block hain: anti-Shia aur polemical material jo title screen se nikal gaya tha.",
-     "134 kitabein kisi bhi section me nahi thin, sirf search se milti thin. Ab saari browse hoti hain, aur ek dead link bhi hata diya.",
-     "Urdu titles me 12 harf khaali dabbe ban rahe the (844 kitabon me). Ab sahi font lagi hai, aur nayi kitab aaye to publish khud rok kar bata dega."
-    ]
-   },
-   {
-    "title": "Security",
-    "items": [
-     "Dono password gates ab baar-baar galat try par 429 dete hain, library ke public logs par rate cap hai, avatar bucket list nahi ho sakta, security headers Zama Studio se shuru ho rahe hain, aur roz 6:30 AM ka guard nau sites check karta hai aur sirf change par alert karta hai."
-    ]
-   },
-   {
-    "title": "Street Empire",
-    "items": [
-     "0.1.209 live hai. First Shift mission: kaam karo, paisa mile, garage me kharch karo - pehli baar poora loop chalta hai."
-    ]
-   },
-   {
-    "title": "Jarvis",
-    "items": [
-     "Wo bug mil gaya jiski wajah se \"kuch bhi nahi hota\" tha. Ab date, help, search sab jawab dete hain."
-    ]
-   },
-   {
-    "title": "Promotion",
-    "items": [
-     "Aaj 6 free posts live hue DEV.to aur Hashnode par - library, bio site aur Zama OS ke liye. Kisi me bhi book count nahi likha, jo ek din me purana ho jaye."
-    ]
-   }
-  ]
- },
+ "generatedAt": "2026-12-14T19:49:58.122Z",
+ "hubUpdated": "14 Dec 2026",
+ "today": null,
  "countNote": null,
  "works": [
   {
@@ -55,7 +9,7 @@
    "name": "Zama City",
    "cat": "Games",
    "icon": "gamepad",
-   "blurb": "Your first open-world game. The new rebuild has its own page: Street Empire.",
+   "blurb": "Tumhara pehla open-world game. Naye rebuild ka apna page hai: Street Empire.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Website v5.308 live. APK V2 12.6 MB and APK V3 18.8 MB, both checked 8 Dec. Maintenance only now; new features go into Street Empire.",
@@ -65,14 +19,14 @@
    "recent": [
     {
      "t": "Visitor tracking (6 Dec)",
-     "v": "Visitor tracking is being added to the game, as part of tracking on all sites (library, cafe, bio, game)."
+     "v": "Game me visitor tracking jodi ja rahi hai, jaise baaki sites par hai (library, cafe, bio, game)."
     },
     {
-     "t": "New rebuild",
-     "v": "On 2 Dec 2026 you decided to rebuild Zama City from scratch. The new game is being made under the name Street Empire and has its own page. The old game stays live until the new one is ready."
+     "t": "Naya rebuild",
+     "v": "2 Dec 2026 ko tumne Zama City ko shuru se dobara banane ka faisla kiya. Naya game Street Empire naam se ban raha hai aur uska apna page hai. Purana game tab tak live rahega jab tak naya taiyar na ho."
     },
     {
-     "t": "Live on the website",
+     "t": "Website par live",
      "v": "Version 308"
     }
    ],
@@ -89,8 +43,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 363,
-    "at": "2026-12-13T18:09:42.803Z"
+    "ms": 180,
+    "at": "2026-12-14T19:49:58.303Z"
    }
   },
   {
@@ -98,7 +52,7 @@
    "name": "Street Empire",
    "cat": "Games",
    "icon": "car",
-   "blurb": "Your new 3D open-world game. Being built in Godot, in phases.",
+   "blurb": "Tumhara naya 3D open-world game. Godot me, phase by phase ban raha hai.",
    "status": "building",
    "statusLabel": "Building",
    "note": "In build. itch.io serves v0.1.194 at 96 MB, checked from outside on 11 Dec; the older 0.1.188 is hidden there. The browser build on that page is still 0.1.188, so web and download are not the same build. The zama-city-preview page was deleted. Not yet tested...",
@@ -108,15 +62,15 @@
    "recent": [
     {
      "t": "v0.1.209 live on itch (13 Dec, 12:15 PM)",
-     "v": "Live on itch across all three Android channels, as of the 12:15 report. The First Shift mission shipped: mission, then wallet, then garage repaint, then delivery, with one wallet in both directions..."
+     "v": "12:15 report ke hisaab se itch par teeno Android channels par live hai. First Shift mission ship ho gaya: mission, phir wallet, phir garage repaint, phir delivery - ek hi wallet dono taraf. Ye pehla..."
     },
     {
      "t": "v0.1.207 live on itch (12 Dec, 9:08 PM)",
-     "v": "Checked on the itch page at 9:08 PM IST: three APKs are published together, all uploaded minutes before - street-empire-v0.1.207-armv7.apk (140 MB), street-empire-v0.1.207-arm64.apk (139 MB) and..."
+     "v": "9:08 PM IST par itch page par check kiya: teen APK ek saath publish hain, sab minute pehle upload hue - street-empire-v0.1.207-armv7.apk (140 MB), street-empire-v0.1.207-arm64.apk (139 MB) aur..."
     },
     {
-     "t": "Old builds removed from this page (12 Dec)",
-     "v": "The v0.1.15 and v0.1.16 APK links were removed on purpose, so nobody taps an old file and installs a month-old build. The itch page is the only build link here now."
+     "t": "Purane builds is page se hataye (12 Dec)",
+     "v": "v0.1.15 aur v0.1.16 ke APK links jaan-boojh kar hataye gaye, taaki koi purani file par tap kar ke mahine purana build install na kare. Ab yahan itch page hi build ka link hai."
     }
    ],
    "links": [
@@ -131,7 +85,7 @@
    "name": "Zama Assistant",
    "cat": "Apps and AI",
    "icon": "bot",
-   "blurb": "Your own AI assistant: website, chat agent and Android app. Runs on free tools.",
+   "blurb": "Tumhara apna AI assistant: website, chat agent aur Android app. Free tools par chalta hai.",
    "status": "paused",
    "statusLabel": "Paused",
    "note": "Paused on your word (10 Dec). Website and APK 2.9 MB are still up; the work moved to Jarvis.",
@@ -140,16 +94,16 @@
    "eta": "Not set (YouTube drafts, Google login test, end-to-end test left)",
    "recent": [
     {
-     "t": "Live now (4 Dec)",
-     "v": "Website with login by your Gmail. Free AI gateway. A chat agent (/api/agent) that can search the library, scan your sites, answer restaurant info and do an automatic web search with links, with a..."
+     "t": "Abhi live (4 Dec)",
+     "v": "Tumhare Gmail se login wali website. Free AI gateway. Ek chat agent (/api/agent) jo library search kar sakta hai, tumhari sites scan kar sakta hai, restaurant ki jaankari de sakta hai aur privacy..."
     },
     {
      "t": "Android app (APK) live",
-     "v": "Download at zama-assistant.vercel.app/downloads/zama-assistant.apk. Built with GitHub Actions from your private repo mohammadzama111/zama-assistant-app (Capacitor). It is signed with a new signing..."
+     "v": "Download: zama-assistant.vercel.app/downloads/zama-assistant.apk. Tumhare private repo mohammadzama111/zama-assistant-app (Capacitor) se GitHub Actions par bana hai. Ye nayi signing key se signed hai."
     },
     {
-     "t": "Source recovered and backed up",
-     "v": "The old Assistant code had been lost. The source was recovered and is now in Drive, GitHub (zama-backups) and this hub."
+     "t": "Source wapas mila aur backup hua",
+     "v": "Purana Assistant code kho gaya tha. Source wapas mil gaya aur ab Drive, GitHub (zama-backups) aur is hub me hai."
     }
    ],
    "links": [
@@ -165,8 +119,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 75,
-    "at": "2026-12-13T18:09:42.879Z"
+    "ms": 189,
+    "at": "2026-12-14T19:49:58.492Z"
    }
   },
   {
@@ -174,7 +128,7 @@
    "name": "AI Gateway",
    "cat": "Apps and AI",
    "icon": "chip",
-   "blurb": "Your own AI \"brain\" link. All apps, sites and bots can use it.",
+   "blurb": "Tumhara apna AI \"dimaag\" ka link. Saare apps, sites aur bots ise use kar sakte hain.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Live (11 Dec): one AI route for all apps, 4 free providers, 20 requests a minute. Test page included.",
@@ -184,15 +138,15 @@
    "recent": [
     {
      "t": "Live",
-     "v": "Live since 4 Dec 2026. Rejects requests without a key, answers with the right key."
+     "v": "4 Dec 2026 se live. Bina key ke requests reject karta hai, sahi key ke saath jawab deta hai."
     },
     {
      "t": "Endpoints",
-     "v": "/api/v1/chat/completions (same format as ChatGPT), /api/v1/models, /api/v1/health, and a /gateway-test page."
+     "v": "/api/v1/chat/completions (ChatGPT jaisa hi format), /api/v1/models, /api/v1/health, aur ek /gateway-test page."
     },
     {
-     "t": "How it works",
-     "v": "Fallback chain: Bluesminds, then OpenRouter free, then Gemma free, then Pollinations. If one is down or slow it moves to the next on its own. Free, cost 0."
+     "t": "Kaise chalta hai",
+     "v": "Fallback chain: pehle Bluesminds, phir OpenRouter free, phir Gemma free, phir Pollinations. Koi down ho ya dheema chale to khud agle par chala jata hai. Free, kharch 0."
     }
    ],
    "links": [
@@ -207,7 +161,7 @@
    "name": "Zama OS",
    "cat": "Other",
    "icon": "grid",
-   "blurb": "One place for everyday small jobs: caption length, cleaning text, counting, formatting, and the tools behind...",
+   "blurb": "Roz ke chhote kaam ek jagah: caption ki lambai, text saaf karna, ginti, format, aur unke peeche ke tools.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Public landing page live. The Android download stays disabled until 1.3 is confirmed on his phone.",
@@ -217,11 +171,11 @@
    "recent": [
     {
      "t": "Landing page (13 Dec, 12:49 PM)",
-     "v": "Public at https://zamaos.vercel.app/ and checked signed out. The page carries an honest limits block and no tool counts anywhere, so nothing on it goes stale when the tool list changes."
+     "v": "https://zamaos.vercel.app/ par public hai, signed out check kiya. Page par honest limits block hai aur kahin bhi tool count nahi, isliye tool list badalne par page purana nahi hota."
     },
     {
      "t": "Android download (13 Dec, 12:49 PM)",
-     "v": "The download button is deliberately a non-clickable \"JALD\" state: version 1.3 is not yet confirmed on his own phone, so no APK is published on this domain."
+     "v": "Download button jaan-boojh kar dabne layak nahi hai, \"JALD\" dikhta hai: version 1.3 abhi tumhare phone par confirm nahi hua, isliye is domain par koi APK publish nahi hai."
     }
    ],
    "links": [
@@ -246,15 +200,15 @@
    "recent": [
     {
      "t": "Search Console (13 Dec)",
-     "v": "Search Console: the library is a verified property in the account we can open, verified by an HTML file kept in the repo, so a deploy cannot drop the verification. The sitemap is submitted and reads..."
+     "v": "Search Console: library us account me verified property hai jo hum khol sakte hain, verification ek HTML file se hai jo repo me rakhi hai, isliye deploy se verification hat nahi sakti. Sitemap..."
     },
     {
      "t": "Homepage server-render (13 Dec)",
-     "v": "Homepage now server-renders real content: 3,451 characters and 12 book links in the HTML that arrives, eleven section links with their true counts, twelve newest books with title, category and..."
+     "v": "Homepage ab asli content server par render karta hai: jo HTML aata hai usme 3,451 characters aur 12 book links hain, gyarah section links apne sahi counts ke saath, twelve newest books title,..."
     },
     {
      "t": "Category pages (13 Dec, 12:49 PM)",
-     "v": "The eleven category pages were stale files listing 1,235 of 1,368, so 134 books sat in no browsable section at all, and one page linked a deleted page that 404'd. They are generated from the same..."
+     "v": "Gyarah category pages purani files thi jo 1,368 me se 1,235 list karti thi, isliye 134 kitabein kisi bhi browse hone wale section me nahi thi, aur ek page ek delete ho chuke page se juda tha jo 404..."
     }
    ],
    "links": [
@@ -274,8 +228,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1364,
-    "at": "2026-12-13T18:09:44.244Z"
+    "ms": 1760,
+    "at": "2026-12-14T19:50:00.253Z"
    }
   },
   {
@@ -283,7 +237,7 @@
    "name": "Royal Cafe",
    "cat": "Websites",
    "icon": "utensils",
-   "blurb": "QR menu, orders, kitchen, staff, bill. The website is real and runs on the internet, still in test stage.",
+   "blurb": "QR menu, orders, kitchen, staff, bill. Website asli hai aur internet par chal rahi hai, abhi test stage me.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Live in test stage (10 Dec): QR menu, order, kitchen, staff, bill, UPI and cash. Real menu and photos still to come.",
@@ -301,7 +255,7 @@
     },
     {
      "t": "Live",
-     "v": "The website is real and runs on the internet. Menu, orders, kitchen and owner login work (new design, Menu/Orders/Wait & play/Bill tabs, online database). But it is still in test stage, with no real..."
+     "v": "Website asli hai aur internet par chal rahi hai. Menu, orders, kitchen aur owner login kaam karte hain (naya design, Menu/Orders/Wait & play/Bill tabs, online database). Lekin ye abhi test stage me..."
     }
    ],
    "links": [
@@ -313,8 +267,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 136,
-    "at": "2026-12-13T18:09:44.380Z"
+    "ms": 231,
+    "at": "2026-12-14T19:50:00.484Z"
    }
   },
   {
@@ -322,7 +276,7 @@
    "name": "Ahkam Seekho",
    "cat": "Content",
    "icon": "moon",
-   "blurb": "Daily content on Shia rulings, Ahlebait history and Islamic knowledge. YouTube, Instagram and Facebook.",
+   "blurb": "Roz ka content Shia masail, Ahlebait ki tareekh aur Islamic knowledge par. YouTube, Instagram aur Facebook.",
    "status": "live",
    "statusLabel": "Running daily",
    "note": "22 videos on YouTube. Instagram locked since 10 Dec, the code goes to your phone. Facebook page live.",
@@ -332,15 +286,15 @@
    "recent": [
     {
      "t": "Imam Ali Naqi Short public (13 Dec, 1:00 PM)",
-     "v": "The Imam Ali Naqi (a.s.) Short went public at 1 PM today: https://youtube.com/shorts/dePMfeT3Tqo . The link was opened and checked at 1:14 PM; the page shows the title \"Imam Ali Naqi (a.s.) ko..."
+     "v": "Imam Ali Naqi (a.s.) ka Short aaj 1 PM par public hua: https://youtube.com/shorts/dePMfeT3Tqo . Link 1:14 PM par khol kar check kiya; page par title hai \"Imam Ali Naqi (a.s.) ko Samarra me nazarband..."
     },
     {
      "t": "Promotion: YouTube posts (13 Dec, 10:47 AM)",
-     "v": "Two free placements went live on the channel today, both posted from the channel itself. Poll, \"Agla video kis par chahiye?\", four options - niyyat, wuzu, khums, namaz e janaza:..."
+     "v": "Aaj channel par do free placements live hue, dono channel se hi post hue. Poll, \"Agla video kis par chahiye?\", chaar options - niyyat, wuzu, khums, namaz e janaza:..."
     },
     {
-     "t": "YouTube and reels schedule (6 Dec)",
-     "v": "The YouTube sign-in problem is fixed. Reels for 7, 9 and 10 Dec are scheduled on both platforms."
+     "t": "YouTube aur reels schedule (6 Dec)",
+     "v": "YouTube ka sign-in problem theek ho gaya. 7, 9 aur 10 Dec ke reels dono platforms par schedule hain."
     }
    ],
    "links": [
@@ -363,7 +317,7 @@
    "name": "Zama Designs",
    "cat": "Business",
    "icon": "brush",
-   "blurb": "Your freelance design brand: video editing, posters, banners, YouTube thumbnails, reels editing.",
+   "blurb": "Tumhara freelance design brand: video editing, posters, banners, YouTube thumbnails, reels editing.",
    "status": "blocked",
    "statusLabel": "Needs attention",
    "note": "Instagram was permanently disabled on 4 Dec. Truelancer gigs are in moderation; Threads is running.",
@@ -372,16 +326,16 @@
    "eta": "New Instagram: from your phone, no date set",
    "recent": [
     {
-     "t": "What this is",
-     "v": "Your freelance design brand: YouTube thumbnails, reels/video editing, posters, banners, cards. Hindi and English."
+     "t": "Ye kya hai",
+     "v": "Tumhara freelance design brand: YouTube thumbnails, reels/video editing, posters, banners, cards. Hindi aur English."
     },
     {
-     "t": "Instagram (closed)",
-     "v": "Instagram permanently disabled @zamadesigns.studio on 4 Dec 2026, it will not come back. Reason: too many posts (18) in one hour. That was my mistake. You need to make a new account from your phone...."
+     "t": "Instagram (band)",
+     "v": "Instagram ne 4 Dec 2026 ko @zamadesigns.studio hamesha ke liye disable kar diya, wo wapas nahi aayega. Wajah: ek ghante me bahut posts (18). Ye meri galti thi. Tumhe apne phone se naya account..."
     },
     {
      "t": "Truelancer",
-     "v": "Account live (sayyedzama). 10 items in the portfolio. Service 1 (thumbnail) and 2 (reels editing) are in moderation, service 3 (posters) pending. Both services currently show Rs1, to be fixed after..."
+     "v": "Account live (sayyedzama). Portfolio me 10 items. Service 1 (thumbnail) aur 2 (reels editing) moderation me hain, service 3 (posters) pending. Dono services abhi Rs1 dikhati hain, moderation ke baad..."
     }
    ],
    "links": [
@@ -400,7 +354,7 @@
    "name": "Reels",
    "cat": "Content",
    "icon": "film",
-   "blurb": "Moral story reels, Python lesson reels and @zama.city posts.",
+   "blurb": "Moral story reels, Python lesson reels aur @zama.city posts.",
    "status": "idea",
    "statusLabel": "Waiting",
    "note": "Will start when you say.",
@@ -410,11 +364,11 @@
    "recent": [
     {
      "t": "Pages",
-     "v": "Ahkam Seekho, @zama.city, @themoralstory_ai and Python reels. Each has its own page."
+     "v": "Ahkam Seekho, @zama.city, @themoralstory_ai aur Python reels. Har ek ka apna page hai."
     },
     {
      "t": "Instagram",
-     "v": "Accounts and rules are on the \"Instagram accounts and content system\" page."
+     "v": "Accounts aur rules \"Instagram accounts and content system\" page par hain."
     },
     {
      "t": "Moral story",
@@ -428,7 +382,7 @@
    "name": "Instagram system",
    "cat": "Content",
    "icon": "camera",
-   "blurb": "The plan for all your Instagram, Threads and X accounts and daily content.",
+   "blurb": "Tumhare saare Instagram, Threads aur X accounts aur roz ke content ka plan.",
    "status": "live",
    "statusLabel": "Running",
    "note": "Wait 15 minutes after one post. You can clear the sign-in captcha from your phone.",
@@ -438,15 +392,15 @@
    "recent": [
     {
      "t": "Meta account 2",
-     "v": "mohammadzama111 (Instagram + Threads), separated from Meta account 1. Adding Facebook to it is pending from your phone."
+     "v": "mohammadzama111 (Instagram + Threads), Meta account 1 se alag. Isme Facebook jodna tumhare phone se pending hai."
     },
     {
-     "t": "Separate",
-     "v": "official_zama_786 is already separate (different email/number). The mohammadzama922009 email is attached to another account, so it cannot be added there."
+     "t": "Alag",
+     "v": "official_zama_786 pehle se alag hai (doosra email/number). mohammadzama922009 email kisi doosre account se juda hai, isliye wahan add nahi ho sakta."
     },
     {
      "t": "Zama Designs",
-     "v": "Instagram @zamadesigns.studio was disabled. You need to make a new account from your phone."
+     "v": "Instagram @zamadesigns.studio disable ho gaya. Tumhe apne phone se naya account banana hoga."
     }
    ],
    "links": [
@@ -469,7 +423,7 @@
    "name": "Moral story reels",
    "cat": "Content",
    "icon": "film",
-   "blurb": "AI cartoon moral story reels with a Hindi voice.",
+   "blurb": "Hindi awaaz ke saath AI cartoon moral story reels.",
    "status": "paused",
    "statusLabel": "Paused",
    "note": "Paused on your word; the profile is hidden right now.",
@@ -479,15 +433,15 @@
    "recent": [
     {
      "t": "Page",
-     "v": "Instagram @themoralstory_ai (your ID). Now in Meta account 1."
+     "v": "Instagram @themoralstory_ai (tumhari ID). Ab Meta account 1 me hai."
     },
     {
-     "t": "Reels made",
-     "v": "'Chiku the Squirrel and the Small Seeds' (v5 final) and 'The Mouse's Kindness, the Elephant's Promise' (v2, more realistic voice). Caption and two covers were also given. Not known whether they were..."
+     "t": "Reels bane",
+     "v": "'Chiku the Squirrel and the Small Seeds' (v5 final) aur 'The Mouse's Kindness, the Elephant's Promise' (v2, zyada asli awaaz). Caption aur do covers bhi diye gaye. Post hue ya nahi, pata nahi."
     },
     {
      "t": "Rule",
-     "v": "Needs a new original story, not a retelling of an old one. Stories with human characters are also needed. Reel in the same format as the page."
+     "v": "Nayi original kahani chahiye, purani kahani ka dohraav nahi. Insaan characters wali kahaniyan bhi chahiye. Reel page ke isi format me."
     }
    ],
    "links": [
@@ -502,7 +456,7 @@
    "name": "Python reels",
    "cat": "Content",
    "icon": "code",
-   "blurb": "Python typography reels, without faces.",
+   "blurb": "Python typography reels, bina chehre ke.",
    "status": "paused",
    "statusLabel": "Paused",
    "note": "Paused on your word. Lessons 1 to 3 are made.",
@@ -511,16 +465,16 @@
    "eta": "When you say",
    "recent": [
     {
-     "t": "Made",
+     "t": "Bane",
      "v": "Lesson 1 intro, Lesson 2 Your First Code (print), Lesson 3 Variables."
     },
     {
-     "t": "Next",
-     "v": "Lesson 4 Data Types. On 13 Nov you paused it for another day."
+     "t": "Aage",
+     "v": "Lesson 4 Data Types. 13 Nov ko tumne ise kisi doosre din ke liye roka tha."
     },
     {
      "t": "Style",
-     "v": "16:9, pale yellow, bold caps, topic stickers. You give a TITLE and SCRIPT, or only a topic and I write the script. You already have the master prompt."
+     "v": "16:9, halka peela, bold caps, topic stickers. Tum TITLE aur SCRIPT dete ho, ya sirf topic dete ho aur main script likhta hoon. Master prompt tumhare paas hai."
     }
    ],
    "links": []
@@ -530,7 +484,7 @@
    "name": "Padhai (Class 10 Math)",
    "cat": "Content",
    "icon": "cap",
-   "blurb": "Hindi medium Math. Important board chapters and questions.",
+   "blurb": "Hindi medium Math. Board ke zaroori chapters aur sawaal.",
    "status": "paused",
    "statusLabel": "Paused",
    "note": "Day 2 quiz sent on 10 Dec; waiting for your answers.",
@@ -539,16 +493,16 @@
    "eta": "When you say",
    "recent": [
     {
-     "t": "Done",
-     "v": "All 15 chapters and one revision round."
+     "t": "Ho gaya",
+     "v": "Saare 15 chapters aur ek revision round."
     },
     {
-     "t": "Next",
-     "v": "Revision series, after Linear Equations."
+     "t": "Aage",
+     "v": "Revision series, Linear Equations ke baad."
     },
     {
      "t": "Format",
-     "v": "PDF and diagrams when you ask."
+     "v": "Jab tum kaho, PDF aur diagrams."
     }
    ],
    "links": []
@@ -558,7 +512,7 @@
    "name": "GitHub apps",
    "cat": "Content",
    "icon": "code",
-   "blurb": "Free Android apps every day. Download links from the official release.",
+   "blurb": "Roz free Android apps. Download links official release se.",
    "status": "live",
    "statusLabel": "Running daily",
    "note": "Daily list in chat: PocketPal, YTDLnis, NewPipe and Markor so far.",
@@ -567,16 +521,16 @@
    "eta": "No end date (daily search)",
    "recent": [
     {
-     "t": "Work",
-     "v": "Find free Android apps, with a direct download link."
+     "t": "Kaam",
+     "v": "Free Android apps dhoondo, seedha download link ke saath."
     },
     {
      "t": "Install test",
-     "v": "These links have not been install-tested. They are from the official release page."
+     "v": "In links ka install test nahi hua. Ye official release page se hain."
     },
     {
      "t": "Rule",
-     "v": "Free only. No trial or paid-key apps."
+     "v": "Sirf free. Trial ya paid-key apps nahi."
     }
    ],
    "links": [
@@ -607,7 +561,7 @@
    "name": "WhatsApp AI bots",
    "cat": "Apps and AI",
    "icon": "chat",
-   "blurb": "Free bots that work in India, with privacy notes.",
+   "blurb": "Free bots jo India me chalte hain, privacy notes ke saath.",
    "status": "idea",
    "statusLabel": "Waiting",
    "note": "3 new options are waiting on your decision.",
@@ -616,16 +570,16 @@
    "eta": "When you choose",
    "recent": [
     {
-     "t": "Current work",
-     "v": "Free bots that work in India. Not recommended without reading the privacy policy."
+     "t": "Abhi ka kaam",
+     "v": "Free bots jo India me chalte hain. Privacy policy padhe bina use karne ki salaah nahi."
     },
     {
      "t": "Tab AI",
-     "v": "On the waitlist. Activation has not come yet."
+     "v": "Waitlist par hai. Activation abhi nahi aaya."
     },
     {
      "t": "HYV",
-     "v": "The official way is by invitation only. Not known yet if it is free or works in India."
+     "v": "Official tareeka sirf invitation se hai. Ye pata nahi ki free hai ya India me chalta hai."
     }
    ],
    "links": [
@@ -686,8 +640,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 174,
-    "at": "2026-12-13T18:09:44.554Z"
+    "ms": 128,
+    "at": "2026-12-14T19:50:00.612Z"
    }
   },
   {
@@ -695,7 +649,7 @@
    "name": "Jarvis",
    "cat": "Apps and AI",
    "icon": "mic",
-   "blurb": "An Android app that controls the phone by voice. Live as of 8 Dec.",
+   "blurb": "Awaaz se phone chalane wala Android app. 8 Dec se live hai.",
    "status": "live",
    "statusLabel": "Live",
    "note": "App is live (11 Dec), APK 89.4 MB. Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that. Settings are being rebuilt to a standard app settings layout; that is in progress, not done. The new Home,...",
@@ -704,16 +658,16 @@
    "eta": "When you say",
    "recent": [
     {
-     "t": "v156 and v157 live (13 Dec, 12:15 PM)",
-     "v": "Command Centre and Smart Search screens are live. The real bug behind \"kuch bhi nahi hota\" was a promise that always looked truthy and returned null, which stopped every built-in command below that..."
+     "t": "v156 aur v157 live (13 Dec, 12:15 PM)",
+     "v": "Command Centre aur Smart Search screens live hain. \"Kuch bhi nahi hota\" ke peeche asli bug ye tha: ek promise jo hamesha sach jaisi dikhti thi par null deti thi, isliye us line ke neeche ka har..."
     },
     {
-     "t": "APK moved (12 Dec)",
-     "v": "The APK left the website: it is now at huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/jarvis-builds/jarvis-3.2-universal.apk, 89.4 MB, Android build 3.2 universal. The old..."
+     "t": "APK shift ho gaya (12 Dec)",
+     "v": "APK website se hat gaya: ab ye huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/jarvis-builds/jarvis-3.2-universal.apk par hai, 89.4 MB, Android build 3.2 universal. Purana..."
     },
     {
-     "t": "What it is",
-     "v": "Online and offline assistant: realistic voice, answers any question, controls the phone by voice (messages, YouTube, apps, reels scrolling). Hindi, English, Roman Hindi. Hacking-style UI."
+     "t": "Ye kya hai",
+     "v": "Online aur offline assistant: asli jaisi awaaz, kisi bhi sawaal ka jawab, awaaz se phone control (messages, YouTube, apps, reels scroll). Hindi, English, Roman Hindi. Hacking-style UI."
     }
    ],
    "links": [
@@ -725,8 +679,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 53,
-    "at": "2026-12-13T18:09:44.607Z"
+    "ms": 256,
+    "at": "2026-12-14T19:50:00.868Z"
    }
   },
   {
@@ -734,7 +688,7 @@
    "name": "Security watcher",
    "cat": "Apps and AI",
    "icon": "shield",
-   "blurb": "A bot that watches all your websites.",
+   "blurb": "Ek bot jo tumhari saari websites dekhta hai.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Runs every morning and reports whether each site is up.",
@@ -743,16 +697,16 @@
    "eta": "",
    "recent": [
     {
-     "t": "First scan",
-     "v": "On 4 Dec 2026: your 7 sites are running, no danger or exposed private file found."
+     "t": "Pehla scan",
+     "v": "4 Dec 2026 ko: tumhari 7 sites chal rahi hain, koi khatra ya khuli private file nahi mili."
     },
     {
-     "t": "What it does",
-     "v": "Checks every 3 hours: site up or down, SSL, exposed private files, weak spots, new or odd changes, signs of hack attempts. Gmail alert only for real dangers."
+     "t": "Ye kya karta hai",
+     "v": "Har 3 ghante check: site up hai ya down, SSL, khuli private files, kamzoriyan, naye ya ajeeb badlav, hack ki koshish ke nishaan. Gmail alert sirf asli khatre par."
     },
     {
-     "t": "Small gaps",
-     "v": "Most sites lack some extra security settings, not a danger. I can add them with permission."
+     "t": "Chhoti kamiyan",
+     "v": "Zyadatar sites me kuch extra security settings nahi hain, koi khatra nahi. Permission milne par main jod sakta hoon."
     }
    ],
    "links": []
@@ -762,7 +716,7 @@
    "name": "Backups",
    "cat": "Safety",
    "icon": "archive",
-   "blurb": "Each site's code and important files kept safe in two places.",
+   "blurb": "Har site ka code aur zaroori files do jagah safe rakhe hue.",
    "status": "done",
    "statusLabel": "Done",
    "note": "14 repos plus the library and the cafe, on GitHub and in Drive, every night.",
@@ -771,16 +725,16 @@
    "eta": "Next refresh: 11 Dec 2026 (estimate, every week)",
    "recent": [
     {
-     "t": "Double backup system (from 6 Dec)",
-     "v": "From today backups run as a double system: Google Drive plus an Instinct ledger. The Drive and GitHub copies of the hub continue as before."
+     "t": "Double backup system (6 Dec se)",
+     "v": "Aaj se backups double system ki tarah chalte hain: Google Drive plus ek Instinct ledger. Hub ki Drive aur GitHub copies pehle ki tarah chalti rahengi."
     },
     {
      "t": "Copy 1: GitHub (private)",
-     "v": "zama-backups repo: sites' code, Street Empire/Zama City APK and assets, GDD PDF, Ahkam Seekho scripts + video source, 9 Zama Designs graphics. Only on your account."
+     "v": "zama-backups repo: sites ka code, Street Empire/Zama City APK aur assets, GDD PDF, Ahkam Seekho scripts + video source, 9 Zama Designs graphics. Sirf tumhare account par."
     },
     {
      "t": "Copy 2: Google Drive",
-     "v": "Folder Zama Backups ([owner email hidden]): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) and Zama Designs. The folder is not shared."
+     "v": "Folder Zama Backups ([owner email hidden]): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) aur Zama Designs. Folder share nahi kiya gaya."
     }
    ],
    "links": []
@@ -790,7 +744,7 @@
    "name": "Reel Maker Studio",
    "cat": "Archive",
    "icon": "film",
-   "blurb": "The earlier reel-making website. Deleted on 14 Nov 2026.",
+   "blurb": "Pehli reel banane wali website. 14 Nov 2026 ko delete hui.",
    "status": "closed",
    "statusLabel": "Closed",
    "note": "You deleted it on 14 Nov. Not wanted back.",
@@ -799,16 +753,16 @@
    "eta": "",
    "recent": [
     {
-     "t": "What it was",
-     "v": "Typography reel from a script, AI script writer, hooks, text to voice, poster, admin panel and Request Box. reelmakerstudio.vercel.app was live."
+     "t": "Ye kya tha",
+     "v": "Script se typography reel, AI script writer, hooks, text to voice, poster, admin panel aur Request Box. reelmakerstudio.vercel.app live thi."
     },
     {
      "t": "Delete",
-     "v": "On 14 Nov 2026 you had it permanently deleted from Vercel. A code backup was kept, not live."
+     "v": "14 Nov 2026 ko tumne ise Vercel se hamesha ke liye delete kar diya. Code ka backup rakha gaya, live nahi."
     },
     {
      "t": "Pending",
-     "v": "Its database is still on Supabase (project INACTIVE, paused). Public access to two tables was closed. There was an image generation problem."
+     "v": "Iska database abhi bhi Supabase par hai (project INACTIVE, paused). Do tables ka public access band kar diya gaya. Image generation me problem thi."
     }
    ],
    "links": []
@@ -818,7 +772,7 @@
    "name": "Work Hub",
    "cat": "Websites",
    "icon": "grid",
-   "blurb": "This private hub. Every work's code, details and backup is here.",
+   "blurb": "Ye private hub. Har kaam ka code, details aur backup yahan hai.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Live and password protected (11 Dec). Every work's code, details and backups sit behind it.",
@@ -835,8 +789,8 @@
      "v": "New rule: every site gets one improvement each day. Every new detail of every website and work item is logged in this hub."
     },
     {
-     "t": "Full inventory",
-     "v": "On 4 Dec 2026 pages for all works were added: Street Empire, AI Gateway, Security watcher, Backups, Instagram system, Moral reels, Python reels, Reel Maker Studio, Jarvis. A full report every..."
+     "t": "Poora inventory",
+     "v": "4 Dec 2026 ko saare kaam ke pages jode gaye: Street Empire, AI Gateway, Security watcher, Backups, Instagram system, Moral reels, Python reels, Reel Maker Studio, Jarvis. Roz subah 9 baje poori..."
     }
    ],
    "links": []
@@ -846,7 +800,7 @@
    "name": "Zama Share",
    "cat": "Apps and AI",
    "icon": "out",
-   "blurb": "Share data and internet between your own phones over an encrypted tunnel. It was earlier called Online...",
+   "blurb": "Apne hi phones ke beech data aur internet share karo, encrypted tunnel se. Pehle iska naam Online Hotspot...",
    "status": "building",
    "statusLabel": "In build",
    "note": "Started 11 Dec 2026. One app (earlier called Online Hotspot). First proof: two phones, one page opens.",
@@ -856,15 +810,15 @@
    "recent": [
     {
      "t": "Situation",
-     "v": "Started 11 Dec 2026. An APK exists and was sent to you directly at 10:18 AM on 12 Dec: Zama Share 0.6.7, 25 MB, universal debug build. There is no public page for it yet, and it is a debug build,..."
+     "v": "11 Dec 2026 ko shuru hua. APK taiyar hai aur 12 Dec ko 10:18 AM par seedha tumhe bheja gaya: Zama Share 0.6.7, 25 MB, universal debug build. Iska koi public page abhi nahi, aur ye debug build hai,..."
     },
     {
-     "t": "Where the APK is",
-     "v": "huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/zama-share-builds/1-ZamaShare-0.6.7-universal-debug.apk (checked 12 Dec, 200, 25 MB)."
+     "t": "APK kahan hai",
+     "v": "huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/zama-share-builds/1-ZamaShare-0.6.7-universal-debug.apk (12 Dec ko check kiya, 200, 25 MB)."
     },
     {
-     "t": "Same app",
-     "v": "Zama Share and Online Hotspot are the same app. Do not count them twice."
+     "t": "Ek hi app",
+     "v": "Zama Share aur Online Hotspot ek hi app hain. Do baar mat gino."
     }
    ],
    "links": [
@@ -879,7 +833,7 @@
    "name": "Zama City Status",
    "cat": "Websites",
    "icon": "info",
-   "blurb": "Private tracker for every Zama City request, release and test report.",
+   "blurb": "Zama City ki har request, release aur test report ka private tracker.",
    "status": "live",
    "statusLabel": "Live (private)",
    "note": "Live, private. Every Zama City request, release and test report.",
@@ -889,7 +843,7 @@
    "recent": [
     {
      "t": "Live",
-     "v": "Private page with live / built-not-live / not-built split and per-update details. Grows with every release."
+     "v": "Private page jisme live / built-not-live / not-built ka split aur har update ki details hain. Har release ke saath badhta hai."
     }
    ],
    "links": []
@@ -899,7 +853,7 @@
    "name": "Zama Studio",
    "cat": "Websites",
    "icon": "grid",
-   "blurb": "All works in one app: tiles, true status, links and search.",
+   "blurb": "Saara kaam ek app me: tiles, sach wala status, links aur search.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Live (11 Dec). Reads the same data file as the Work Hub.",
@@ -908,8 +862,8 @@
    "eta": "",
    "recent": [
     {
-     "t": "What it is",
-     "v": "Every work in one place: tile, status, what it does, links and search. The hub's data file is baked into the page when it is deployed."
+     "t": "Ye kya hai",
+     "v": "Har kaam ek jagah: tile, status, kya karta hai, links aur search. Hub ki data file deploy ke waqt page me hi bake ho jati hai."
     }
    ],
    "links": [
@@ -921,8 +875,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 40,
-    "at": "2026-12-13T18:09:44.647Z"
+    "ms": 318,
+    "at": "2026-12-14T19:50:01.186Z"
    }
   },
   {
@@ -930,7 +884,7 @@
    "name": "Zama Agents",
    "cat": "Apps and AI",
    "icon": "code",
-   "blurb": "Public repo of the agent personas used for the game, site, library and reels.",
+   "blurb": "Game, site, library aur reels ke liye use hone wale agent personas ka public repo.",
    "status": "done",
    "statusLabel": "Public repo, no site",
    "note": "Public repo since 8 Dec.",
@@ -939,8 +893,8 @@
    "eta": "",
    "recent": [
     {
-     "t": "What it is",
-     "v": "The agent personas behind the game, site, library and reels, kept in one public repo."
+     "t": "Ye kya hai",
+     "v": "Game, site, library aur reels ke peeche ke agent personas, ek public repo me rakhe hue."
     }
    ],
    "links": [
@@ -952,8 +906,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 553,
-    "at": "2026-12-13T18:09:45.201Z"
+    "ms": 709,
+    "at": "2026-12-14T19:50:01.895Z"
    }
   },
   {
@@ -981,7 +935,7 @@
    "name": "Husaini Library app",
    "cat": "Apps and AI",
    "icon": "book",
-   "blurb": "The Husaini Library on your phone: the 1,236 books that were in its 11 Dec build; the site has the live count.",
+   "blurb": "Tumhare phone par Husaini Library: uske 11 Dec build me jo 1,236 kitabein thi; live count site par hai.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Live (11 Dec): 698 KB signed APK.",
@@ -990,12 +944,12 @@
    "eta": "",
    "recent": [
     {
-     "t": "What it is",
-     "v": "Library app for Android. Books travel inside the app and it syncs with the site, so new books reach the phone. The 11 Dec build bundles 1,236 book entries; that number is fixed at build time, and..."
+     "t": "Ye kya hai",
+     "v": "Android ke liye Library app. Kitabein app ke andar chalti hain aur app site se sync karta hai, isliye nayi kitabein phone tak pahunchti hain. 11 Dec ke build me 1,236 book entries hain; ye number..."
     },
     {
      "t": "Download",
-     "v": "698 KB signed APK, Android 5.0 and later. The same file is on the site and on the mirror."
+     "v": "698 KB signed APK, Android 5.0 aur usse aage. Yahi file site par aur mirror par hai."
     }
    ],
    "links": [
@@ -1011,8 +965,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 916,
-    "at": "2026-12-13T18:09:46.117Z"
+    "ms": 958,
+    "at": "2026-12-14T19:50:02.853Z"
    }
   },
   {
@@ -1044,7 +998,7 @@
    "name": "Islam Ki Tareekh",
    "cat": "Content",
    "icon": "video",
-   "blurb": "Second YouTube channel: Nabi Ibrahim, Nabi Yunus, Ashab-e-Kahf.",
+   "blurb": "Doosra YouTube channel: Nabi Ibrahim, Nabi Yunus, Ashab-e-Kahf.",
    "status": "live",
    "statusLabel": "Live, link missing",
    "note": "8 videos by 10 Dec (4 unlisted). Link not found yet.",
@@ -1053,8 +1007,8 @@
    "eta": "",
    "recent": [
     {
-     "t": "Where it is",
-     "v": "YouTube channel running, 8 videos by 10 Dec, 4 unlisted. Link not found, so none is shown."
+     "t": "Ye kahan hai",
+     "v": "YouTube channel chal raha hai, 10 Dec tak 8 videos, 4 unlisted. Link nahi mila, isliye koi link nahi dikhaya."
     }
    ],
    "links": []
@@ -1064,7 +1018,7 @@
    "name": "Kitab tarjuma PDFs",
    "cat": "Content",
    "icon": "book",
-   "blurb": "Urdu translations with irab: Tabsirat al-Mutallimin (420 pages) and Hidayat-un-Nahw (2 parts, 312 pages).",
+   "blurb": "Irab ke saath Urdu tarjume: Tabsirat al-Mutallimin (420 pages) aur Hidayat-un-Nahw (2 hisse, 312 pages).",
    "status": "done",
    "statusLabel": "In Drive",
    "note": "In Drive, no public link.",
@@ -1073,8 +1027,8 @@
    "eta": "",
    "recent": [
     {
-     "t": "What it is",
-     "v": "Tabsirat al-Mutallimin (420 pages) and Hidayat-un-Nahw (2 parts, 312 pages), Urdu translation with irab."
+     "t": "Ye kya hai",
+     "v": "Tabsirat al-Mutallimin (420 pages) aur Hidayat-un-Nahw (2 hisse, 312 pages), irab ke saath Urdu tarjuma."
     }
    ],
    "links": []
@@ -1084,7 +1038,7 @@
    "name": "Class 10 PDFs",
    "cat": "Content",
    "icon": "file",
-   "blurb": "Math 58 lessons with an exam toolkit, and 5 Science sets from Basics to Environment.",
+   "blurb": "Math ke 58 lessons exam toolkit ke saath, aur Science ke 5 sets Basics se Environment tak.",
    "status": "done",
    "statusLabel": "In chat",
    "note": "Sent in chat, no public link.",
@@ -1093,8 +1047,8 @@
    "eta": "",
    "recent": [
     {
-     "t": "What it is",
-     "v": "Math: 58 lessons plus an exam toolkit. Science: 5 sets, Basics to Environment."
+     "t": "Ye kya hai",
+     "v": "Math: 58 lessons aur ek exam toolkit. Science: 5 sets, Basics se Environment tak."
     }
    ],
    "links": []
@@ -1124,7 +1078,7 @@
    "name": "Android apps for my websites",
    "cat": "Other",
    "icon": "grid",
-   "blurb": "Real Android apps for five live websites: The Royal Cafe, Zama Studio, Zama Work Hub, the bio site and Zama...",
+   "blurb": "Paanch live websites ke asli Android apps: The Royal Cafe, Zama Studio, Zama Work Hub, bio site aur Zama...",
    "status": "live",
    "statusLabel": "Live",
    "note": "Waiting on one real-phone install test.",
@@ -1133,16 +1087,16 @@
    "eta": "",
    "recent": [
     {
-     "t": "What is built",
-     "v": "Five apps, v1.0.0 (Zama Studio v1.0.1): com.zama.royalcafe, com.zama.studio, com.zama.workhub, com.zama.bio, com.zama.assistant. Built 12 Dec 2026."
+     "t": "Kya bana",
+     "v": "Paanch apps, v1.0.0 (Zama Studio v1.0.1): com.zama.royalcafe, com.zama.studio, com.zama.workhub, com.zama.bio, com.zama.assistant. 12 Dec 2026 ko bane."
     },
     {
-     "t": "Why not a shortcut",
-     "v": "Each app has its own launcher icon at every density, a branded splash with the site logo, no browser bar, back that walks the site history then asks for a second press to exit, a \"You are offline\"..."
+     "t": "Shortcut kyun nahi",
+     "v": "Har app ka apna launcher icon har density par, site logo wala branded splash, koi browser bar nahi, back site history me chalta hai phir doosra press maangta hai exit ke liye, \"You are offline\"..."
     },
     {
-     "t": "Checked",
-     "v": "Every APK: package, label and launcher activity resolve; Android 5.0+; signed v1+v2+v3; no native libraries, so it runs on a 32-bit phone like the Infinix. The sites answer 200 to an Android WebView..."
+     "t": "Check hua",
+     "v": "Har APK: package, label aur launcher activity resolve hote hain; Android 5.0+; signed v1+v2+v3; koi native library nahi, isliye 32-bit phone jaise Infinix par bhi chalta hai. Sites Android WebView..."
     }
    ],
    "links": [
