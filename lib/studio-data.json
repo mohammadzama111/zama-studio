@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T19:49:58.122Z",
- "hubUpdated": "14 Dec 2026",
+ "generatedAt": "2026-12-15T23:35:06.912Z",
+ "hubUpdated": "15 Dec 2026",
  "today": null,
  "countNote": null,
  "works": [
@@ -14,7 +14,7 @@
    "statusLabel": "Live",
    "note": "Website v5.308 live. APK V2 12.6 MB and APK V3 18.8 MB, both checked 8 Dec. Maintenance only now; new features go into Street Empire.",
    "pct": null,
-   "start": "16 Nov 2026 (first mention)",
+   "start": "16 Nov 2026 (pehli baar zikr)",
    "eta": "",
    "recent": [
     {
@@ -43,8 +43,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 180,
-    "at": "2026-12-14T19:49:58.303Z"
+    "ms": 84,
+    "at": "2026-12-15T23:35:06.997Z"
    }
   },
   {
@@ -61,16 +61,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "Performance work staged (15 Dec)",
+     "v": "Staged, public version se alag: bike ka acceleration aur braking smooth kiya, aur vehicle control alag update rates par ek jaisa rehne ke liye theek kiya. Local armv7 candidate 86 MB hai, pehle 157..."
+    },
+    {
      "t": "v0.1.209 live on itch (13 Dec, 12:15 PM)",
      "v": "12:15 report ke hisaab se itch par teeno Android channels par live hai. First Shift mission ship ho gaya: mission, phir wallet, phir garage repaint, phir delivery - ek hi wallet dono taraf. Ye pehla..."
     },
     {
      "t": "v0.1.207 live on itch (12 Dec, 9:08 PM)",
      "v": "9:08 PM IST par itch page par check kiya: teen APK ek saath publish hain, sab minute pehle upload hue - street-empire-v0.1.207-armv7.apk (140 MB), street-empire-v0.1.207-arm64.apk (139 MB) aur..."
-    },
-    {
-     "t": "Purane builds is page se hataye (12 Dec)",
-     "v": "v0.1.15 aur v0.1.16 ke APK links jaan-boojh kar hataye gaye, taaki koi purani file par tap kar ke mahine purana build install na kare. Ab yahan itch page hi build ka link hai."
     }
    ],
    "links": [
@@ -90,8 +90,8 @@
    "statusLabel": "Paused",
    "note": "Paused on your word (10 Dec). Website and APK 2.9 MB are still up; the work moved to Jarvis.",
    "pct": null,
-   "start": "16 Nov 2026 (first mention)",
-   "eta": "Not set (YouTube drafts, Google login test, end-to-end test left)",
+   "start": "16 Nov 2026 (pehli baar zikr)",
+   "eta": "Set nahi (YouTube drafts, Google login test, end-to-end test baaki)",
    "recent": [
     {
      "t": "Abhi live (4 Dec)",
@@ -119,8 +119,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 189,
-    "at": "2026-12-14T19:49:58.492Z"
+    "ms": 79,
+    "at": "2026-12-15T23:35:07.077Z"
    }
   },
   {
@@ -164,21 +164,29 @@
    "blurb": "Roz ke chhote kaam ek jagah: caption ki lambai, text saaf karna, ginti, format, aur unke peeche ke tools.",
    "status": "live",
    "statusLabel": "Live",
-   "note": "Public landing page live. The Android download stays disabled until 1.3 is confirmed on his phone.",
+   "note": "Public landing page live. Android download tab tak band rahega jab tak 1.3 uske phone par confirm nahi hota.",
    "pct": null,
    "start": "13 Dec 2026",
    "eta": "",
    "recent": [
     {
-     "t": "Landing page (13 Dec, 12:49 PM)",
-     "v": "https://zamaos.vercel.app/ par public hai, signed out check kiya. Page par honest limits block hai aur kahin bhi tool count nahi, isliye tool list badalne par page purana nahi hota."
+     "t": "Tools tab live (15 Dec)",
+     "v": "Zama OS ki website GitHub Pages par live hai (mohammadzama111.github.io/zama-tools). Tools tab me batch-1 ke 10 naam wale tools hain, teen group me: Automating work me Upload planner, Site watcher,..."
     },
     {
-     "t": "Android download (13 Dec, 12:49 PM)",
-     "v": "Download button jaan-boojh kar dabne layak nahi hai, \"JALD\" dikhta hai: version 1.3 abhi tumhare phone par confirm nahi hua, isliye is domain par koi APK publish nahi hai."
+     "t": "Exam plan me revision (15 Dec)",
+     "v": "Exam plan exam ki tareekh, roz ke minute aur chapters leta hai, aur revision ke din alag se ginta hai. Revision ke din bachein to unki apni line dikhti hai; na bachein to saaf likha aata hai ki alag..."
+    },
+    {
+     "t": "Game test report: test nahi hua (15 Dec)",
+     "v": "Game test report ab jo test nahi hua use alag list karta hai: report me \"## Test nahi hua (n)\" section aata hai, aur todo me \"n cheezein test nahi hui: ... - pehle ye test karo\"."
     }
    ],
    "links": [
+    {
+     "label": "Zama OS site (GitHub Pages)",
+     "href": "https://mohammadzama111.github.io/zama-tools/"
+    },
     {
      "label": "Zama OS site",
      "href": "https://zamaos.vercel.app/"
@@ -190,25 +198,25 @@
    "name": "Husaini Library",
    "cat": "Websites",
    "icon": "book",
-   "blurb": "A free book house. Anyone can read and download. Upload needs a login.",
+   "blurb": "Free kitabon ka ghar. Koi bhi padh aur download kar sakta hai. Upload ke liye login chahiye.",
    "status": "live",
    "statusLabel": "Live",
    "note": "1,235 books visible of 1,241 rows, 11 Dec. Both hosts now serve the same build (checked 4:11 PM). Read aloud is live (sentence-level, Urdu neural voice), the Android app is live with a 698 KB signed APK, guest upload goes to admin approval, and the slow...",
    "pct": null,
    "start": "28 Nov 2026",
-   "eta": "Complete once books are uploaded",
+   "eta": "Kitabein upload hone par poora",
    "recent": [
     {
-     "t": "Search Console (13 Dec)",
-     "v": "Search Console: library us account me verified property hai jo hum khol sakte hain, verification ek HTML file se hai jo repo me rakhi hai, isliye deploy se verification hat nahi sakti. Sitemap..."
+     "t": "Hosts aur count (15 Dec, 5:34 PM)",
+     "v": "Dono hosts ab the build 2026-12-15T12:01:01Z 48b7a967150c par hain. 5:34 PM par cache-buster ke saath dono hosts par gina: shelf par 1,536 kitabein, All Shia books page ka heading bhi 1,536, aur 404..."
     },
     {
-     "t": "Homepage server-render (13 Dec)",
-     "v": "Homepage ab asli content server par render karta hai: jo HTML aata hai usme 3,451 characters aur 12 book links hain, gyarah section links apne sahi counts ke saath, twelve newest books title,..."
+     "t": "404 page (15 Dec, 5:06 PM)",
+     "v": "Main site par generated 404 page live hai. Galat pate par 404 deta hai, aur page par: \"Page not found\", English aur Urdu me line, search, \"Browse all 1490 books\" (1,490), /new.html ka \"See the..."
     },
     {
-     "t": "Category pages (13 Dec, 12:49 PM)",
-     "v": "Gyarah category pages purani files thi jo 1,368 me se 1,235 list karti thi, isliye 134 kitabein kisi bhi browse hone wale section me nahi thi, aur ek page ek delete ho chuke page se juda tha jo 404..."
+     "t": "Sitemap me lastmod (15 Dec, 5:06 PM)",
+     "v": "Sitemap me 1,505 URLs hain aur unme se 1,504 par lastmod hai, tareekh 2026-12-15 tak. Ye page modification dates hain - nayi kitabein ya nayi indexing nahi."
     }
    ],
    "links": [
@@ -228,8 +236,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1760,
-    "at": "2026-12-14T19:50:00.253Z"
+    "ms": 1810,
+    "at": "2026-12-15T23:35:08.887Z"
    }
   },
   {
@@ -243,7 +251,7 @@
    "note": "Live in test stage (10 Dec): QR menu, order, kitchen, staff, bill, UPI and cash. Real menu and photos still to come.",
    "pct": null,
    "start": "27 Nov 2026",
-   "eta": "Real menu, photos, payment: depends on your data, no date set",
+   "eta": "Asli menu, photos, payment: tumhare data par depend, koi date set nahi",
    "recent": [
     {
      "t": "New features live (7 Dec, 9:43 to 9:50 AM)",
@@ -267,8 +275,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 231,
-    "at": "2026-12-14T19:50:00.484Z"
+    "ms": 157,
+    "at": "2026-12-15T23:35:09.044Z"
    }
   },
   {
@@ -282,7 +290,7 @@
    "note": "22 videos on YouTube. Instagram locked since 10 Dec, the code goes to your phone. Facebook page live.",
    "pct": null,
    "start": "2 Dec 2026",
-   "eta": "1 to 3 videos a day, no end date",
+   "eta": "Roz 1 se 3 videos, koi end date nahi",
    "recent": [
     {
      "t": "Imam Ali Naqi Short public (13 Dec, 1:00 PM)",
@@ -322,8 +330,8 @@
    "statusLabel": "Needs attention",
    "note": "Instagram was permanently disabled on 4 Dec. Truelancer gigs are in moderation; Threads is running.",
    "pct": null,
-   "start": "Nov 2026 (date not certain)",
-   "eta": "New Instagram: from your phone, no date set",
+   "start": "Nov 2026 (date pakki nahi)",
+   "eta": "Naya Instagram: tumhare phone se, koi date set nahi",
    "recent": [
     {
      "t": "Ye kya hai",
@@ -360,7 +368,7 @@
    "note": "Will start when you say.",
    "pct": null,
    "start": "",
-   "eta": "No date set",
+   "eta": "Koi date set nahi",
    "recent": [
     {
      "t": "Pages",
@@ -388,7 +396,7 @@
    "note": "Wait 15 minutes after one post. You can clear the sign-in captcha from your phone.",
    "pct": null,
    "start": "Nov 2026",
-   "eta": "No end date (daily)",
+   "eta": "Koi end date nahi (roz)",
    "recent": [
     {
      "t": "Meta account 2",
@@ -428,8 +436,8 @@
    "statusLabel": "Paused",
    "note": "Paused on your word; the profile is hidden right now.",
    "pct": null,
-   "start": "13 Nov 2026 (first mention)",
-   "eta": "When you say",
+   "start": "13 Nov 2026 (pehli baar zikr)",
+   "eta": "Jab tum kaho",
    "recent": [
     {
      "t": "Page",
@@ -461,8 +469,8 @@
    "statusLabel": "Paused",
    "note": "Paused on your word. Lessons 1 to 3 are made.",
    "pct": null,
-   "start": "12 Nov 2026 (first mention)",
-   "eta": "When you say",
+   "start": "12 Nov 2026 (pehli baar zikr)",
+   "eta": "Jab tum kaho",
    "recent": [
     {
      "t": "Bane",
@@ -489,8 +497,8 @@
    "statusLabel": "Paused",
    "note": "Day 2 quiz sent on 10 Dec; waiting for your answers.",
    "pct": null,
-   "start": "8 Nov 2026 (first mention)",
-   "eta": "When you say",
+   "start": "8 Nov 2026 (pehli baar zikr)",
+   "eta": "Jab tum kaho",
    "recent": [
     {
      "t": "Ho gaya",
@@ -517,8 +525,8 @@
    "statusLabel": "Running daily",
    "note": "Daily list in chat: PocketPal, YTDLnis, NewPipe and Markor so far.",
    "pct": null,
-   "start": "27 Nov 2026 (first mention)",
-   "eta": "No end date (daily search)",
+   "start": "27 Nov 2026 (pehli baar zikr)",
+   "eta": "Koi end date nahi (roz search)",
    "recent": [
     {
      "t": "Kaam",
@@ -567,7 +575,7 @@
    "note": "3 new options are waiting on your decision.",
    "pct": null,
    "start": "",
-   "eta": "When you choose",
+   "eta": "Jab tum chuno",
    "recent": [
     {
      "t": "Abhi ka kaam",
@@ -606,13 +614,13 @@
    "name": "Bio website",
    "cat": "Websites",
    "icon": "user",
-   "blurb": "Your public bio and search presence page, on GitHub Pages.",
+   "blurb": "Tumhara public bio aur search par dikhne wala page, GitHub Pages par.",
    "status": "live",
    "statusLabel": "Live",
    "note": "Live (9 Dec) on GitHub Pages: your public profile and every work, for Google. Also linked from your X profile.",
    "pct": null,
    "start": "27 Nov 2026",
-   "eta": "New design: 5 Dec 2026 (estimate)",
+   "eta": "Naya design: 5 Dec 2026 (andaza)",
    "recent": [
     {
      "t": "Zama Designs card closed (12 Dec)",
@@ -640,8 +648,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 128,
-    "at": "2026-12-14T19:50:00.612Z"
+    "ms": 61,
+    "at": "2026-12-15T23:35:09.106Z"
    }
   },
   {
@@ -654,8 +662,8 @@
    "statusLabel": "Live",
    "note": "App is live (11 Dec), APK 89.4 MB. Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that. Settings are being rebuilt to a standard app settings layout; that is in progress, not done. The new Home,...",
    "pct": null,
-   "start": "27 Nov 2026 (first mention)",
-   "eta": "When you say",
+   "start": "27 Nov 2026 (pehli baar zikr)",
+   "eta": "Jab tum kaho",
    "recent": [
     {
      "t": "v156 aur v157 live (13 Dec, 12:15 PM)",
@@ -679,8 +687,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 256,
-    "at": "2026-12-14T19:50:00.868Z"
+    "ms": 68,
+    "at": "2026-12-15T23:35:09.174Z"
    }
   },
   {
@@ -722,7 +730,7 @@
    "note": "14 repos plus the library and the cafe, on GitHub and in Drive, every night.",
    "pct": null,
    "start": "4 Dec 2026",
-   "eta": "Next refresh: 11 Dec 2026 (estimate, every week)",
+   "eta": "Agla refresh: 11 Dec 2026 (andaza, har hafte)",
    "recent": [
     {
      "t": "Double backup system (6 Dec se)",
@@ -778,7 +786,7 @@
    "note": "Live and password protected (11 Dec). Every work's code, details and backups sit behind it.",
    "pct": null,
    "start": "2 Dec 2026",
-   "eta": "4 Dec 2026 (today)",
+   "eta": "4 Dec 2026 (aaj)",
    "recent": [
     {
      "t": "GitHub repos for all works (8 Dec, started)",
@@ -875,8 +883,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 318,
-    "at": "2026-12-14T19:50:01.186Z"
+    "ms": 54,
+    "at": "2026-12-15T23:35:09.228Z"
    }
   },
   {
@@ -906,8 +914,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 709,
-    "at": "2026-12-14T19:50:01.895Z"
+    "ms": 786,
+    "at": "2026-12-15T23:35:10.014Z"
    }
   },
   {
@@ -915,7 +923,7 @@
    "name": "Ethical Hacker app",
    "cat": "Apps and AI",
    "icon": "shield",
-   "blurb": "An app that teaches ethical hacking in a hacker-style interface.",
+   "blurb": "Ek app jo hacker-style interface me ethical hacking sikhata hai.",
    "status": "building",
    "statusLabel": "In build",
    "note": "Started 10 Dec. Design screens done; no working app yet.",
@@ -965,8 +973,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 958,
-    "at": "2026-12-14T19:50:02.853Z"
+    "ms": 918,
+    "at": "2026-12-15T23:35:10.932Z"
    }
   },
   {
@@ -974,7 +982,7 @@
    "name": "Work Hub (old page)",
    "cat": "Websites",
    "icon": "grid",
-   "blurb": "The older hub page: one shortcut per work, with a message button.",
+   "blurb": "Purana hub page: har kaam ka ek shortcut, message button ke saath.",
    "status": "live",
    "statusLabel": "Live (private)",
    "note": "Private Files page, kept for old shortcuts.",
@@ -1007,11 +1015,16 @@
    "eta": "",
    "recent": [
     {
-     "t": "Ye kahan hai",
-     "v": "YouTube channel chal raha hai, 10 Dec tak 8 videos, 4 unlisted. Link nahi mila, isliye koi link nahi dikhaya."
+     "t": "Ye kahan hai (15 Dec)",
+     "v": "YouTube channel chal raha hai, 10 Dec tak 8 videos, 4 unlisted. Channel ka link ab mil gaya: https://www.youtube.com/@islam_ki_tareekh - 15 Dec ko isi channel ka Short khul kar check kiya."
     }
    ],
-   "links": []
+   "links": [
+    {
+     "label": "YouTube channel",
+     "href": "https://www.youtube.com/@islam_ki_tareekh"
+    }
+   ]
   },
   {
    "slug": "kitab-pdf",
@@ -1058,7 +1071,7 @@
    "name": "Documents set",
    "cat": "Business",
    "icon": "file",
-   "blurb": "Resume, cover letter, invoice, quotation, privacy policy, portfolio and the rest of the work papers.",
+   "blurb": "Resume, cover letter, invoice, quotation, privacy policy, portfolio aur baaki kaam ke kagaz.",
    "status": "done",
    "statusLabel": "In Drive",
    "note": "In Drive, no public link.",
@@ -1081,7 +1094,7 @@
    "blurb": "Paanch live websites ke asli Android apps: The Royal Cafe, Zama Studio, Zama Work Hub, bio site aur Zama...",
    "status": "live",
    "statusLabel": "Live",
-   "note": "Waiting on one real-phone install test.",
+   "note": "Ek asli phone par install test ka intezaar.",
    "pct": null,
    "start": "12 Dec 2026",
    "eta": "",
