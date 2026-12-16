@@ -217,9 +217,11 @@ if(window.__STUDIO){start(window.__STUDIO)}else{let k='';try{k=sessionStorage.ge
 </body>
 </html>
 <script>
+
+<script>
 /* App download block - Studio app APK */
 (function(){
-  var card='<h2 class="sec">App</h2><div class="grid"><a class="glass chk" style="text-decoration:none;color:inherit" href="/apk/studio-1.0.1.apk" download><div class="ti"><svg class="i"><use href="#grid"/></svg></div><div><b>Zama Studio app</b><small>version 1.0.1 - 101 KB &middot; Android 5.0 or newer</small></div><div class="ms"><span class="pill s-live">Download</span></div></a></div>';
+  var card='<h2 class="sec">App</h2><div class="grid"><a class="glass tile" style="--n:0;text-decoration:none;color:inherit" href="/apk/studio-1.0.1.apk" download><div class="ti"><svg class="i"><use href="#grid"/></svg></div><h3>Zama Studio app</h3><p>version 1.0.1 - 101 KB &middot; Android 5.0 or newer</p><span class="pill s-live">Download</span></a></div>';
   function paint(){
     try{
       var v=document.getElementById("view"); if(!v) return;
