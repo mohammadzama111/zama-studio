@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T14:42:11.852Z",
- "hubUpdated": "15 Dec 2026",
+ "generatedAt": "2026-12-17T10:15:21.134Z",
+ "hubUpdated": "16 Dec 2026",
  "today": null,
  "countNote": null,
  "works": [
@@ -43,8 +43,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 124,
-    "at": "2026-12-16T14:42:11.977Z"
+    "ms": 446,
+    "at": "2026-12-17T10:15:21.581Z"
    }
   },
   {
@@ -61,16 +61,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "Loading fix (16 Dec)",
+     "v": "Loading fix code me likha aur test hua, lekin kisi build me nahi hai jo tumhare paas ho - agle build ke saath jayega. City ab menu khula rehte hue banti hai, isliye tap se khelne tak ka waqt desktop..."
+    },
+    {
      "t": "Performance work staged (15 Dec)",
      "v": "Staged, public version se alag: bike ka acceleration aur braking smooth kiya, aur vehicle control alag update rates par ek jaisa rehne ke liye theek kiya. Local armv7 candidate 86 MB hai, pehle 157..."
     },
     {
      "t": "v0.1.209 live on itch (13 Dec, 12:15 PM)",
      "v": "12:15 report ke hisaab se itch par teeno Android channels par live hai. First Shift mission ship ho gaya: mission, phir wallet, phir garage repaint, phir delivery - ek hi wallet dono taraf. Ye pehla..."
-    },
-    {
-     "t": "v0.1.207 live on itch (12 Dec, 9:08 PM)",
-     "v": "9:08 PM IST par itch page par check kiya: teen APK ek saath publish hain, sab minute pehle upload hue - street-empire-v0.1.207-armv7.apk (140 MB), street-empire-v0.1.207-arm64.apk (139 MB) aur..."
     }
    ],
    "links": [
@@ -94,16 +94,16 @@
    "eta": "Set nahi (YouTube drafts, Google login test, end-to-end test baaki)",
    "recent": [
     {
+     "t": "Charon awaaz (16 Dec)",
+     "v": "Zama Assistant ko aaj Charon awaaz mili. Iske alawa usme kuch nahi badla."
+    },
+    {
      "t": "Abhi live (4 Dec)",
      "v": "Tumhare Gmail se login wali website. Free AI gateway. Ek chat agent (/api/agent) jo library search kar sakta hai, tumhari sites scan kar sakta hai, restaurant ki jaankari de sakta hai aur privacy..."
     },
     {
      "t": "Android app (APK) live",
      "v": "Download: zama-assistant.vercel.app/downloads/zama-assistant.apk. Tumhare private repo mohammadzama111/zama-assistant-app (Capacitor) se GitHub Actions par bana hai. Ye nayi signing key se signed hai."
-    },
-    {
-     "t": "Source wapas mila aur backup hua",
-     "v": "Purana Assistant code kho gaya tha. Source wapas mil gaya aur ab Drive, GitHub (zama-backups) aur is hub me hai."
     }
    ],
    "links": [
@@ -119,8 +119,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 121,
-    "at": "2026-12-16T14:42:12.099Z"
+    "ms": 352,
+    "at": "2026-12-17T10:15:21.933Z"
    }
   },
   {
@@ -207,16 +207,16 @@
    "eta": "Kitabein upload hone par poora",
    "recent": [
     {
+     "t": "Hosts aur count (16 Dec, 7:26 PM)",
+     "v": "Dono hosts ab the build 2026-12-16T11:59:06Z c03eb4136b19 par hain - 1:12 PM wale the build se naya build. 7:26 PM par cache-buster ke saath dono hosts par gina: shelf par 1,586 kitabein, aur All..."
+    },
+    {
+     "t": "Hosts aur count (16 Dec, 1:12 PM)",
+     "v": "Dono hosts the build 2026-12-16T05:47:28Z b89898e91909 par hain. 1:12 PM par cache-buster ke saath dono hosts par gina: shelf par 1,586 kitabein, aur All Shia books page ka heading bhi 1,586. 15 Dec..."
+    },
+    {
      "t": "Hosts aur count (15 Dec, 5:34 PM)",
      "v": "Dono hosts ab the build 2026-12-15T12:01:01Z 48b7a967150c par hain. 5:34 PM par cache-buster ke saath dono hosts par gina: shelf par 1,536 kitabein, All Shia books page ka heading bhi 1,536, aur 404..."
-    },
-    {
-     "t": "404 page (15 Dec, 5:06 PM)",
-     "v": "Main site par generated 404 page live hai. Galat pate par 404 deta hai, aur page par: \"Page not found\", English aur Urdu me line, search, \"Browse all 1490 books\" (1,490), /new.html ka \"See the..."
-    },
-    {
-     "t": "Sitemap me lastmod (15 Dec, 5:06 PM)",
-     "v": "Sitemap me 1,505 URLs hain aur unme se 1,504 par lastmod hai, tareekh 2026-12-15 tak. Ye page modification dates hain - nayi kitabein ya nayi indexing nahi."
     }
    ],
    "links": [
@@ -236,8 +236,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 809,
-    "at": "2026-12-16T14:42:12.908Z"
+    "ms": 3938,
+    "at": "2026-12-17T10:15:25.872Z"
    }
   },
   {
@@ -275,8 +275,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 80,
-    "at": "2026-12-16T14:42:12.988Z"
+    "ms": 116,
+    "at": "2026-12-17T10:15:25.988Z"
    }
   },
   {
@@ -431,25 +431,25 @@
    "name": "Moral story reels",
    "cat": "Content",
    "icon": "film",
-   "blurb": "Hindi awaaz ke saath AI cartoon moral story reels.",
-   "status": "paused",
-   "statusLabel": "Paused",
+   "blurb": "Hindi story YouTube channel: moral, horror, mystery aur suspense ki 2D animated kahaniyan.",
+   "status": "building",
+   "statusLabel": "Building",
    "note": "Paused on your word; the profile is hidden right now.",
    "pct": null,
    "start": "13 Nov 2026 (pehli baar zikr)",
-   "eta": "Jab tum kaho",
+   "eta": "Roz 6:30 PM IST, ek story",
    "recent": [
+    {
+     "t": "Kahani Ka Sabak setup (16 Dec)",
+     "v": "Naya naam: Kahani Ka Sabak. Ye wahi channel hai jo pehle THE_ANIMATION_TV tha, tumhare doosre Gmail ([email hidden]) par; handle wahi @themoralstory_ai hai. Public:..."
+    },
+    {
+     "t": "Slate aur timing (16 Dec)",
+     "v": "Moral, horror, mystery aur suspense - 40 se 60 second ki 2D animated kahaniyan, roz ek, 6:30 PM IST par. Comments band hain kyunki channel Made for Kids declare hai; wo faisla tumhara hai aur abhi..."
+    },
     {
      "t": "Page",
      "v": "Instagram @themoralstory_ai (tumhari ID). Ab Meta account 1 me hai."
-    },
-    {
-     "t": "Reels bane",
-     "v": "'Chiku the Squirrel and the Small Seeds' (v5 final) aur 'The Mouse's Kindness, the Elephant's Promise' (v2, zyada asli awaaz). Caption aur do covers bhi diye gaye. Post hue ya nahi, pata nahi."
-    },
-    {
-     "t": "Rule",
-     "v": "Nayi original kahani chahiye, purani kahani ka dohraav nahi. Insaan characters wali kahaniyan bhi chahiye. Reel page ke isi format me."
     }
    ],
    "links": [
@@ -648,8 +648,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 108,
-    "at": "2026-12-16T14:42:13.097Z"
+    "ms": 352,
+    "at": "2026-12-17T10:15:26.341Z"
    }
   },
   {
@@ -666,16 +666,16 @@
    "eta": "Jab tum kaho",
    "recent": [
     {
+     "t": "v227 kya aaya (16 Dec)",
+     "v": "Site v227 par hai - ye site ke apne version.json se padha, jisme site 227, APK 3.2 aur apkMatchesSite false likha hai. Aaj live hua: poora talk system Zama Assistant se port hua (wahi overlay,..."
+    },
+    {
      "t": "v156 aur v157 live (13 Dec, 12:15 PM)",
      "v": "Command Centre aur Smart Search screens live hain. \"Kuch bhi nahi hota\" ke peeche asli bug ye tha: ek promise jo hamesha sach jaisi dikhti thi par null deti thi, isliye us line ke neeche ka har..."
     },
     {
      "t": "APK shift ho gaya (12 Dec)",
      "v": "APK website se hat gaya: ab ye huggingface.co/datasets/husainilibrary/husaini-library-books/resolve/main/jarvis-builds/jarvis-3.2-universal.apk par hai, 89.4 MB, Android build 3.2 universal. Purana..."
-    },
-    {
-     "t": "Ye kya hai",
-     "v": "Online aur offline assistant: asli jaisi awaaz, kisi bhi sawaal ka jawab, awaaz se phone control (messages, YouTube, apps, reels scroll). Hindi, English, Roman Hindi. Hacking-style UI."
     }
    ],
    "links": [
@@ -687,8 +687,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 116,
-    "at": "2026-12-16T14:42:13.213Z"
+    "ms": 340,
+    "at": "2026-12-17T10:15:26.681Z"
    }
   },
   {
@@ -789,16 +789,16 @@
    "eta": "4 Dec 2026 (aaj)",
    "recent": [
     {
+     "t": "Apna app (16 Dec)",
+     "v": "Work Hub ka apk ab site par hi hai: /apk/workhub-1.0.0.apk. APK khol kar padha - package com.zama.workhub, versionName 1.0.0, versionCode 1, minSdk 21 (Android 5.0), targetSdk 34, 140,295 bytes,..."
+    },
+    {
+     "t": "Release rule (16 Dec)",
+     "v": "Naya pakka rule, har kaam par lagu: jab bhi kisi kaam me kuch badle, app usi round me ship hota hai. Naya version matlab teen cheezein saath - site update, naya APK naye version number ke saath, aur..."
+    },
+    {
      "t": "GitHub repos for all works (8 Dec, started)",
      "v": "The user asked at 9:23 PM that every work shown on Zama Studio gets its code in a GitHub repo. Plan approved: private by default, public only for Studio and the bio site. Work Hub and the Shia Books..."
-    },
-    {
-     "t": "Daily improvement rule (6 Dec)",
-     "v": "New rule: every site gets one improvement each day. Every new detail of every website and work item is logged in this hub."
-    },
-    {
-     "t": "Poora inventory",
-     "v": "4 Dec 2026 ko saare kaam ke pages jode gaye: Street Empire, AI Gateway, Security watcher, Backups, Instagram system, Moral reels, Python reels, Reel Maker Studio, Jarvis. Roz subah 9 baje poori..."
     }
    ],
    "links": []
@@ -883,8 +883,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 86,
-    "at": "2026-12-16T14:42:13.300Z"
+    "ms": 218,
+    "at": "2026-12-17T10:15:26.900Z"
    }
   },
   {
@@ -914,8 +914,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 5382,
-    "at": "2026-12-16T14:42:18.682Z"
+    "ms": 678,
+    "at": "2026-12-17T10:15:27.578Z"
    }
   },
   {
@@ -973,8 +973,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1619,
-    "at": "2026-12-16T14:42:20.302Z"
+    "ms": 936,
+    "at": "2026-12-17T10:15:28.514Z"
    }
   },
   {
@@ -1114,27 +1114,11 @@
    ],
    "links": [
     {
-     "label": "The Royal Cafe app (APK)",
-     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/royalcafe-1.0.0.apk"
+     "label": "The Royal Cafe app (APK 1.0.0)",
+     "href": "https://github.com/mohammadzama111/zama-apps/releases/download/royalcafe-v1.0.0/2-royalcafe-1.0.0.apk"
     },
     {
-     "label": "Zama Studio app (APK)",
-     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/studio-1.0.1.apk"
-    },
-    {
-     "label": "Zama Work Hub app (APK)",
-     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/workhub-1.0.0.apk"
-    },
-    {
-     "label": "Bio site app (APK)",
-     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/bio-1.0.0.apk"
-    },
-    {
-     "label": "Zama Assistant app (APK)",
-     "href": "https://github.com/mohammadzama111/zama-apps/raw/refs/heads/main/assistant-1.0.0.apk"
-    },
-    {
-     "label": "All APKs on GitHub",
+     "label": "Repo (zama-apps)",
      "href": "https://github.com/mohammadzama111/zama-apps"
     }
    ]
