@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T09:55:31.587Z",
- "hubUpdated": "17 Dec 2026",
+ "generatedAt": "2026-12-19T09:30:14.679Z",
+ "hubUpdated": "18 Dec 2026",
  "today": null,
  "countNote": null,
  "works": [
@@ -43,8 +43,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 40,
-    "at": "2026-12-18T09:55:31.628Z"
+    "ms": 144,
+    "at": "2026-12-19T09:30:14.824Z"
    }
   },
   {
@@ -61,16 +61,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "0.2.7 crash fix (18 Dec)",
+     "v": "Har build ek hafte se PLAY dabate hi crash ho raha tha. Wajah mili: export preset me file-exclude filter tha jo un textures ko hata raha tha jinhe models reference karte hain, isliye model load nahi..."
+    },
+    {
      "t": "Loading fix (16 Dec)",
      "v": "Loading fix code me likha aur test hua, lekin kisi build me nahi hai jo tumhare paas ho - agle build ke saath jayega. City ab menu khula rehte hue banti hai, isliye tap se khelne tak ka waqt desktop..."
     },
     {
      "t": "Performance work staged (15 Dec)",
      "v": "Staged, public version se alag: bike ka acceleration aur braking smooth kiya, aur vehicle control alag update rates par ek jaisa rehne ke liye theek kiya. Local armv7 candidate 86 MB hai, pehle 157..."
-    },
-    {
-     "t": "v0.1.209 live on itch (13 Dec, 12:15 PM)",
-     "v": "12:15 report ke hisaab se itch par teeno Android channels par live hai. First Shift mission ship ho gaya: mission, phir wallet, phir garage repaint, phir delivery - ek hi wallet dono taraf. Ye pehla..."
     }
    ],
    "links": [
@@ -119,8 +119,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 40,
-    "at": "2026-12-18T09:55:31.669Z"
+    "ms": 76,
+    "at": "2026-12-19T09:30:14.900Z"
    }
   },
   {
@@ -207,16 +207,16 @@
    "eta": "Kitabein upload hone par poora",
    "recent": [
     {
-     "t": "Hosts aur count (17 Dec, 7:26 PM)",
-     "v": "Dono hosts ab the build 2026-12-17T13:01:17Z 74de93e29d4d par hain - 4:11 PM wale the build ke baad aaj teesra build. 7:26 PM par cache-buster ke saath dono hosts par gina: 1,645 kitabein, dono par..."
+     "t": "Hosts aur count (18 Dec, 7:26 PM)",
+     "v": "Dono hosts ab the build 2026-12-18T10:31:57Z b55d7a34c31b par hain. 7:26 PM par cache-buster ke saath dono hosts par gina: 1,713 kitabein, dono par wahi number - din me build teen baar badla, count..."
     },
     {
-     "t": "Hosts aur count (17 Dec, 4:11 PM)",
-     "v": "Dono hosts the build 2026-12-17T04:35:30Z fc1ef8e7ba16 par hain (16 Dec 7:26 PM wale the build se naya build). 4:11 PM par cache-buster ke saath dono hosts par gina: 1,645 kitabein, dono par ek hi..."
+     "t": "Hosts aur count (18 Dec, 4:11 PM)",
+     "v": "Dono hosts ab the build 2026-12-18T10:29:59Z 0b491bfa0176 par hain - 1:12 PM wale the build ke baad naya build. 4:11 PM par cache-buster ke saath dono hosts par gina: 1,713 kitabein, dono par wahi..."
     },
     {
-     "t": "Hosts aur count (16 Dec, 7:26 PM)",
-     "v": "Dono hosts ab the build 2026-12-16T11:59:06Z c03eb4136b19 par hain - 1:12 PM wale the build se naya build. 7:26 PM par cache-buster ke saath dono hosts par gina: shelf par 1,586 kitabein, aur All..."
+     "t": "Hosts aur count (18 Dec, 1:12 PM)",
+     "v": "Dono hosts the build 2026-12-18T03:58:38Z 116e03543238 par hain (17 Dec 7:26 PM wale the build ke baad naya build). 1:12 PM par cache-buster ke saath dono hosts par gina: 1,713 kitabein, dono par..."
     }
    ],
    "links": [
@@ -236,8 +236,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 717,
-    "at": "2026-12-18T09:55:32.386Z"
+    "ms": 1753,
+    "at": "2026-12-19T09:30:16.653Z"
    }
   },
   {
@@ -275,8 +275,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 83,
-    "at": "2026-12-18T09:55:32.469Z"
+    "ms": 80,
+    "at": "2026-12-19T09:30:16.733Z"
    }
   },
   {
@@ -648,8 +648,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 371,
-    "at": "2026-12-18T09:55:32.840Z"
+    "ms": 93,
+    "at": "2026-12-19T09:30:16.826Z"
    }
   },
   {
@@ -666,16 +666,16 @@
    "eta": "Jab tum kaho",
    "recent": [
     {
+     "t": "APK 3.4 aur match (18 Dec, 1:12 PM)",
+     "v": "Jarvis ka APK ab 3.4 hai (versionCode 2) aur version.json apkMatchesSite true kehta hai. File khud khol kar dekhi: package app.jarvis.pro, versionName 3.4, 89,807,721 bytes, sha256..."
+    },
+    {
      "t": "Site v230 (17 Dec, 4:11 PM)",
      "v": "Jarvis ka version.json ab site 230 kehta hai (16 Dec ko 227 tha). APK wahi 3.2 hai - versionCode 23, 93,758,775 bytes, wahi sha256 - aur apkMatchesSite abhi bhi false. Usi file ka apkNote abhi bhi..."
     },
     {
      "t": "v227 kya aaya (16 Dec)",
      "v": "Site v227 par hai - ye site ke apne version.json se padha, jisme site 227, APK 3.2 aur apkMatchesSite false likha hai. Aaj live hua: poora talk system Zama Assistant se port hua (wahi overlay,..."
-    },
-    {
-     "t": "v156 aur v157 live (13 Dec, 12:15 PM)",
-     "v": "Command Centre aur Smart Search screens live hain. \"Kuch bhi nahi hota\" ke peeche asli bug ye tha: ek promise jo hamesha sach jaisi dikhti thi par null deti thi, isliye us line ke neeche ka har..."
     }
    ],
    "links": [
@@ -687,8 +687,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 107,
-    "at": "2026-12-18T09:55:32.947Z"
+    "ms": 99,
+    "at": "2026-12-19T09:30:16.925Z"
    }
   },
   {
@@ -789,16 +789,16 @@
    "eta": "4 Dec 2026 (aaj)",
    "recent": [
     {
+     "t": "Links check (18 Dec, 8:54 PM)",
+     "v": "Hub ke 34 projects me 65 unique link khud khol kar dekhe. 61 theek khule. 4 band dikhe aur teen ki wajah saaf hai: Facebook page aur WhatsApp help page bot ko 400 dete hain (browser me khulte hain),..."
+    },
+    {
      "t": "Apna app (16 Dec)",
      "v": "Work Hub ka apk ab site par hi hai: /apk/workhub-1.0.0.apk. APK khol kar padha - package com.zama.workhub, versionName 1.0.0, versionCode 1, minSdk 21 (Android 5.0), targetSdk 34, 140,295 bytes,..."
     },
     {
      "t": "Release rule (16 Dec)",
      "v": "Naya pakka rule, har kaam par lagu: jab bhi kisi kaam me kuch badle, app usi round me ship hota hai. Naya version matlab teen cheezein saath - site update, naya APK naye version number ke saath, aur..."
-    },
-    {
-     "t": "GitHub repos for all works (8 Dec, started)",
-     "v": "The user asked at 9:23 PM that every work shown on Zama Studio gets its code in a GitHub repo. Plan approved: private by default, public only for Studio and the bio site. Work Hub and the Shia Books..."
     }
    ],
    "links": []
@@ -883,8 +883,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 154,
-    "at": "2026-12-18T09:55:33.102Z"
+    "ms": 127,
+    "at": "2026-12-19T09:30:17.052Z"
    }
   },
   {
@@ -914,8 +914,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 548,
-    "at": "2026-12-18T09:55:33.650Z"
+    "ms": 592,
+    "at": "2026-12-19T09:30:17.644Z"
    }
   },
   {
@@ -973,8 +973,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 911,
-    "at": "2026-12-18T09:55:34.561Z"
+    "ms": 1472,
+    "at": "2026-12-19T09:30:19.116Z"
    }
   },
   {
