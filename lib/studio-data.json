@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T09:30:14.679Z",
- "hubUpdated": "18 Dec 2026",
+ "generatedAt": "2026-12-20T09:37:52.988Z",
+ "hubUpdated": "19 Dec 2026",
  "today": null,
  "countNote": null,
  "works": [
@@ -43,8 +43,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 144,
-    "at": "2026-12-19T09:30:14.824Z"
+    "ms": 320,
+    "at": "2026-12-20T09:37:53.309Z"
    }
   },
   {
@@ -61,16 +61,16 @@
    "eta": "",
    "recent": [
     {
-     "t": "0.2.7 crash fix (18 Dec)",
-     "v": "Har build ek hafte se PLAY dabate hi crash ho raha tha. Wajah mili: export preset me file-exclude filter tha jo un textures ko hata raha tha jinhe models reference karte hain, isliye model load nahi..."
+     "t": "0.2.12 itch par live (19 Dec, 4:11 PM)",
+     "v": "Itch page 19 Dec 10:38 UTC par 0.2.12 par aa gaya - teen file: street-empire-0.2.12-armv7.apk (152 MB), -arm64.apk (151 MB), -universal.apk (175 MB), teenon par Version 0.2.12. Yaani 0.2.7 se aage..."
     },
     {
-     "t": "Loading fix (16 Dec)",
-     "v": "Loading fix code me likha aur test hua, lekin kisi build me nahi hai jo tumhare paas ho - agle build ke saath jayega. City ab menu khula rehte hue banti hai, isliye tap se khelne tak ka waqt desktop..."
+     "t": "Public builds: 0.2.7 (19 Dec)",
+     "v": "Do files public hain, dono ek hi source tree (HEAD 0a6f0a0) se: street-empire-universal-test2-2026-12-18.apk - 268,705,886 bytes, sha256..."
     },
     {
-     "t": "Performance work staged (15 Dec)",
-     "v": "Staged, public version se alag: bike ka acceleration aur braking smooth kiya, aur vehicle control alag update rates par ek jaisa rehne ke liye theek kiya. Local armv7 candidate 86 MB hai, pehle 157..."
+     "t": "Build note ka correction (19 Dec)",
+     "v": "Dataset ki apni notes file (NOTES-builds-2026-12-18.md) kehti hai ki jo file device par chali thi wo universal-test2 thi, aur armv7 release us waqt khud launch nahi hui thi - dono ek hi source se..."
     }
    ],
    "links": [
@@ -94,16 +94,16 @@
    "eta": "Set nahi (YouTube drafts, Google login test, end-to-end test baaki)",
    "recent": [
     {
+     "t": "Backup audit (19 Dec)",
+     "v": "Sabse naya code zip 4 Dec ka hai (zama-assistant-source-full-4dec.zip, 3,132,744 bytes), jabki site ka build stamp 2026-12-11T05:55:09Z hai. Yaani 4 Dec ke baad site par jo bhi gaya wo kisi backup..."
+    },
+    {
      "t": "Charon awaaz (16 Dec)",
      "v": "Zama Assistant ko aaj Charon awaaz mili. Iske alawa usme kuch nahi badla."
     },
     {
      "t": "Abhi live (4 Dec)",
      "v": "Tumhare Gmail se login wali website. Free AI gateway. Ek chat agent (/api/agent) jo library search kar sakta hai, tumhari sites scan kar sakta hai, restaurant ki jaankari de sakta hai aur privacy..."
-    },
-    {
-     "t": "Android app (APK) live",
-     "v": "Download: zama-assistant.vercel.app/downloads/zama-assistant.apk. Tumhare private repo mohammadzama111/zama-assistant-app (Capacitor) se GitHub Actions par bana hai. Ye nayi signing key se signed hai."
     }
    ],
    "links": [
@@ -119,8 +119,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 76,
-    "at": "2026-12-19T09:30:14.900Z"
+    "ms": 254,
+    "at": "2026-12-20T09:37:53.563Z"
    }
   },
   {
@@ -207,16 +207,16 @@
    "eta": "Kitabein upload hone par poora",
    "recent": [
     {
+     "t": "Hosts aur count (19 Dec, 7:10 PM)",
+     "v": "Dono hosts the build 2026-12-19T13:19:35Z b320f25cd46f par hain. 7:10 PM par cache-buster ke saath dono par gina: 1,760 kitabein - subah ke 1,758 se 2 zyada, dono hosts par wahi number."
+    },
+    {
+     "t": "Hosts aur count (19 Dec, 4:11 PM)",
+     "v": "Dono hosts the build 2026-12-19T10:31:14Z 4fc5394f5a70 par hain. 4:11 PM par cache-buster ke saath dono par gina: 1,758 kitabein - kal ke 1,713 ke baad 45 nayi, dono hosts par wahi number."
+    },
+    {
      "t": "Hosts aur count (18 Dec, 7:26 PM)",
      "v": "Dono hosts ab the build 2026-12-18T10:31:57Z b55d7a34c31b par hain. 7:26 PM par cache-buster ke saath dono hosts par gina: 1,713 kitabein, dono par wahi number - din me build teen baar badla, count..."
-    },
-    {
-     "t": "Hosts aur count (18 Dec, 4:11 PM)",
-     "v": "Dono hosts ab the build 2026-12-18T10:29:59Z 0b491bfa0176 par hain - 1:12 PM wale the build ke baad naya build. 4:11 PM par cache-buster ke saath dono hosts par gina: 1,713 kitabein, dono par wahi..."
-    },
-    {
-     "t": "Hosts aur count (18 Dec, 1:12 PM)",
-     "v": "Dono hosts the build 2026-12-18T03:58:38Z 116e03543238 par hain (17 Dec 7:26 PM wale the build ke baad naya build). 1:12 PM par cache-buster ke saath dono hosts par gina: 1,713 kitabein, dono par..."
     }
    ],
    "links": [
@@ -236,8 +236,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1753,
-    "at": "2026-12-19T09:30:16.653Z"
+    "ms": 1752,
+    "at": "2026-12-20T09:37:55.315Z"
    }
   },
   {
@@ -254,16 +254,16 @@
    "eta": "Asli menu, photos, payment: tumhare data par depend, koi date set nahi",
    "recent": [
     {
+     "t": "Backup audit (19 Dec)",
+     "v": "Nightly backup me is site ka sirf royal-cafe-staging branch jaata hai. 18 Dec ke tarball ka app.js 131,098 bytes hai, live site ka 141,960 - yaani live code backup me nahi hai. Staging ko main me..."
+    },
+    {
      "t": "New features live (7 Dec, 9:43 to 9:50 AM)",
      "v": "Three features are live on the-spice-table-theta.vercel.app: a PDF bill, an owner daily-earnings report, and a today's special / offer banner. Steps: 9:43 AM the Supabase function api got two new..."
     },
     {
      "t": "Visitor tracking (6 Dec)",
      "v": "Visitor tracking is being added to the cafe website, as part of tracking on all sites (library, cafe, bio, game)."
-    },
-    {
-     "t": "Live",
-     "v": "Website asli hai aur internet par chal rahi hai. Menu, orders, kitchen aur owner login kaam karte hain (naya design, Menu/Orders/Wait & play/Bill tabs, online database). Lekin ye abhi test stage me..."
     }
    ],
    "links": [
@@ -275,8 +275,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 80,
-    "at": "2026-12-19T09:30:16.733Z"
+    "ms": 143,
+    "at": "2026-12-20T09:37:55.458Z"
    }
   },
   {
@@ -648,8 +648,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 93,
-    "at": "2026-12-19T09:30:16.826Z"
+    "ms": 153,
+    "at": "2026-12-20T09:37:55.611Z"
    }
   },
   {
@@ -687,8 +687,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 99,
-    "at": "2026-12-19T09:30:16.925Z"
+    "ms": 308,
+    "at": "2026-12-20T09:37:55.919Z"
    }
   },
   {
@@ -733,16 +733,16 @@
    "eta": "Agla refresh: 11 Dec 2026 (andaza, har hafte)",
    "recent": [
     {
+     "t": "Backup audit (19 Dec, 1:14 PM)",
+     "v": "Drive folder me 18 Dec ka nightly (repos-code-2026-12-18) 29 cheezein rakhta hai: Jarvis ke 7 repo/branch, zamacity ke 6 (perf-site, perf-bundle, v6-rebuild, teen QA branch, royal-cafe-staging),..."
+    },
+    {
+     "t": "Jin ka koi nightly backup nahi (19 Dec)",
+     "v": "Ye projects nightly repos-code me nahi hain, aur unka purana zip hi sabse naya artifact hai: zama-assistant (sirf zama-assistant-source-full-4dec.zip, 4 Dec ka, jabki site ka build 11 Dec ka hai),..."
+    },
+    {
      "t": "Double backup system (6 Dec se)",
      "v": "Aaj se backups double system ki tarah chalte hain: Google Drive plus ek Instinct ledger. Hub ki Drive aur GitHub copies pehle ki tarah chalti rahengi."
-    },
-    {
-     "t": "Copy 1: GitHub (private)",
-     "v": "zama-backups repo: sites ka code, Street Empire/Zama City APK aur assets, GDD PDF, Ahkam Seekho scripts + video source, 9 Zama Designs graphics. Sirf tumhare account par."
-    },
-    {
-     "t": "Copy 2: Google Drive",
-     "v": "Folder Zama Backups ([owner email hidden]): zips, GDD PDF, Supabase export, Ahkam Seekho (scripts, source, videos) aur Zama Designs. Folder share nahi kiya gaya."
     }
    ],
    "links": []
@@ -786,7 +786,7 @@
    "note": "Live and password protected (11 Dec). Every work's code, details and backups sit behind it.",
    "pct": null,
    "start": "2 Dec 2026",
-   "eta": "4 Dec 2026 (aaj)",
+   "eta": "Aage ka kaam jaari",
    "recent": [
     {
      "t": "Links check (18 Dec, 8:54 PM)",
@@ -870,6 +870,10 @@
    "eta": "",
    "recent": [
     {
+     "t": "1.1.0 pehla publish (18 Dec, 9:37 PM - baad me badla)",
+     "v": "18 Dec raat ko HF ke studio-builds path par 1.1.0 ki jo file thi, us waqt usse padha: 54,133 bytes, sha256 c859dcd389349ae0f8a67040b9ecd6649ef816794d2b6682f2e0d47d9f6a95e4, package com.zama.studio,..."
+    },
+    {
      "t": "Ye kya hai",
      "v": "Har kaam ek jagah: tile, status, kya karta hai, links aur search. Hub ki data file deploy ke waqt page me hi bake ho jati hai."
     }
@@ -883,8 +887,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 127,
-    "at": "2026-12-19T09:30:17.052Z"
+    "ms": 329,
+    "at": "2026-12-20T09:37:56.248Z"
    }
   },
   {
@@ -914,8 +918,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 592,
-    "at": "2026-12-19T09:30:17.644Z"
+    "ms": 711,
+    "at": "2026-12-20T09:37:56.959Z"
    }
   },
   {
@@ -973,8 +977,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1472,
-    "at": "2026-12-19T09:30:19.116Z"
+    "ms": 852,
+    "at": "2026-12-20T09:37:57.811Z"
    }
   },
   {
