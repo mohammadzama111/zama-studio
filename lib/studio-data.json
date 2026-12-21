@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T09:37:52.988Z",
- "hubUpdated": "19 Dec 2026",
+ "generatedAt": "2026-12-21T10:59:06.172Z",
+ "hubUpdated": "20 Dec 2026",
  "today": null,
  "countNote": null,
  "works": [
@@ -43,8 +43,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 320,
-    "at": "2026-12-20T09:37:53.309Z"
+    "ms": 435,
+    "at": "2026-12-21T10:59:06.608Z"
    }
   },
   {
@@ -61,16 +61,16 @@
    "eta": "",
    "recent": [
     {
-     "t": "0.2.12 itch par live (19 Dec, 4:11 PM)",
-     "v": "Itch page 19 Dec 10:38 UTC par 0.2.12 par aa gaya - teen file: street-empire-0.2.12-armv7.apk (152 MB), -arm64.apk (151 MB), -universal.apk (175 MB), teenon par Version 0.2.12. Yaani 0.2.7 se aage..."
+     "t": "Itch page 4:16 PM, 11 rows (20 Dec)",
+     "v": "Page par 11 upload rows (ids 21641140 se 21654639 tak): 0.2.14 ke 4, 0.2.15 ke 4, 0.2.16 ke 3 - teenon 0.2.16 APK hain, koi web zip row nahi. 0.2.16 ka web build maujood hai par embed ke roop me:..."
     },
     {
-     "t": "Public builds: 0.2.7 (19 Dec)",
-     "v": "Do files public hain, dono ek hi source tree (HEAD 0a6f0a0) se: street-empire-universal-test2-2026-12-18.apk - 268,705,886 bytes, sha256..."
+     "t": "Registry 0.2.16 par (20 Dec, 4:17 PM)",
+     "v": "Registry row ab '0.2.16 (itch)' hai - /api/ship se likha, event ev-88ddb62f, tool updated_at 2026-12-20T16:17:03+05:30, aur read.tools se wapas padha. Pehle 0.2.14 par thi; 1:04 PM wali 0.2.14 entry..."
     },
     {
-     "t": "Build note ka correction (19 Dec)",
-     "v": "Dataset ki apni notes file (NOTES-builds-2026-12-18.md) kehti hai ki jo file device par chali thi wo universal-test2 thi, aur armv7 release us waqt khud launch nahi hui thi - dono ek hi source se..."
+     "t": "Itch page saaf kiya (20 Dec, 7:28 AM)",
+     "v": "Page par 9 APK buttons the, jinme 0.2.13 aur 0.2.14 wale bina version label ke the - upar 0.2.12 wale 'Version 0.2.12' ke saath. Ab 0.2.14 ke teen rows par naam se hi version dikhta hai: 'Street..."
     }
    ],
    "links": [
@@ -119,8 +119,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 254,
-    "at": "2026-12-20T09:37:53.563Z"
+    "ms": 341,
+    "at": "2026-12-21T10:59:06.949Z"
    }
   },
   {
@@ -170,16 +170,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "Repo snapshot (20 Dec)",
+     "v": "GitHub repo zama-tools ka snapshot Drive me: repo-zama-tools-20261220.tar.gz, 514,999 bytes, tar sha256 a9c80cffd356. Restore check: tools-b.js tarball se wapas nikaali aur sha256 disk wali file se..."
+    },
+    {
      "t": "App 1.5 par (17 Dec, 5:03 PM)",
      "v": "Site ka download button ZamaOS-1.5.apk deta hai - khol kar padha: package com.zama.os, versionName 1.5, versionCode 6, 858,847 bytes, sha256..."
     },
     {
      "t": "Tools tab live (15 Dec)",
      "v": "Zama OS ki website GitHub Pages par live hai (mohammadzama111.github.io/zama-tools). Tools tab me batch-1 ke 10 naam wale tools hain, teen group me: Automating work me Upload planner, Site watcher,..."
-    },
-    {
-     "t": "Exam plan me revision (15 Dec)",
-     "v": "Exam plan exam ki tareekh, roz ke minute aur chapters leta hai, aur revision ke din alag se ginta hai. Revision ke din bachein to unki apni line dikhti hai; na bachein to saaf likha aata hai ki alag..."
     }
    ],
    "links": [
@@ -207,16 +207,16 @@
    "eta": "Kitabein upload hone par poora",
    "recent": [
     {
-     "t": "Hosts aur count (19 Dec, 7:10 PM)",
-     "v": "Dono hosts the build 2026-12-19T13:19:35Z b320f25cd46f par hain. 7:10 PM par cache-buster ke saath dono par gina: 1,760 kitabein - subah ke 1,758 se 2 zyada, dono hosts par wahi number."
+     "t": "Hosts (20 Dec, 9:46 PM)",
+     "v": "EdgeOne: the build (2026-12-20T15:23:24Z 1cf3ae722537) - canonical, shelf 1,846, sitemap 1,862. Vercel: the build, wahi stamp aur wahi hash - mirror ab EdgeOne ke saath barabar hai, noindexed..."
     },
     {
-     "t": "Hosts aur count (19 Dec, 4:11 PM)",
-     "v": "Dono hosts the build 2026-12-19T10:31:14Z 4fc5394f5a70 par hain. 4:11 PM par cache-buster ke saath dono par gina: 1,758 kitabein - kal ke 1,713 ke baad 45 nayi, dono hosts par wahi number."
+     "t": "Row check (20 Dec)",
+     "v": "Hosts row badalte waqt filter ne teen purane dated hosts rows (15 Dec 5:06 PM, 15 Dec 4:24 PM, 14 Dec 11:40 AM) bhi pakad liye the aur hata diye the. Row check ne ek number kam pakda; teenon rows..."
     },
     {
-     "t": "Hosts aur count (18 Dec, 7:26 PM)",
-     "v": "Dono hosts ab the build 2026-12-18T10:31:57Z b55d7a34c31b par hain. 7:26 PM par cache-buster ke saath dono hosts par gina: 1,713 kitabein, dono par wahi number - din me build teen baar badla, count..."
+     "t": "Library content (20 Dec, 11:14 AM)",
+     "v": "20 Dec 11:14 AM tak: shelf 1,760 se 1,846 (aaj 86 nayi kitabein), sitemap 1,775 se 1,862. Homepage par barah kitabein featured hain - title apni script me, neeche Roman caption (transliteration,..."
     }
    ],
    "links": [
@@ -236,8 +236,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 1752,
-    "at": "2026-12-20T09:37:55.315Z"
+    "ms": 1798,
+    "at": "2026-12-21T10:59:08.748Z"
    }
   },
   {
@@ -275,8 +275,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 143,
-    "at": "2026-12-20T09:37:55.458Z"
+    "ms": 503,
+    "at": "2026-12-21T10:59:09.251Z"
    }
   },
   {
@@ -623,16 +623,16 @@
    "eta": "Naya design: 5 Dec 2026 (andaza)",
    "recent": [
     {
+     "t": "Repo snapshot (20 Dec)",
+     "v": "GitHub repo mohammadzama111.github.io ka snapshot: repo-mohammadzama111.github.io-20261220.tar.gz, 685,039 bytes, tar sha256 4c747ddc6d8a, restore pastel.html match. HEAD 95237e2."
+    },
+    {
      "t": "Zama Designs card closed (12 Dec)",
      "v": "The Zama Designs card now says the Instagram account was permanently disabled on 4 Dec 2026 and no new orders are taken. The disabled handle was removed from the page, the Follow grid and the..."
     },
     {
      "t": "Zama Studio card (8 Dec, live)",
      "v": "A Zama Studio card was added as the last work on the bio site, linking to zama-studio.vercel.app. Commit 3d398ac, live after the Pages build, 9:22 PM IST."
-    },
-    {
-     "t": "Visitor tracking (6 Dec)",
-     "v": "Visitor tracking is being added to the bio website, as part of tracking on all sites (library, cafe, bio, game)."
     }
    ],
    "links": [
@@ -648,8 +648,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 153,
-    "at": "2026-12-20T09:37:55.611Z"
+    "ms": 152,
+    "at": "2026-12-21T10:59:09.403Z"
    }
   },
   {
@@ -687,8 +687,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 308,
-    "at": "2026-12-20T09:37:55.919Z"
+    "ms": 206,
+    "at": "2026-12-21T10:59:09.609Z"
    }
   },
   {
@@ -705,16 +705,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "No repository exists (20 Dec, 1:06 PM)",
+     "v": "Is project ka koi GitHub repo hi nahi hai, isliye snapshot lene ke liye kuch nahi hai. Ye gap nahi hai, ye sach hai. Jo cheez maujood hai wahi backup hai - live page ya APK."
+    },
+    {
      "t": "Pehla scan",
      "v": "4 Dec 2026 ko: tumhari 7 sites chal rahi hain, koi khatra ya khuli private file nahi mili."
     },
     {
      "t": "Ye kya karta hai",
      "v": "Har 3 ghante check: site up hai ya down, SSL, khuli private files, kamzoriyan, naye ya ajeeb badlav, hack ki koshish ke nishaan. Gmail alert sirf asli khatre par."
-    },
-    {
-     "t": "Chhoti kamiyan",
-     "v": "Zyadatar sites me kuch extra security settings nahi hain, koi khatra nahi. Permission milne par main jod sakta hoon."
     }
    ],
    "links": []
@@ -733,16 +733,16 @@
    "eta": "Agla refresh: 11 Dec 2026 (andaza, har hafte)",
    "recent": [
     {
+     "t": "Search trap (20 Dec, 1:14 PM)",
+     "v": "GitHub code search sirf default branch index karta hai. Zamacity ka default main hai, aur Street Empire ka source v6-rebuild par hai - isliye project.godot ki search 0 aayi jabki code maujood hai...."
+    },
+    {
+     "t": "Repo snapshots (20 Dec, 1:05 PM)",
+     "v": "Aaj chhah public repos ka snapshot Drive me chadha, har ek restore check ke saath (file tarball se wapas nikaal kar sha256 milaya): zama-tools (zama-os site, 514,999 B, tar a9c80cffd356, restore..."
+    },
+    {
      "t": "Backup audit (19 Dec, 1:14 PM)",
      "v": "Drive folder me 18 Dec ka nightly (repos-code-2026-12-18) 29 cheezein rakhta hai: Jarvis ke 7 repo/branch, zamacity ke 6 (perf-site, perf-bundle, v6-rebuild, teen QA branch, royal-cafe-staging),..."
-    },
-    {
-     "t": "Jin ka koi nightly backup nahi (19 Dec)",
-     "v": "Ye projects nightly repos-code me nahi hain, aur unka purana zip hi sabse naya artifact hai: zama-assistant (sirf zama-assistant-source-full-4dec.zip, 4 Dec ka, jabki site ka build 11 Dec ka hai),..."
-    },
-    {
-     "t": "Double backup system (6 Dec se)",
-     "v": "Aaj se backups double system ki tarah chalte hain: Google Drive plus ek Instinct ledger. Hub ki Drive aur GitHub copies pehle ki tarah chalti rahengi."
     }
    ],
    "links": []
@@ -761,16 +761,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "No repository exists (20 Dec, 1:06 PM)",
+     "v": "Is project ka koi GitHub repo hi nahi hai, isliye snapshot lene ke liye kuch nahi hai. Ye gap nahi hai, ye sach hai. Jo cheez maujood hai wahi backup hai - live page ya APK."
+    },
+    {
      "t": "Ye kya tha",
      "v": "Script se typography reel, AI script writer, hooks, text to voice, poster, admin panel aur Request Box. reelmakerstudio.vercel.app live thi."
     },
     {
      "t": "Delete",
      "v": "14 Nov 2026 ko tumne ise Vercel se hamesha ke liye delete kar diya. Code ka backup rakha gaya, live nahi."
-    },
-    {
-     "t": "Pending",
-     "v": "Iska database abhi bhi Supabase par hai (project INACTIVE, paused). Do tables ka public access band kar diya gaya. Image generation me problem thi."
     }
    ],
    "links": []
@@ -850,6 +850,10 @@
    "eta": "",
    "recent": [
     {
+     "t": "No repository exists (20 Dec, 1:06 PM)",
+     "v": "Is project ka koi GitHub repo hi nahi hai, isliye snapshot lene ke liye kuch nahi hai. Ye gap nahi hai, ye sach hai. Jo cheez maujood hai wahi backup hai - live page ya APK."
+    },
+    {
      "t": "Live",
      "v": "Private page jisme live / built-not-live / not-built ka split aur har update ki details hain. Har release ke saath badhta hai."
     }
@@ -870,6 +874,10 @@
    "eta": "",
    "recent": [
     {
+     "t": "Naya build (20 Dec, 4:16 PM)",
+     "v": "Site dobara deploy hua: version.txt ab zama-studio 2026-12-20T09:38:11Z efd3b4563d9d kehta hai (pehle 19 Dec 11:23:45Z a911d34de3bf). Version 1.1.0 hi hai aur /apk/zama-studio-1.1.0.apk wahi file..."
+    },
+    {
      "t": "1.1.0 pehla publish (18 Dec, 9:37 PM - baad me badla)",
      "v": "18 Dec raat ko HF ke studio-builds path par 1.1.0 ki jo file thi, us waqt usse padha: 54,133 bytes, sha256 c859dcd389349ae0f8a67040b9ecd6649ef816794d2b6682f2e0d47d9f6a95e4, package com.zama.studio,..."
     },
@@ -887,8 +895,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 329,
-    "at": "2026-12-20T09:37:56.248Z"
+    "ms": 190,
+    "at": "2026-12-21T10:59:09.800Z"
    }
   },
   {
@@ -905,6 +913,10 @@
    "eta": "",
    "recent": [
     {
+     "t": "Repo snapshot (20 Dec)",
+     "v": "GitHub repo zama-agents ka snapshot: repo-zama-agents-20261220.tar.gz, 8,568 bytes, tar sha256 6eeddfec3dd5, restore LICENSE match. HEAD 3b7b3a0."
+    },
+    {
      "t": "Ye kya hai",
      "v": "Game, site, library aur reels ke peeche ke agent personas, ek public repo me rakhe hue."
     }
@@ -918,8 +930,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 711,
-    "at": "2026-12-20T09:37:56.959Z"
+    "ms": 686,
+    "at": "2026-12-21T10:59:10.486Z"
    }
   },
   {
@@ -977,8 +989,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 852,
-    "at": "2026-12-20T09:37:57.811Z"
+    "ms": 995,
+    "at": "2026-12-21T10:59:11.481Z"
    }
   },
   {
@@ -994,6 +1006,10 @@
    "start": "",
    "eta": "",
    "recent": [
+    {
+     "t": "No repository exists (20 Dec, 1:06 PM)",
+     "v": "Is project ka koi GitHub repo hi nahi hai, isliye snapshot lene ke liye kuch nahi hai. Ye gap nahi hai, ye sach hai. Jo cheez maujood hai wahi backup hai - live page ya APK."
+    },
     {
      "t": "What it is",
      "v": "Older shortcut page, one per work, with a message button."
@@ -1104,16 +1120,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "Repo snapshot (20 Dec)",
+     "v": "GitHub repo zama-apps ka snapshot: repo-zama-apps-20261220.tar.gz, 171 bytes, tar sha256 ab60ea58685a, restore .gitignore match. Dhyan do: is repo me source nahi hai - sirf .gitignore; royal-cafe ka..."
+    },
+    {
      "t": "Kya bana",
      "v": "Paanch apps, v1.0.0 (Zama Studio v1.0.1): com.zama.royalcafe, com.zama.studio, com.zama.workhub, com.zama.bio, com.zama.assistant. 12 Dec 2026 ko bane."
     },
     {
      "t": "Shortcut kyun nahi",
      "v": "Har app ka apna launcher icon har density par, site logo wala branded splash, koi browser bar nahi, back site history me chalta hai phir doosra press maangta hai exit ke liye, \"You are offline\"..."
-    },
-    {
-     "t": "Check hua",
-     "v": "Har APK: package, label aur launcher activity resolve hote hain; Android 5.0+; signed v1+v2+v3; koi native library nahi, isliye 32-bit phone jaise Infinix par bhi chalta hai. Sites Android WebView..."
     }
    ],
    "links": [
