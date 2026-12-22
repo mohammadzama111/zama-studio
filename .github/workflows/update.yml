@@ -35,7 +35,12 @@ jobs:
       # records the stamp BEFORE the push and polls for a different one afterwards.
       - name: Read the live stamp before we push
         id: before
-        run: echo "stamp=$(curl -fsS "$VERIFY_URL?cb=$(date +%s)" | head -1 || echo unreachable)" >> "$GITHUB_OUTPUT"
+        run: |
+          stamp="$(curl -fsS "$VERIFY_URL?cb=$(date +%s)" | head -1 || true)"
+          if [ -z "$stamp" ]; then
+            echo "::warning::could not read the live stamp from $VERIFY_URL before pushing"
+          fi
+          echo "stamp=$stamp" >> "$GITHUB_OUTPUT"
 
       - name: Build data (Work Hub data + one status check per public site)
         env:
@@ -67,17 +72,26 @@ jobs:
           set -euo pipefail
           before="${{ steps.before.outputs.stamp }}"
           echo "watching: $VERIFY_URL"
-          echo "stamp before: $before"
+          echo "stamp before: ${before:-<unreadable>}"
+          if [ -z "$before" ]; then
+            echo "::error::could not read the live stamp before pushing, so there is nothing to compare against. Check that $VERIFY_URL is reachable from a runner."
+            exit 1
+          fi
           i=0
           while [ "$i" -lt "$POLL_ATTEMPTS" ]; do
             i=$((i+1))
             sleep "$POLL_SECONDS"
-            now="$(curl -fsS "$VERIFY_URL?cb=$(date +%s%N)" | head -1 || echo unreachable)"
+            now="$(curl -fsS "$VERIFY_URL?cb=$(date +%s%N)" | head -1 || true)"
+            if [ -z "$now" ]; then
+              echo "poll $i: stamp unreadable, still waiting"
+              continue
+            fi
             if [ "$now" != "$before" ]; then
               echo "stamp after:  $now"
               echo "deploy landed (poll $i of $POLL_ATTEMPTS)"
               exit 0
             fi
+            echo "poll $i: stamp unchanged ($now)"
           done
           echo "::error::the push did not become a deploy - the stamp is still '$before' after $POLL_ATTEMPTS polls. Check Vercel: the account-wide daily deployment quota, or a failed build."
           exit 1
