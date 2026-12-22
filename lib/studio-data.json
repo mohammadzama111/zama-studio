@@ -1,7 +1,34 @@
 {
- "generatedAt": "2026-12-22T10:36:39.451Z",
- "hubUpdated": "20 Dec 2026",
- "today": null,
+ "generatedAt": "2026-12-22T13:33:20.662Z",
+ "hubUpdated": "22 Dec 2026",
+ "today": {
+  "date": "22 Dec 2026",
+  "sections": [
+   {
+    "title": "Deploy wall",
+    "items": [
+     "Poore account ne pichhle 24 ghante me 105 deployments banaye - Hobby ka cap 100 hai, isliye dopahar me koi build nahi ho raha tha. 3:05 PM par naapa.",
+     "Sabse zyada kharcha ek hi project ka: street-empire-game 64 deployments. Library 14, ustad-e-sheri 4, jarvis 3, zamacity 3, hub 0.",
+     "Slot wapas aate hain: 22 Dec 4:51 PM par pehla, 8:05 PM tak 9, 23 Dec 11:05 AM par 87."
+    ]
+   },
+   {
+    "title": "Hub",
+    "items": [
+     "Hub ka naya endpoint /api/app taiyar hai (POST only, wahi password, JSON data, galat password par 401, 8/min ke baad 429).",
+     "Hub ab GitHub repo se juda hai, production branch main. Push karne par deploy hota hai - lekin pehle commit ka author verify nahi hua tha, wo theek kar diya.",
+     "Live version abhi bhi 20 Dec ka hai: 2026-12-20T16:22:25Z 1911f4969c11."
+    ]
+   },
+   {
+    "title": "Library",
+    "items": [
+     "Dono hosts site360 par: 2026-12-22T07:00:15Z 1fe084e8dd36 (1:13 PM par padha).",
+     "Shelf 1,987 (books.html), sitemap 2,003. APK 783,963 B, 22 Dec 07:00:55 GMT."
+    ]
+   }
+  ]
+ },
  "countNote": null,
  "works": [
   {
@@ -18,16 +45,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "Repo aur live branch (21 Dec)",
+     "v": "Live web build zamacity-perf3pre 2026-12-06T12:47:28Z 748c72639e2c. Repo ka default branch main last push 17 Nov, jabki game ka asli kaam v6-rebuild branch par hai (410d68a, 20 Dec). Yaani jo branch..."
+    },
+    {
      "t": "Visitor tracking (6 Dec)",
      "v": "Game me visitor tracking jodi ja rahi hai, jaise baaki sites par hai (library, cafe, bio, game)."
     },
     {
      "t": "Naya rebuild",
      "v": "2 Dec 2026 ko tumne Zama City ko shuru se dobara banane ka faisla kiya. Naya game Street Empire naam se ban raha hai aur uska apna page hai. Purana game tab tak live rahega jab tak naya taiyar na ho."
-    },
-    {
-     "t": "Website par live",
-     "v": "Version 308"
     }
    ],
    "links": [
@@ -43,8 +70,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 318,
-    "at": "2026-12-22T10:36:39.770Z"
+    "ms": 226,
+    "at": "2026-12-22T13:33:20.889Z"
    }
   },
   {
@@ -61,16 +88,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "Itch page 1:20 PM (21 Dec)",
+     "v": "Page par 11 upload rows, description v0.2.16, embed upload 21654662 - wahi jo 20 Dec shaam ko tha. Aaj page ne pehle rate-limit diya tha, 1:20 PM par khula."
+    },
+    {
      "t": "Itch page 4:16 PM, 11 rows (20 Dec)",
      "v": "Page par 11 upload rows (ids 21641140 se 21654639 tak): 0.2.14 ke 4, 0.2.15 ke 4, 0.2.16 ke 3 - teenon 0.2.16 APK hain, koi web zip row nahi. 0.2.16 ka web build maujood hai par embed ke roop me:..."
     },
     {
      "t": "Registry 0.2.16 par (20 Dec, 4:17 PM)",
      "v": "Registry row ab '0.2.16 (itch)' hai - /api/ship se likha, event ev-88ddb62f, tool updated_at 2026-12-20T16:17:03+05:30, aur read.tools se wapas padha. Pehle 0.2.14 par thi; 1:04 PM wali 0.2.14 entry..."
-    },
-    {
-     "t": "Itch page saaf kiya (20 Dec, 7:28 AM)",
-     "v": "Page par 9 APK buttons the, jinme 0.2.13 aur 0.2.14 wale bina version label ke the - upar 0.2.12 wale 'Version 0.2.12' ke saath. Ab 0.2.14 ke teen rows par naam se hi version dikhta hai: 'Street..."
     }
    ],
    "links": [
@@ -94,16 +121,16 @@
    "eta": "Set nahi (YouTube drafts, Google login test, end-to-end test baaki)",
    "recent": [
     {
+     "t": "Bundle aa gaya (21 Dec)",
+     "v": "zama-assistant-app-2026-12-20.bundle Drive me (332,618 B, sha256 b78f7d2e...), clone se 49 files, 27 commits, fsck clean. Live build 11 Dec ka hai, repo 4 Dec par - yaani repo live se peeche hai,..."
+    },
+    {
+     "t": "Repo live se peeche (21 Dec)",
+     "v": "Live build 2026-12-11T05:55:09Z 6739c88fbde8. Repo zama-assistant-app ka last push 4 Dec hai - 7 din ka farak. Kaam paused hai, isliye ye gap abhi kam nuksan karta hai."
+    },
+    {
      "t": "Backup audit (19 Dec)",
      "v": "Sabse naya code zip 4 Dec ka hai (zama-assistant-source-full-4dec.zip, 3,132,744 bytes), jabki site ka build stamp 2026-12-11T05:55:09Z hai. Yaani 4 Dec ke baad site par jo bhi gaya wo kisi backup..."
-    },
-    {
-     "t": "Charon awaaz (16 Dec)",
-     "v": "Zama Assistant ko aaj Charon awaaz mili. Iske alawa usme kuch nahi badla."
-    },
-    {
-     "t": "Abhi live (4 Dec)",
-     "v": "Tumhare Gmail se login wali website. Free AI gateway. Ek chat agent (/api/agent) jo library search kar sakta hai, tumhari sites scan kar sakta hai, restaurant ki jaankari de sakta hai aur privacy..."
     }
    ],
    "links": [
@@ -119,8 +146,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 265,
-    "at": "2026-12-22T10:36:40.036Z"
+    "ms": 272,
+    "at": "2026-12-22T13:33:21.161Z"
    }
   },
   {
@@ -170,16 +197,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "Landing page ka koi source nahi tha (21 Dec)",
+     "v": "zamaos.vercel.app ek chhota landing page hai (5,116 bytes, sirf HTML, koi alag CSS/JS nahi) jo ZamaOS-1.5.apk aur GitHub Pages wale app par bhejta hai. Iska koi repo nahi hai - zamaos, zama-os,..."
+    },
+    {
      "t": "Repo snapshot (20 Dec)",
      "v": "GitHub repo zama-tools ka snapshot Drive me: repo-zama-tools-20261220.tar.gz, 514,999 bytes, tar sha256 a9c80cffd356. Restore check: tools-b.js tarball se wapas nikaali aur sha256 disk wali file se..."
     },
     {
      "t": "App 1.5 par (17 Dec, 5:03 PM)",
      "v": "Site ka download button ZamaOS-1.5.apk deta hai - khol kar padha: package com.zama.os, versionName 1.5, versionCode 6, 858,847 bytes, sha256..."
-    },
-    {
-     "t": "Tools tab live (15 Dec)",
-     "v": "Zama OS ki website GitHub Pages par live hai (mohammadzama111.github.io/zama-tools). Tools tab me batch-1 ke 10 naam wale tools hain, teen group me: Automating work me Upload planner, Site watcher,..."
     }
    ],
    "links": [
@@ -207,16 +234,16 @@
    "eta": "Kitabein upload hone par poora",
    "recent": [
     {
-     "t": "Hosts (20 Dec, 9:46 PM)",
-     "v": "EdgeOne: the build (2026-12-20T15:23:24Z 1cf3ae722537) - canonical, shelf 1,846, sitemap 1,862. Vercel: the build, wahi stamp aur wahi hash - mirror ab EdgeOne ke saath barabar hai, noindexed..."
+     "t": "Hosts (22 Dec, 4:15 PM)",
+     "v": "EdgeOne: the build (2026-12-22T10:33:23Z 76d28f0b3f0d) - canonical, shelf 1,987 (books.html par 'All Shia books (1987)'), sitemap 2,010 (loc ginti). Vercel: the build, wahi stamp aur wahi hash -..."
     },
     {
-     "t": "Row check (20 Dec)",
-     "v": "Hosts row badalte waqt filter ne teen purane dated hosts rows (15 Dec 5:06 PM, 15 Dec 4:24 PM, 14 Dec 11:40 AM) bhi pakad liye the aur hata diye the. Row check ne ek number kam pakda; teenon rows..."
+     "t": "Reading log retention aur admin list (22 Dec)",
+     "v": "22 Dec ko library ke apne database me do function bane: public.purge_old_reading_log() - read_events, searches aur visits se 12 mahine se purane rows delete karta hai, aur public.admin_pending() -..."
     },
     {
-     "t": "Library content (20 Dec, 11:14 AM)",
-     "v": "20 Dec 11:14 AM tak: shelf 1,760 se 1,846 (aaj 86 nayi kitabein), sitemap 1,775 se 1,862. Homepage par barah kitabein featured hain - title apni script me, neeche Roman caption (transliteration,..."
+     "t": "Hosts (21 Dec, 7:23 PM)",
+     "v": "EdgeOne: the build (2026-12-21T13:00:23Z 60f396f2e504) - canonical, shelf 1,919 (books.html par 'All Shia books (1919)'), sitemap 1,935 (loc ginti, dono hosts par ek hi). Vercel: the build, wahi..."
     }
    ],
    "links": [
@@ -236,8 +263,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 3263,
-    "at": "2026-12-22T10:36:43.299Z"
+    "ms": 2116,
+    "at": "2026-12-22T13:33:23.277Z"
    }
   },
   {
@@ -246,24 +273,24 @@
    "cat": "Websites",
    "icon": "utensils",
    "blurb": "QR menu, orders, kitchen, staff, bill. Website asli hai aur internet par chal rahi hai, abhi test stage me.",
-   "status": "live",
-   "statusLabel": "Live",
+   "status": "paused",
+   "statusLabel": "Paused",
    "note": "Live in test stage (10 Dec): QR menu, order, kitchen, staff, bill, UPI and cash. Real menu and photos still to come.",
    "pct": null,
    "start": "27 Nov 2026",
    "eta": "Asli menu, photos, payment: tumhare data par depend, koi date set nahi",
    "recent": [
     {
+     "t": "Bundle aa gaya (21 Dec)",
+     "v": "the-spice-table-restaurant-2026-12-20.bundle Drive me hai (112,748 B, sha256 ed8d14b8...), aur maine usi file se clone karke check kiya: 25 files, 3 commits, fsck clean. Repo live se 8 Dec tak..."
+    },
+    {
+     "t": "Cafe chhoda (21 Dec note)",
+     "v": "11 Dec 2026 ko tumne cafe ka kaam chhoda. Site abhi bhi 200 deti hai aur test mode me chalti hai - page zinda hai, par ye live kaam nahi hai. Repo the-spice-table-restaurant ka last push 8 Dec hai."
+    },
+    {
      "t": "Backup audit (19 Dec)",
      "v": "Nightly backup me is site ka sirf royal-cafe-staging branch jaata hai. 18 Dec ke tarball ka app.js 131,098 bytes hai, live site ka 141,960 - yaani live code backup me nahi hai. Staging ko main me..."
-    },
-    {
-     "t": "New features live (7 Dec, 9:43 to 9:50 AM)",
-     "v": "Three features are live on the-spice-table-theta.vercel.app: a PDF bill, an owner daily-earnings report, and a today's special / offer banner. Steps: 9:43 AM the Supabase function api got two new..."
-    },
-    {
-     "t": "Visitor tracking (6 Dec)",
-     "v": "Visitor tracking is being added to the cafe website, as part of tracking on all sites (library, cafe, bio, game)."
     }
    ],
    "links": [
@@ -275,8 +302,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 322,
-    "at": "2026-12-22T10:36:43.621Z"
+    "ms": 262,
+    "at": "2026-12-22T13:33:23.539Z"
    }
   },
   {
@@ -293,16 +320,16 @@
    "eta": "Roz 1 se 3 videos, koi end date nahi",
    "recent": [
     {
+     "t": "Bundle aa gaya (21 Dec)",
+     "v": "ahkam-seekho-2026-12-20.bundle Drive me (3,404,630 B, sha256 1fbef945...), clone se 104 files, 1 commit, fsck clean."
+    },
+    {
+     "t": "Channel numbers (21 Dec)",
+     "v": "YouTube par 37 videos aur 48 subscribers (channel page se padha). Roz do videos: subah 8:50 aur shaam 6:30. Har baat Ayatullah Sistani ke hawale se, sources ke saath."
+    },
+    {
      "t": "Imam Ali Naqi Short public (13 Dec, 1:00 PM)",
      "v": "Imam Ali Naqi (a.s.) ka Short aaj 1 PM par public hua: https://youtube.com/shorts/dePMfeT3Tqo . Link 1:14 PM par khol kar check kiya; page par title hai \"Imam Ali Naqi (a.s.) ko Samarra me nazarband..."
-    },
-    {
-     "t": "Promotion: YouTube posts (13 Dec, 10:47 AM)",
-     "v": "Aaj channel par do free placements live hue, dono channel se hi post hue. Poll, \"Agla video kis par chahiye?\", chaar options - niyyat, wuzu, khums, namaz e janaza:..."
-    },
-    {
-     "t": "YouTube aur reels schedule (6 Dec)",
-     "v": "YouTube ka sign-in problem theek ho gaya. 7, 9 aur 10 Dec ke reels dono platforms par schedule hain."
     }
    ],
    "links": [
@@ -334,16 +361,16 @@
    "eta": "Naya Instagram: tumhare phone se, koi date set nahi",
    "recent": [
     {
+     "t": "Bundle aa gaya (21 Dec)",
+     "v": "zama-designs-2026-12-20.bundle Drive me (3,122,319 B, sha256 d74c899c...), clone se 18 files, 1 commit, fsck clean."
+    },
+    {
      "t": "Ye kya hai",
      "v": "Tumhara freelance design brand: YouTube thumbnails, reels/video editing, posters, banners, cards. Hindi aur English."
     },
     {
      "t": "Instagram (band)",
      "v": "Instagram ne 4 Dec 2026 ko @zamadesigns.studio hamesha ke liye disable kar diya, wo wapas nahi aayega. Wajah: ek ghante me bahut posts (18). Ye meri galti thi. Tumhe apne phone se naya account..."
-    },
-    {
-     "t": "Truelancer",
-     "v": "Account live (sayyedzama). Portfolio me 10 items. Service 1 (thumbnail) aur 2 (reels editing) moderation me hain, service 3 (posters) pending. Dono services abhi Rs1 dikhati hain, moderation ke baad..."
     }
    ],
    "links": [
@@ -432,8 +459,8 @@
    "cat": "Content",
    "icon": "film",
    "blurb": "Hindi story YouTube channel: moral, horror, mystery aur suspense ki 2D animated kahaniyan.",
-   "status": "building",
-   "statusLabel": "Building",
+   "status": "live",
+   "statusLabel": "Live",
    "note": "Paused on your word; the profile is hidden right now.",
    "pct": null,
    "start": "13 Nov 2026 (pehli baar zikr)",
@@ -444,12 +471,12 @@
      "v": "Naya naam: Kahani Ka Sabak. Ye wahi channel hai jo pehle THE_ANIMATION_TV tha, tumhare doosre Gmail ([email hidden]) par; handle wahi @themoralstory_ai hai. Public:..."
     },
     {
-     "t": "Slate aur timing (16 Dec)",
-     "v": "Moral, horror, mystery aur suspense - 40 se 60 second ki 2D animated kahaniyan, roz ek, 6:30 PM IST par. Comments band hain kyunki channel Made for Kids declare hai; wo faisla tumhara hai aur abhi..."
+     "t": "Channel live (21 Dec)",
+     "v": "YouTube par 2 videos aur 4 subscribers (21 Dec par channel page se padha). Latest 46 second ki kahani: youtube.com/watch?v=NaD2qYZwpm4 . Roz shaam 6:30 baje ek kahani, comments band (Made for Kids)."
     },
     {
-     "t": "Page",
-     "v": "Instagram @themoralstory_ai (tumhari ID). Ab Meta account 1 me hai."
+     "t": "Slate aur timing (16 Dec)",
+     "v": "Moral, horror, mystery aur suspense - 40 se 60 second ki 2D animated kahaniyan, roz ek, 6:30 PM IST par. Comments band hain kyunki channel Made for Kids declare hai; wo faisla tumhara hai aur abhi..."
     }
    ],
    "links": [
@@ -474,7 +501,7 @@
    "recent": [
     {
      "t": "Bane",
-     "v": "Lesson 1 intro, Lesson 2 Your First Code (print), Lesson 3 Variables."
+     "v": "Ye bane hue hain: Lesson 1 intro, Lesson 2 Your First Code (print), Lesson 3 Variables."
     },
     {
      "t": "Aage",
@@ -648,8 +675,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 157,
-    "at": "2026-12-22T10:36:43.778Z"
+    "ms": 153,
+    "at": "2026-12-22T13:33:23.693Z"
    }
   },
   {
@@ -666,16 +693,16 @@
    "eta": "Jab tum kaho",
    "recent": [
     {
+     "t": "Repo live se peeche (21 Dec)",
+     "v": "Live site 230 par, APK 3.4 (versionCode 2, 89,807,721 bytes, sha256 3be61c3e...). Repo jarvis ka last push 11 Dec hai - yaani 10 din ka kaam sirf live deployment me hai, repo me nahi."
+    },
+    {
      "t": "APK 3.4 aur match (18 Dec, 1:12 PM)",
      "v": "Jarvis ka APK ab 3.4 hai (versionCode 2) aur version.json apkMatchesSite true kehta hai. File khud khol kar dekhi: package app.jarvis.pro, versionName 3.4, 89,807,721 bytes, sha256..."
     },
     {
      "t": "Site v230 (17 Dec, 4:11 PM)",
      "v": "Jarvis ka version.json ab site 230 kehta hai (16 Dec ko 227 tha). APK wahi 3.2 hai - versionCode 23, 93,758,775 bytes, wahi sha256 - aur apkMatchesSite abhi bhi false. Usi file ka apkNote abhi bhi..."
-    },
-    {
-     "t": "v227 kya aaya (16 Dec)",
-     "v": "Site v227 par hai - ye site ke apne version.json se padha, jisme site 227, APK 3.2 aur apkMatchesSite false likha hai. Aaj live hua: poora talk system Zama Assistant se port hua (wahi overlay,..."
     }
    ],
    "links": [
@@ -687,8 +714,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 256,
-    "at": "2026-12-22T10:36:44.035Z"
+    "ms": 287,
+    "at": "2026-12-22T13:33:23.980Z"
    }
   },
   {
@@ -733,16 +760,16 @@
    "eta": "Agla refresh: 11 Dec 2026 (andaza, har hafte)",
    "recent": [
     {
-     "t": "Search trap (20 Dec, 1:14 PM)",
-     "v": "GitHub code search sirf default branch index karta hai. Zamacity ka default main hai, aur Street Empire ka source v6-rebuild par hai - isliye project.godot ki search 0 aayi jabki code maujood hai...."
+     "t": "Zama-backups ka 21 Dec bundle (22 Dec, 1:13 PM)",
+     "v": "zama-backups-main-2026-12-21.bundle aath part me: 147,354,010 B, sha256 151f76cd... Sirf main branch - 40 commits, 972 files, HEAD 291a7c0 (20 Dec 08:25, channel-masters inventory v10 wala commit)...."
     },
     {
-     "t": "Repo snapshots (20 Dec, 1:05 PM)",
-     "v": "Aaj chhah public repos ka snapshot Drive me chadha, har ek restore check ke saath (file tarball se wapas nikaal kar sha256 milaya): zama-tools (zama-os site, 514,999 B, tar a9c80cffd356, restore..."
+     "t": "Zamacity v6-rebuild: history covered (22 Dec, 1:31 PM)",
+     "v": "22 Dec ko bundle aa gaya, aur maine use Drive ki copies se khud check kiya - producer ke numbers par bharosa nahi kiya: 34 part ke hash 34/34 OK, join karke 706,578,632 B aur sha256 e812c5e8..., usi..."
     },
     {
-     "t": "Backup audit (19 Dec, 1:14 PM)",
-     "v": "Drive folder me 18 Dec ka nightly (repos-code-2026-12-18) 29 cheezein rakhta hai: Jarvis ke 7 repo/branch, zamacity ke 6 (perf-site, perf-bundle, v6-rebuild, teen QA branch, royal-cafe-staging),..."
+     "t": "Bundles Drive me the (21 Dec, 1:23 PM)",
+     "v": "Main ne kaha tha paanch private repo ke bundle 20 Dec raat ko chadhe the. Maine folder khud list kiya - the, aur maine har ek se restore karke check kiya:..."
     }
    ],
    "links": []
@@ -789,16 +816,16 @@
    "eta": "Aage ka kaam jaari",
    "recent": [
     {
-     "t": "Links check (18 Dec, 8:54 PM)",
-     "v": "Hub ke 34 projects me 65 unique link khud khol kar dekhe. 61 theek khule. 4 band dikhe aur teen ki wajah saaf hai: Facebook page aur WhatsApp help page bot ko 400 dete hain (browser me khulte hain),..."
+     "t": "Ek project ne 64 deploy le liye (22 Dec)",
+     "v": "22 Dec ko aadhi raat se 3:05 PM tak poore account ne 90 deployments banaye. Hisaab: street-empire-game 64, zama-shia-book-library 14, ustad-e-sheri 4, jarvis 3, zamacity 3, rishta-biodata 1, zamaos..."
     },
     {
-     "t": "Apna app (16 Dec)",
-     "v": "Work Hub ka apk ab site par hi hai: /apk/workhub-1.0.0.apk. APK khol kar padha - package com.zama.workhub, versionName 1.0.0, versionCode 1, minSdk 21 (Android 5.0), targetSdk 34, 140,295 bytes,..."
+     "t": "Deploy limit: poore account ka 100 per 24 ghante (22 Dec, 3:05 PM...",
+     "v": "Vercel Hobby ka asli limit, Vercel ke apne limits page se (vercel.com/docs/limits, 22 Dec ko padha): api-deployments-free-per-day = 100 deployments per 86,400 second, aur scope owner hai - yaani..."
     },
     {
-     "t": "Release rule (16 Dec)",
-     "v": "Naya pakka rule, har kaam par lagu: jab bhi kisi kaam me kuch badle, app usi round me ship hota hai. Naya version matlab teen cheezein saath - site update, naya APK naye version number ke saath, aur..."
+     "t": "Sab hosts ek pass me (21 Dec, 7:22 PM)",
+     "v": "Ek pass me sab hosts, 7:22 PM par cache-buster ke saath: library the build (2026-12-21T13:00:23Z 60f396f2e504, dono hosts); studio 2026-12-21T10:59:25Z a4dfbdf7d8dd; hub 2026-12-20T16:22:25Z..."
     }
    ],
    "links": []
@@ -874,16 +901,16 @@
    "eta": "",
    "recent": [
     {
+     "t": "Site stamp (21 Dec, 7:23 PM)",
+     "v": "version.txt ab zama-studio 2026-12-21T13:58:32Z a4dfbdf7d8dd kehta hai (7:23 PM par 10:59:25Z tha, 7:28 PM par stamp badla par hash wahi raha - yaani hash build identifier hai, commit nahi) (20 Dec..."
+    },
+    {
+     "t": "Repo live se peeche (21 Dec)",
+     "v": "Live build 2026-12-20T09:38:11Z efd3b4563d9d, APK 1.1.0 versionCode 3. Repo zama-studio ka last push 8 Dec hai - 20 Dec ka rebuild repo me nahi hai."
+    },
+    {
      "t": "Naya build (20 Dec, 4:16 PM)",
      "v": "Site dobara deploy hua: version.txt ab zama-studio 2026-12-20T09:38:11Z efd3b4563d9d kehta hai (pehle 19 Dec 11:23:45Z a911d34de3bf). Version 1.1.0 hi hai aur /apk/zama-studio-1.1.0.apk wahi file..."
-    },
-    {
-     "t": "1.1.0 pehla publish (18 Dec, 9:37 PM - baad me badla)",
-     "v": "18 Dec raat ko HF ke studio-builds path par 1.1.0 ki jo file thi, us waqt usse padha: 54,133 bytes, sha256 c859dcd389349ae0f8a67040b9ecd6649ef816794d2b6682f2e0d47d9f6a95e4, package com.zama.studio,..."
-    },
-    {
-     "t": "Ye kya hai",
-     "v": "Har kaam ek jagah: tile, status, kya karta hai, links aur search. Hub ki data file deploy ke waqt page me hi bake ho jati hai."
     }
    ],
    "links": [
@@ -895,8 +922,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 321,
-    "at": "2026-12-22T10:36:44.357Z"
+    "ms": 229,
+    "at": "2026-12-22T13:33:24.209Z"
    }
   },
   {
@@ -930,8 +957,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 616,
-    "at": "2026-12-22T10:36:44.973Z"
+    "ms": 426,
+    "at": "2026-12-22T13:33:24.635Z"
    }
   },
   {
@@ -949,7 +976,7 @@
    "recent": [
     {
      "t": "Where it is",
-     "v": "Design screens only (10 Dec). No link to share yet."
+     "v": "Sirf design screens hain (10 Dec). Share karne ke liye abhi koi link nahi."
     }
    ],
    "links": []
@@ -989,8 +1016,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 938,
-    "at": "2026-12-22T10:36:45.911Z"
+    "ms": 903,
+    "at": "2026-12-22T13:33:25.540Z"
    }
   },
   {
@@ -1012,7 +1039,7 @@
     },
     {
      "t": "What it is",
-     "v": "Older shortcut page, one per work, with a message button."
+     "v": "Purana shortcut page - har kaam ke liye ek, message button ke saath."
     },
     {
      "t": "Checked (12 Dec 2026)",
@@ -1034,6 +1061,10 @@
    "start": "",
    "eta": "",
    "recent": [
+    {
+     "t": "Channel numbers (21 Dec)",
+     "v": "YouTube par 10 videos aur 48 subscribers (channel page se padha). Roz ek video raat 8:30 baje, 2D animation me, aasan Urdu me, series ke roop me."
+    },
     {
      "t": "Ye kahan hai (15 Dec)",
      "v": "YouTube channel chal raha hai, 10 Dec tak 8 videos, 4 unlisted. Channel ka link ab mil gaya: https://www.youtube.com/@islam_ki_tareekh - 15 Dec ko isi channel ka Short khul kar check kiya."
