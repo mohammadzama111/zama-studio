@@ -3,8 +3,26 @@ on:
   schedule:
     - cron: '30 3 * * *'   # every day, 09:00 IST
   workflow_dispatch:
+    inputs:
+      verify_url:
+        description: "URL whose text must change for the deploy to count as landed"
+        default: "https://zama-studio.vercel.app/version.txt"
+      poll_attempts:
+        description: "How many times to poll for the new stamp"
+        default: "30"
+      poll_seconds:
+        description: "Seconds between polls"
+        default: "20"
+      force_verify:
+        description: "Run the deploy check even if nothing was pushed (to test the guard)"
+        type: boolean
+        default: false
 permissions:
   contents: write
+env:
+  VERIFY_URL: ${{ github.event.inputs.verify_url || 'https://zama-studio.vercel.app/version.txt' }}
+  POLL_ATTEMPTS: ${{ github.event.inputs.poll_attempts || '30' }}
+  POLL_SECONDS: ${{ github.event.inputs.poll_seconds || '20' }}
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -12,12 +30,54 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
+
+      # The edge can serve the previous stamp for a moment after a deploy, so the check
+      # records the stamp BEFORE the push and polls for a different one afterwards.
+      - name: Read the live stamp before we push
+        id: before
+        run: echo "stamp=$(curl -fsS "$VERIFY_URL?cb=$(date +%s)" | head -1 || echo unreachable)" >> "$GITHUB_OUTPUT"
+
       - name: Build data (Work Hub data + one status check per public site)
         env:
           HUB_PASSWORD: ${{ secrets.HUB_PASSWORD }}   # optional; without it data/hub-data.json is used
         run: node scripts/build-data.js
+
       - name: Commit if changed (Vercel redeploys from the push)
+        id: commit
         run: |
-          git config user.name "mohammadzama111"; git config user.email "143675301+mohammadzama111@users.noreply.github.com"
+          set -euo pipefail
+          git config user.name "mohammadzama111"
+          git config user.email "143675301+mohammadzama111@users.noreply.github.com"
           git add lib/studio-data.json
-          git diff --cached --quiet || (git commit -m "Studio data refresh" && git push)
+          if git diff --cached --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "no change in the data, nothing to push"
+          else
+            git commit -m "Studio data refresh"
+            git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # A green run must mean the site changed. If the push did not become a deploy -
+      # Vercel's account-wide daily quota refusing it, or a failed build - this goes red
+      # instead of quietly leaving the site on old data. That is what happened on 22 Dec.
+      - name: Verify the deploy landed
+        if: steps.commit.outputs.pushed == 'true' || github.event.inputs.force_verify == 'true'
+        run: |
+          set -euo pipefail
+          before="${{ steps.before.outputs.stamp }}"
+          echo "watching: $VERIFY_URL"
+          echo "stamp before: $before"
+          i=0
+          while [ "$i" -lt "$POLL_ATTEMPTS" ]; do
+            i=$((i+1))
+            sleep "$POLL_SECONDS"
+            now="$(curl -fsS "$VERIFY_URL?cb=$(date +%s%N)" | head -1 || echo unreachable)"
+            if [ "$now" != "$before" ]; then
+              echo "stamp after:  $now"
+              echo "deploy landed (poll $i of $POLL_ATTEMPTS)"
+              exit 0
+            fi
+          done
+          echo "::error::the push did not become a deploy - the stamp is still '$before' after $POLL_ATTEMPTS polls. Check Vercel: the account-wide daily deployment quota, or a failed build."
+          exit 1
