@@ -1,14 +1,23 @@
 {
- "generatedAt": "2026-12-22T13:38:39.028Z",
- "hubUpdated": "22 Dec 2026",
+ "generatedAt": "2026-12-23T06:03:42.450Z",
+ "hubUpdated": "23 Dec 2026",
  "today": {
-  "date": "22 Dec 2026",
+  "date": "23 Dec 2026",
   "sections": [
+   {
+    "title": "Deploy budget (shared) - 23 Dec 11:12 AM par naapa",
+    "items": [
+     "Poore account ka ek hi cap hai: 100 deployments pichhle 24 ghante me. 23 Dec 11:12 AM par 40 kharch, 60 baaki. Project ke hisaab se: library 14, jarvis 9, hub 5, zamacity 5, street-empire-game 2, archive 2, studio 2, zamaos 1.",
+     "Window shared hai: is window me deploy karne se pehle mujhse clear karo. Ye line isliye hai ki kharch dikhe, rok nahi sakti - Vercel ka cap poore account par ek hai.",
+     "Is window me mere: street-empire-game redeploy (gameplay section live), zamacity test APK removal (dono URL ab 404, page 0.2.17), hub card (library hosts site395, shelf 2,039, sitemap 2,063). Jarvis ke do deploy bhi isi 24 ghante ke 40 me hain.",
+     "Agla naap 1:00 PM par. 50 se upar jaaye to reserve ka faisla Main karega."
+    ]
+   },
    {
     "title": "Deploy wall",
     "items": [
      "Poore account ne pichhle 24 ghante me 105 deployments banaye - Hobby ka cap 100 hai, isliye dopahar me koi build nahi ho raha tha. 3:05 PM par naapa.",
-     "Sabse zyada kharcha ek hi project ka: street-empire-game 64 deployments. Library 14, ustad-e-sheri 4, jarvis 3, zamacity 3, hub 0.",
+     "22 Dec 3:05 PM par naapa: street-empire-game 64 deployments. 23 Dec 11:12 AM par wahi project 24 ghante me sirf 2 par hai; ab sabse zyada library 14 aur jarvis 9. Purani deployments Vercel ne storage bharne par hata di, isliye 64 dobara gin nahi sakta - wo 22 Dec ka naapa hua aankda hai, aaj ka nahi.",
      "Slot wapas aate hain: 22 Dec 4:51 PM par pehla, 8:05 PM tak 9, 23 Dec 11:05 AM par 87."
     ]
    },
@@ -17,14 +26,14 @@
     "items": [
      "Hub ka naya endpoint /api/app taiyar hai (POST only, wahi password, JSON data, galat password par 401, 8/min ke baad 429).",
      "Hub ab GitHub repo se juda hai, production branch main. Push karne par deploy hota hai - lekin pehle commit ka author verify nahi hua tha, wo theek kar diya.",
-     "Live version abhi bhi 20 Dec ka hai: 2026-12-20T16:22:25Z 1911f4969c11."
+     "Live version ka sach /version.txt hai - 23 Dec 11:14 AM par wahan 2026-12-23T05:44:37Z 244c6d5ae816 tha. Har deploy par badalta hai, isliye yahan number likh kar purana nahi karte; taaza stamp wahi file batati hai."
     ]
    },
    {
     "title": "Library",
     "items": [
-     "Dono hosts site360 par: 2026-12-22T07:00:15Z 1fe084e8dd36 (1:13 PM par padha).",
-     "Shelf 1,987 (books.html), sitemap 2,003. APK 783,963 B, 22 Dec 07:00:55 GMT."
+     "Dono hosts site396 par: 2026-12-23T05:37:25Z c767b371551d (23 Dec 2026 11:19 AM par cache-buster ke saath padha).",
+     "Shelf 2,048 (books.html par 'All Shia books (2048)'), sitemap 2,072."
     ]
    }
   ]
@@ -70,8 +79,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 160,
-    "at": "2026-12-22T13:38:39.193Z"
+    "ms": 427,
+    "at": "2026-12-23T06:03:42.878Z"
    }
   },
   {
@@ -146,8 +155,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 65,
-    "at": "2026-12-22T13:38:39.259Z"
+    "ms": 341,
+    "at": "2026-12-23T06:03:43.220Z"
    }
   },
   {
@@ -234,8 +243,8 @@
    "eta": "Kitabein upload hone par poora",
    "recent": [
     {
-     "t": "Hosts (22 Dec, 4:15 PM)",
-     "v": "EdgeOne: the build (2026-12-22T10:33:23Z 76d28f0b3f0d) - canonical, shelf 1,987 (books.html par 'All Shia books (1987)'), sitemap 2,010 (loc ginti). Vercel: the build, wahi stamp aur wahi hash -..."
+     "t": "Hosts (23 Dec 2026, 11:19 AM)",
+     "v": "EdgeOne: the build (2026-12-23T05:37:25Z c767b371551d) - canonical, shelf 2,048 (books.html par 'All Shia books (2048)'), sitemap 2,072 (loc ginti). Vercel: wahi stamp aur wahi hash - dono hosts ek..."
     },
     {
      "t": "Reading log retention aur admin list (22 Dec)",
@@ -263,8 +272,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 709,
-    "at": "2026-12-22T13:38:39.969Z"
+    "ms": 3102,
+    "at": "2026-12-23T06:03:46.322Z"
    }
   },
   {
@@ -302,8 +311,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 100,
-    "at": "2026-12-22T13:38:40.069Z"
+    "ms": 216,
+    "at": "2026-12-23T06:03:46.538Z"
    }
   },
   {
@@ -675,8 +684,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 51,
-    "at": "2026-12-22T13:38:40.121Z"
+    "ms": 261,
+    "at": "2026-12-23T06:03:46.799Z"
    }
   },
   {
@@ -714,8 +723,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 237,
-    "at": "2026-12-22T13:38:40.358Z"
+    "ms": 272,
+    "at": "2026-12-23T06:03:47.071Z"
    }
   },
   {
@@ -922,8 +931,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 208,
-    "at": "2026-12-22T13:38:40.566Z"
+    "ms": 206,
+    "at": "2026-12-23T06:03:47.277Z"
    }
   },
   {
@@ -957,8 +966,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 320,
-    "at": "2026-12-22T13:38:40.886Z"
+    "ms": 599,
+    "at": "2026-12-23T06:03:47.876Z"
    }
   },
   {
@@ -1016,8 +1025,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 571,
-    "at": "2026-12-22T13:38:41.458Z"
+    "ms": 955,
+    "at": "2026-12-23T06:03:48.832Z"
    }
   },
   {
