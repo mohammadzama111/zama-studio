@@ -1,7 +1,7 @@
 name: Update Studio
+# Manual only. GitHub's scheduler proved unreliable here (a due run never fired on
+# 23 Dec 2026), so nothing depends on it: run this by hand from the Actions tab.
 on:
-  schedule:
-    - cron: '30 3 * * *'   # every day, 09:00 IST
   workflow_dispatch:
     inputs:
       verify_url:
