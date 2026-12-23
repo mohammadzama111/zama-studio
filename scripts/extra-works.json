@@ -1,16 +1,14 @@
 {
-  "note": "Works that are newer than the live Work Hub deploy. Merged in by slug so they never drop off the Studio. Remove a slug once the Work Hub itself lists it.",
-  "slugs": [
-    "class10-pdf",
-    "documents-set",
-    "ethical-hacker",
-    "islam-ki-tareekh",
-    "kitab-pdf",
-    "library-app",
-    "status-site",
-    "work-hub-old",
-    "zama-agents",
-    "zama-share",
-    "zama-studio"
-  ]
+ "note": "Works that are newer than the live Work Hub deploy. Merged in by slug so they never drop off the Studio. Remove a slug once the Work Hub itself lists it.",
+ "slugs": [
+  "class10-pdf",
+  "documents-set",
+  "islam-ki-tareekh",
+  "kitab-pdf",
+  "library-app",
+  "status-site",
+  "zama-agents",
+  "zama-share",
+  "zama-studio"
+ ]
 }

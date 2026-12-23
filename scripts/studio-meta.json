@@ -1,494 +1,497 @@
 {
-  "zama-city": {
-    "cat": "Games",
-    "icon": "gamepad",
-    "name": "Zama City",
-    "ping": "https://zamacity.vercel.app/",
-    "statusNote": "Website v5.308 live. APK V2 12.6 MB and APK V3 18.8 MB, both checked 8 Dec. Maintenance only now; new features go into Street Empire.",
-    "links": [
-      {
-        "label": "itch.io page",
-        "href": "https://zamacity.itch.io/zama-city"
-      },
-      {
-        "label": "GameJolt page",
-        "href": "https://gamejolt.com/games/zama-city/1118791"
-      }
-    ]
-  },
-  "street-empire": {
-    "cat": "Games",
-    "icon": "car",
-    "name": "Street Empire",
-    "statusNote": "In build. itch.io serves v0.1.194 at 96 MB, checked from outside on 11 Dec; the older 0.1.188 is hidden there. The browser build on that page is still 0.1.188, so web and download are not the same build. The zama-city-preview page was deleted. Not yet tested on a real phone. The old web preview (zamacity.itch.io/zama-city-preview) was deleted from itch and returns 404 on 11 Dec, so its link is gone.",
-    "links": [
-      {
-        "label": "Play on itch.io",
-        "href": "https://zamacity.itch.io/street-empire"
-      }
-    ]
-  },
-  "assistant": {
-    "cat": "Apps and AI",
-    "icon": "bot",
-    "name": "Zama Assistant",
-    "ping": "https://zama-assistant.vercel.app",
-    "status": "paused",
-    "statusLabel": "Paused",
-    "statusNote": "Paused on your word (10 Dec). Website and APK 2.9 MB are still up; the work moved to Jarvis.",
-    "links": [
-      {
-        "label": "Open Zama Assistant",
-        "href": "https://zama-assistant.vercel.app/"
-      },
-      {
-        "label": "APK 2.9 MB",
-        "href": "https://zama-assistant.vercel.app/downloads/zama-assistant.apk"
-      }
-    ]
-  },
-  "ai-gateway": {
-    "cat": "Apps and AI",
-    "icon": "chip",
-    "name": "AI Gateway",
-    "statusNote": "Live (11 Dec): one AI route for all apps, 4 free providers, 20 requests a minute. Test page included.",
-    "links": [
-      {
-        "label": "Gateway test page",
-        "href": "https://zama-assistant.vercel.app/gateway-test"
-      }
-    ]
-  },
-  "jarvis": {
-    "cat": "Apps and AI",
-    "icon": "mic",
-    "name": "Jarvis",
-    "status": "live",
-    "statusLabel": "Live",
-    "statusNote": "App is live (11 Dec), APK 89.4 MB. Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that. Settings are being rebuilt to a standard app settings layout; that is in progress, not done. The new Home, Chat and Voice update is not live yet. APK download is broken as of 11 Dec: /jarvis.apk returns 404 and the repo has no .apk file, only the header rule. The site itself is up.",
-    "ping": "https://jarvis-sigma-lac.vercel.app",
-    "links": [
-      {
-        "label": "Open Jarvis",
-        "href": "https://jarvis-sigma-lac.vercel.app/"
-      }
-    ]
-  },
-  "ai-bots": {
-    "cat": "Apps and AI",
-    "icon": "chat",
-    "name": "WhatsApp AI bots",
-    "statusNote": "3 new options are waiting on your decision.",
-    "links": [
-      {
-        "label": "Donna chat (reminders)",
-        "href": "https://wa.me/916376534070"
-      },
-      {
-        "label": "Donna privacy policy",
-        "href": "https://remindmedonna.com/privacy"
-      },
-      {
-        "label": "AI Study Guru (studies)",
-        "href": "https://www.aistudyguru.in/join"
-      },
-      {
-        "label": "AI Study Guru privacy policy",
-        "href": "https://www.aistudyguru.in/privacy-policy"
-      },
-      {
-        "label": "Zo chat (general assistant)",
-        "href": "https://wa.me/919972775080"
-      },
-      {
-        "label": "Zo privacy policy",
-        "href": "https://askzo.ai/privacy"
-      },
-      {
-        "label": "Pally chat",
-        "href": "https://wa.me/16285295290"
-      },
-      {
-        "label": "StudyDost chat",
-        "href": "https://wa.me/918796327556"
-      },
-      {
-        "label": "Meta AI help page",
-        "href": "https://faq.whatsapp.com/666767195111959"
-      }
-    ]
-  },
-  "security-watcher": {
-    "cat": "Apps and AI",
-    "icon": "shield",
-    "name": "Security watcher",
-    "statusNote": "Runs every morning and reports whether each site is up."
-  },
-  "library": {
-    "cat": "Websites",
-    "icon": "book",
-    "name": "Husaini Library",
-    "ping": "https://zama-shai-book-library.edgeone.app/",
-    "statusNote": "1,235 books visible of 1,241 rows, 11 Dec. Both hosts now serve the same build (checked 4:11 PM). Read aloud is live (sentence-level, Urdu neural voice), the Android app is live with a 698 KB signed APK, guest upload goes to admin approval, and the slow reader cause is fixed. Open risk: the repo is many builds behind live and would restore an old build.",
-    "statusLabel": "Live",
-    "links": [
-      {
-        "label": "Open library (EdgeOne, main)",
-        "href": "https://zama-shai-book-library.edgeone.app/"
-      },
-      {
-        "label": "Open library (Vercel copy)",
-        "href": "https://zama-shia-book-library.vercel.app/"
-      },
-      {
-        "label": "Android app page",
-        "href": "https://zama-shai-book-library.edgeone.app/app.html"
-      },
-      {
-        "label": "Hosting dashboard (Vercel)",
-        "href": "https://vercel.com/mohammadzama000-7959s-projects/zama-shia-book-library"
-      },
-      {
-        "label": "Hosting dashboard (EdgeOne)",
-        "href": "https://console.tencentcloud.com/edgeone/makers/zone-3s9ky3zwjngu/pages-wctlw3zpafgd/index?name=zama-shai-book-library"
-      },
-      {
-        "label": "Database dashboard (Supabase)",
-        "href": "https://supabase.com/dashboard/project/ruwtcyjaqwujtlncpure"
-      },
-      {
-        "label": "Old Arena site",
-        "href": "https://019cfd4e-8298-7caa-b610-99c31952eee6.arena.site/"
-      }
-    ]
-  },
-  "restaurant": {
-    "cat": "Websites",
-    "icon": "utensils",
-    "name": "Royal Cafe",
-    "ping": "https://the-spice-table-theta.vercel.app",
-    "statusNote": "Live in test stage (10 Dec): QR menu, order, kitchen, staff, bill, UPI and cash. Real menu and photos still to come.",
-    "links": [
-      {
-        "label": "Open The Spice Table",
-        "href": "https://the-spice-table-theta.vercel.app"
-      }
-    ]
-  },
-  "bio-site": {
-    "cat": "Websites",
-    "icon": "user",
-    "name": "Bio website",
-    "ping": "https://mohammadzama111.github.io/",
-    "statusNote": "Live (9 Dec) on GitHub Pages: your public profile and every work, for Google. Also linked from your X profile.",
-    "links": [
-      {
-        "label": "Bio site",
-        "href": "https://mohammadzama111.github.io/"
-      },
-      {
-        "label": "X profile",
-        "href": "https://x.com/mohammadzama111"
-      }
-    ]
-  },
-  "work-hub": {
-    "cat": "Websites",
-    "icon": "grid",
-    "name": "Work Hub",
-    "status": "live",
-    "statusLabel": "Live",
-    "statusNote": "Live and password protected (11 Dec). Every work's code, details and backups sit behind it.",
-    "links": [
-      {
-        "label": "Work Hub",
-        "href": "https://zama-work-hub.vercel.app"
-      }
-    ]
-  },
-  "ahkam-seekho": {
-    "cat": "Content",
-    "icon": "moon",
-    "name": "Ahkam Seekho",
-    "status": "live",
-    "statusLabel": "Running daily",
-    "statusNote": "22 videos on YouTube. Instagram locked since 10 Dec, the code goes to your phone. Facebook page live.",
-    "links": [
-      {
-        "label": "YouTube",
-        "href": "https://www.youtube.com/@ahkamseekho"
-      },
-      {
-        "label": "Instagram (locked)",
-        "href": "https://www.instagram.com/ahkamseekho/"
-      },
-      {
-        "label": "Facebook page",
-        "href": "https://www.facebook.com/profile.php?id=61597217308558"
-      }
-    ]
-  },
-  "reels": {
-    "cat": "Content",
-    "icon": "film",
-    "name": "Reels",
-    "statusNote": "Will start when you say."
-  },
-  "instagram-system": {
-    "cat": "Content",
-    "icon": "camera",
-    "name": "Instagram system",
-    "status": "live",
-    "statusLabel": "Running",
-    "statusNote": "Wait 15 minutes after one post. You can clear the sign-in captcha from your phone.",
-    "links": [
-      {
-        "label": "Instagram @ahkamseekho",
-        "href": "https://instagram.com/ahkamseekho"
-      },
-      {
-        "label": "X",
-        "href": "https://x.com/mohammadzama111"
-      },
-      {
-        "label": "Bio site",
-        "href": "https://mohammadzama111.github.io/"
-      }
-    ]
-  },
-  "moral-reels": {
-    "cat": "Content",
-    "icon": "film",
-    "name": "Moral story reels",
-    "statusNote": "Paused on your word; the profile is hidden right now.",
-    "links": [
-      {
-        "label": "Instagram",
-        "href": "https://www.instagram.com/themoralstory_ai/"
-      }
-    ]
-  },
-  "python-reels": {
-    "cat": "Content",
-    "icon": "code",
-    "name": "Python reels",
-    "statusNote": "Paused on your word. Lessons 1 to 3 are made."
-  },
-  "padhai": {
-    "cat": "Content",
-    "icon": "cap",
-    "name": "Padhai (Class 10 Math)",
-    "statusNote": "Day 2 quiz sent on 10 Dec; waiting for your answers."
-  },
-  "github-apps": {
-    "cat": "Content",
-    "icon": "code",
-    "name": "GitHub apps",
-    "status": "live",
-    "statusLabel": "Running daily",
-    "statusNote": "Daily list in chat: PocketPal, YTDLnis, NewPipe and Markor so far.",
-    "links": [
-      {
-        "label": "Full recap (all GitHub apps)",
-        "href": "https://files.instinct.com/1pbgs5vlvd7n-tumhari-saari-khoj-aur-kaam-ki"
-      },
-      {
-        "label": "PocketPal AI",
-        "href": "https://github.com/a-ghorbani/pocketpal-ai/releases/download/v1.24.0/app-prod-release.apk"
-      },
-      {
-        "label": "YTDLnis",
-        "href": "https://github.com/deniscerri/ytdlnis/releases/download/v1.9.1.1/YTDLnis-1.9.1.1-arm64-v8a-release-github.apk"
-      },
-      {
-        "label": "NewPipe",
-        "href": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk"
-      },
-      {
-        "label": "Markor",
-        "href": "https://github.com/gsantner/markor/releases/download/v2026.10.0/net.gsantner.markor-v164-2026.10.0-flavorDefault-release.apk"
-      },
-      {
-        "label": "AndroidHarness",
-        "href": "https://github.com/Sanuu7/AndroidHarness/releases/download/v4.1-release/app-release.apk"
-      },
-      {
-        "label": "AndroidHarness (Play Store)",
-        "href": "https://play.google.com/store/apps/details?id=com.androidharness.app"
-      },
-      {
-        "label": "LocalSend (Play Store)",
-        "href": "https://play.google.com/store/apps/details?id=org.localsend.localsend_app"
-      },
-      {
-        "label": "Markor (F-Droid)",
-        "href": "https://f-droid.org/packages/net.gsantner.markor"
-      },
-      {
-        "label": "NewPipe (F-Droid)",
-        "href": "https://f-droid.org/packages/org.schabi.newpipe/"
-      },
-      {
-        "label": "Acornix",
-        "href": "https://github.com/gonzaroman/acornix/releases/tag/v2.6.1"
-      }
-    ]
-  },
-  "zama-designs": {
-    "cat": "Business",
-    "icon": "brush",
-    "name": "Zama Designs",
-    "statusNote": "Instagram was permanently disabled on 4 Dec. Truelancer gigs are in moderation; Threads is running.",
-    "links": [
-      {
-        "label": "Truelancer",
-        "href": "https://truelancer.com/freelancer/sayyedzama"
-      },
-      {
-        "label": "Threads",
-        "href": "https://www.threads.com/@zamadesigns.studio"
-      }
-    ]
-  },
-  "backups": {
-    "cat": "Safety",
-    "icon": "archive",
-    "name": "Backups",
-    "statusNote": "14 repos plus the library and the cafe, on GitHub and in Drive, every night.",
-    "links": [
-      {
-        "label": "GitHub (private)",
-        "href": "https://github.com/mohammadzama111/zama-backups"
-      },
-      {
-        "label": "Drive folder",
-        "href": "https://drive.google.com/drive/folders/1-M3Ja-EpCNPlTU52AWySCNyMgX75wxiU"
-      }
-    ]
-  },
-  "reel-maker-studio": {
-    "cat": "Archive",
-    "icon": "film",
-    "name": "Reel Maker Studio",
-    "statusNote": "You deleted it on 14 Nov. Not wanted back."
-  },
-  "zama-share": {
-    "cat": "Apps and AI",
-    "icon": "out",
-    "name": "Zama Share",
-    "status": "building",
-    "statusLabel": "In build",
-    "statusNote": "Started 11 Dec 2026. One app (earlier called Online Hotspot). First proof: two phones, one page opens."
-  },
-  "status-site": {
-    "cat": "Websites",
-    "icon": "info",
-    "name": "Zama City Status",
-    "status": "live",
-    "statusLabel": "Live (private)",
-    "statusNote": "Live, private. Every Zama City request, release and test report.",
-    "links": [
-      {
-        "label": "Open status site (private)",
-        "href": "https://files.instinct.com/k98njsy274kl-zama-city-status"
-      }
-    ]
-  },
-  "zama-studio": {
-    "cat": "Websites",
-    "icon": "grid",
-    "name": "Zama Studio",
-    "status": "live",
-    "statusLabel": "Live",
-    "ping": "https://zama-studio.vercel.app/",
-    "statusNote": "Live (11 Dec). Reads the same data file as the Work Hub.",
-    "links": [
-      {
-        "label": "Open Zama Studio",
-        "href": "https://zama-studio.vercel.app/"
-      }
-    ]
-  },
-  "zama-agents": {
-    "cat": "Apps and AI",
-    "icon": "code",
-    "name": "Zama Agents",
-    "status": "done",
-    "statusLabel": "Public repo, no site",
-    "ping": "https://github.com/mohammadzama111/zama-agents",
-    "statusNote": "Public repo since 8 Dec.",
-    "links": [
-      {
-        "label": "GitHub repo",
-        "href": "https://github.com/mohammadzama111/zama-agents"
-      }
-    ]
-  },
-  "ethical-hacker": {
-    "cat": "Apps and AI",
-    "icon": "shield",
-    "name": "Ethical Hacker app",
-    "status": "building",
-    "statusLabel": "In build",
-    "statusNote": "Started 10 Dec. Design screens done; no working app yet."
-  },
-  "library-app": {
-    "cat": "Apps and AI",
-    "icon": "book",
-    "name": "Husaini Library app",
-    "status": "live",
-    "statusLabel": "Live",
-    "ping": "https://zama-shai-book-library.edgeone.app/app.html",
-    "statusNote": "Live (11 Dec): 698 KB signed APK.",
-    "links": [
-      {
-        "label": "Android app page",
-        "href": "https://zama-shai-book-library.edgeone.app/app.html"
-      },
-      {
-        "label": "APK 698 KB",
-        "href": "https://zama-shai-book-library.edgeone.app/husaini-library.apk"
-      }
-    ]
-  },
-  "work-hub-old": {
-    "cat": "Websites",
-    "icon": "grid",
-    "name": "Work Hub (old page)",
-    "status": "live",
-    "statusLabel": "Live (private)",
-    "statusNote": "Private Files page, kept for old shortcuts."
-  },
-  "islam-ki-tareekh": {
-    "cat": "Content",
-    "icon": "video",
-    "name": "Islam Ki Tareekh",
-    "status": "live",
-    "statusLabel": "Live, link missing",
-    "statusNote": "8 videos by 10 Dec (4 unlisted). Link not found yet."
-  },
-  "kitab-pdf": {
-    "cat": "Content",
-    "icon": "book",
-    "name": "Kitab tarjuma PDFs",
-    "status": "done",
-    "statusLabel": "In Drive",
-    "statusNote": "In Drive, no public link."
-  },
-  "class10-pdf": {
-    "cat": "Content",
-    "icon": "file",
-    "name": "Class 10 PDFs",
-    "status": "done",
-    "statusLabel": "In chat",
-    "statusNote": "Sent in chat, no public link."
-  },
-  "documents-set": {
-    "cat": "Business",
-    "icon": "file",
-    "name": "Documents set",
-    "status": "done",
-    "statusLabel": "In Drive",
-    "statusNote": "In Drive, no public link."
-  }
+ "zama-city": {
+  "cat": "Games",
+  "icon": "gamepad",
+  "name": "Zama City",
+  "ping": "https://zamacity.vercel.app/",
+  "statusNote": "Website v5.308 live. APK V2 12.6 MB and APK V3 18.8 MB, both checked 8 Dec. Maintenance only now; new features go into Street Empire.",
+  "links": [
+   {
+    "label": "itch.io page",
+    "href": "https://zamacity.itch.io/zama-city"
+   },
+   {
+    "label": "GameJolt page",
+    "href": "https://gamejolt.com/games/zama-city/1118791"
+   }
+  ]
+ },
+ "street-empire": {
+  "cat": "Games",
+  "icon": "car",
+  "name": "Street Empire",
+  "statusNote": "In build. itch.io serves v0.1.194 at 96 MB, checked from outside on 11 Dec; the older 0.1.188 is hidden there. The browser build on that page is still 0.1.188, so web and download are not the same build. The zama-city-preview page was deleted. Not yet tested on a real phone. The old web preview (zamacity.itch.io/zama-city-preview) was deleted from itch and returns 404 on 11 Dec, so its link is gone.",
+  "links": [
+   {
+    "label": "Play on itch.io",
+    "href": "https://zamacity.itch.io/street-empire"
+   }
+  ]
+ },
+ "assistant": {
+  "cat": "Apps and AI",
+  "icon": "bot",
+  "name": "Zama Assistant",
+  "ping": "https://zama-assistant.vercel.app",
+  "status": "paused",
+  "statusLabel": "Paused",
+  "statusNote": "Paused on your word (10 Dec). Website and APK 2.9 MB are still up; the work moved to Jarvis.",
+  "links": [
+   {
+    "label": "Open Zama Assistant",
+    "href": "https://zama-assistant.vercel.app/"
+   },
+   {
+    "label": "APK 2.9 MB",
+    "href": "https://zama-assistant.vercel.app/downloads/zama-assistant.apk"
+   }
+  ]
+ },
+ "ai-gateway": {
+  "cat": "Apps and AI",
+  "icon": "chip",
+  "name": "AI Gateway",
+  "statusNote": "Live (11 Dec): one AI route for all apps, 4 free providers, 20 requests a minute. Test page included.",
+  "links": [
+   {
+    "label": "Gateway test page",
+    "href": "https://zama-assistant.vercel.app/gateway-test"
+   }
+  ]
+ },
+ "jarvis": {
+  "cat": "Apps and AI",
+  "icon": "mic",
+  "name": "Jarvis",
+  "status": "live",
+  "statusLabel": "Live",
+  "statusNote": "App is live (11 Dec), APK 89.4 MB. Online voice runs on a free daily limit: it answers in short windows, and the phone voice takes over after that. Settings are being rebuilt to a standard app settings layout; that is in progress, not done. The new Home, Chat and Voice update is not live yet. APK download is broken as of 11 Dec: /jarvis.apk returns 404 and the repo has no .apk file, only the header rule. The site itself is up.",
+  "ping": "https://jarvis-sigma-lac.vercel.app",
+  "links": [
+   {
+    "label": "Open Jarvis",
+    "href": "https://jarvis-sigma-lac.vercel.app/"
+   }
+  ]
+ },
+ "ai-bots": {
+  "cat": "Apps and AI",
+  "icon": "chat",
+  "name": "WhatsApp AI bots",
+  "statusNote": "3 new options are waiting on your decision.",
+  "links": [
+   {
+    "label": "Donna chat (reminders)",
+    "href": "https://wa.me/916376534070"
+   },
+   {
+    "label": "Donna privacy policy",
+    "href": "https://remindmedonna.com/privacy"
+   },
+   {
+    "label": "AI Study Guru (studies)",
+    "href": "https://www.aistudyguru.in/join"
+   },
+   {
+    "label": "AI Study Guru privacy policy",
+    "href": "https://www.aistudyguru.in/privacy-policy"
+   },
+   {
+    "label": "Zo chat (general assistant)",
+    "href": "https://wa.me/919972775080"
+   },
+   {
+    "label": "Zo privacy policy",
+    "href": "https://askzo.ai/privacy"
+   },
+   {
+    "label": "Pally chat",
+    "href": "https://wa.me/16285295290"
+   },
+   {
+    "label": "StudyDost chat",
+    "href": "https://wa.me/918796327556"
+   },
+   {
+    "label": "Meta AI help page",
+    "href": "https://faq.whatsapp.com/666767195111959"
+   }
+  ]
+ },
+ "security-watcher": {
+  "cat": "Apps and AI",
+  "icon": "shield",
+  "name": "Security watcher",
+  "statusNote": "Runs every morning and reports whether each site is up."
+ },
+ "library": {
+  "cat": "Websites",
+  "icon": "book",
+  "name": "Husaini Library",
+  "ping": "https://zama-shai-book-library.edgeone.app/",
+  "statusNote": "1,235 books visible of 1,241 rows, 11 Dec. Both hosts now serve the same build (checked 4:11 PM). Read aloud is live (sentence-level, Urdu neural voice), the Android app is live with a 698 KB signed APK, guest upload goes to admin approval, and the slow reader cause is fixed. Open risk: the repo is many builds behind live and would restore an old build.",
+  "statusLabel": "Live",
+  "links": [
+   {
+    "label": "Open library (EdgeOne, main)",
+    "href": "https://zama-shai-book-library.edgeone.app/"
+   },
+   {
+    "label": "Open library (Vercel copy)",
+    "href": "https://zama-shia-book-library.vercel.app/"
+   },
+   {
+    "label": "Android app page",
+    "href": "https://zama-shai-book-library.edgeone.app/app.html"
+   },
+   {
+    "label": "Hosting dashboard (Vercel)",
+    "href": "https://vercel.com/mohammadzama000-7959s-projects/zama-shia-book-library"
+   },
+   {
+    "label": "Hosting dashboard (EdgeOne)",
+    "href": "https://console.tencentcloud.com/edgeone/makers/zone-3s9ky3zwjngu/pages-wctlw3zpafgd/index?name=zama-shai-book-library"
+   },
+   {
+    "label": "Database dashboard (Supabase)",
+    "href": "https://supabase.com/dashboard/project/ruwtcyjaqwujtlncpure"
+   },
+   {
+    "label": "Old Arena site",
+    "href": "https://019cfd4e-8298-7caa-b610-99c31952eee6.arena.site/"
+   }
+  ]
+ },
+ "restaurant": {
+  "cat": "Websites",
+  "icon": "utensils",
+  "name": "Royal Cafe",
+  "ping": "https://the-spice-table-theta.vercel.app",
+  "statusNote": "Live in test stage (10 Dec): QR menu, order, kitchen, staff, bill, UPI and cash. Real menu and photos still to come.",
+  "links": [
+   {
+    "label": "Open The Spice Table",
+    "href": "https://the-spice-table-theta.vercel.app"
+   }
+  ]
+ },
+ "bio-site": {
+  "cat": "Websites",
+  "icon": "user",
+  "name": "Bio website",
+  "ping": "https://mohammadzama111.github.io/",
+  "statusNote": "Live (9 Dec) on GitHub Pages: your public profile and every work, for Google. Also linked from your X profile.",
+  "links": [
+   {
+    "label": "Bio site",
+    "href": "https://mohammadzama111.github.io/"
+   },
+   {
+    "label": "X profile",
+    "href": "https://x.com/mohammadzama111"
+   }
+  ]
+ },
+ "work-hub": {
+  "cat": "Websites",
+  "icon": "grid",
+  "name": "Work Hub",
+  "status": "live",
+  "statusLabel": "Live",
+  "statusNote": "Live and password protected (11 Dec). Every work's code, details and backups sit behind it.",
+  "links": [
+   {
+    "label": "Work Hub",
+    "href": "https://zama-work-hub.vercel.app"
+   }
+  ]
+ },
+ "ahkam-seekho": {
+  "cat": "Content",
+  "icon": "moon",
+  "name": "Ahkam Seekho",
+  "status": "live",
+  "statusLabel": "Running daily",
+  "statusNote": "22 videos on YouTube. Instagram locked since 10 Dec, the code goes to your phone. Facebook page live.",
+  "links": [
+   {
+    "label": "YouTube",
+    "href": "https://www.youtube.com/@ahkamseekho"
+   },
+   {
+    "label": "Instagram (locked)",
+    "href": "https://www.instagram.com/ahkamseekho/"
+   },
+   {
+    "label": "Facebook page",
+    "href": "https://www.facebook.com/profile.php?id=61597217308558"
+   }
+  ]
+ },
+ "reels": {
+  "cat": "Content",
+  "icon": "film",
+  "name": "Reels",
+  "statusNote": "Will start when you say."
+ },
+ "instagram-system": {
+  "cat": "Content",
+  "icon": "camera",
+  "name": "Instagram system",
+  "status": "live",
+  "statusLabel": "Running",
+  "statusNote": "Wait 15 minutes after one post. You can clear the sign-in captcha from your phone.",
+  "links": [
+   {
+    "label": "Instagram @ahkamseekho",
+    "href": "https://instagram.com/ahkamseekho"
+   },
+   {
+    "label": "X",
+    "href": "https://x.com/mohammadzama111"
+   },
+   {
+    "label": "Bio site",
+    "href": "https://mohammadzama111.github.io/"
+   }
+  ]
+ },
+ "moral-reels": {
+  "cat": "Content",
+  "icon": "film",
+  "name": "Moral story reels",
+  "statusNote": "Paused on your word; the profile is hidden right now.",
+  "links": [
+   {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/themoralstory_ai/"
+   }
+  ]
+ },
+ "python-reels": {
+  "cat": "Content",
+  "icon": "code",
+  "name": "Python reels",
+  "statusNote": "Paused on your word. Lessons 1 to 3 are made."
+ },
+ "padhai": {
+  "cat": "Content",
+  "icon": "cap",
+  "name": "Padhai (Class 10 Math)",
+  "statusNote": "Day 2 quiz sent on 10 Dec; waiting for your answers."
+ },
+ "github-apps": {
+  "cat": "Content",
+  "icon": "code",
+  "name": "GitHub apps",
+  "status": "live",
+  "statusLabel": "Running daily",
+  "statusNote": "Daily list in chat: PocketPal, YTDLnis, NewPipe and Markor so far.",
+  "links": [
+   {
+    "label": "Full recap (all GitHub apps)",
+    "href": "https://files.instinct.com/1pbgs5vlvd7n-tumhari-saari-khoj-aur-kaam-ki"
+   },
+   {
+    "label": "PocketPal AI",
+    "href": "https://github.com/a-ghorbani/pocketpal-ai/releases/download/v1.24.0/app-prod-release.apk"
+   },
+   {
+    "label": "YTDLnis",
+    "href": "https://github.com/deniscerri/ytdlnis/releases/download/v1.9.1.1/YTDLnis-1.9.1.1-arm64-v8a-release-github.apk"
+   },
+   {
+    "label": "NewPipe",
+    "href": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk"
+   },
+   {
+    "label": "Markor",
+    "href": "https://github.com/gsantner/markor/releases/download/v2026.10.0/net.gsantner.markor-v164-2026.10.0-flavorDefault-release.apk"
+   },
+   {
+    "label": "AndroidHarness",
+    "href": "https://github.com/Sanuu7/AndroidHarness/releases/download/v4.1-release/app-release.apk"
+   },
+   {
+    "label": "AndroidHarness (Play Store)",
+    "href": "https://play.google.com/store/apps/details?id=com.androidharness.app"
+   },
+   {
+    "label": "LocalSend (Play Store)",
+    "href": "https://play.google.com/store/apps/details?id=org.localsend.localsend_app"
+   },
+   {
+    "label": "Markor (F-Droid)",
+    "href": "https://f-droid.org/packages/net.gsantner.markor"
+   },
+   {
+    "label": "NewPipe (F-Droid)",
+    "href": "https://f-droid.org/packages/org.schabi.newpipe/"
+   },
+   {
+    "label": "Acornix",
+    "href": "https://github.com/gonzaroman/acornix/releases/tag/v2.6.1"
+   }
+  ]
+ },
+ "zama-designs": {
+  "cat": "Business",
+  "icon": "brush",
+  "name": "Zama Designs",
+  "statusNote": "Instagram was permanently disabled on 4 Dec. Truelancer gigs are in moderation; Threads is running.",
+  "links": [
+   {
+    "label": "Truelancer",
+    "href": "https://truelancer.com/freelancer/sayyedzama"
+   },
+   {
+    "label": "Threads",
+    "href": "https://www.threads.com/@zamadesigns.studio"
+   }
+  ]
+ },
+ "backups": {
+  "cat": "Safety",
+  "icon": "archive",
+  "name": "Backups",
+  "statusNote": "14 repos plus the library and the cafe, on GitHub and in Drive, every night.",
+  "links": [
+   {
+    "label": "GitHub (private)",
+    "href": "https://github.com/mohammadzama111/zama-backups"
+   },
+   {
+    "label": "Drive folder",
+    "href": "https://drive.google.com/drive/folders/1-M3Ja-EpCNPlTU52AWySCNyMgX75wxiU"
+   }
+  ]
+ },
+ "reel-maker-studio": {
+  "cat": "Archive",
+  "icon": "film",
+  "name": "Reel Maker Studio",
+  "statusNote": "You deleted it on 14 Nov. Not wanted back.",
+  "hidden": true
+ },
+ "zama-share": {
+  "cat": "Apps and AI",
+  "icon": "out",
+  "name": "Zama Share",
+  "status": "building",
+  "statusLabel": "In build",
+  "statusNote": "Started 11 Dec 2026. One app (earlier called Online Hotspot). First proof: two phones, one page opens."
+ },
+ "status-site": {
+  "cat": "Websites",
+  "icon": "info",
+  "name": "Zama City Status",
+  "status": "live",
+  "statusLabel": "Live (private)",
+  "statusNote": "Live, private. Every Zama City request, release and test report.",
+  "links": [
+   {
+    "label": "Open status site (private)",
+    "href": "https://files.instinct.com/k98njsy274kl-zama-city-status"
+   }
+  ]
+ },
+ "zama-studio": {
+  "cat": "Websites",
+  "icon": "grid",
+  "name": "Zama Studio",
+  "status": "live",
+  "statusLabel": "Live",
+  "ping": "https://zama-studio.vercel.app/",
+  "statusNote": "Live (11 Dec). Reads the same data file as the Work Hub.",
+  "links": [
+   {
+    "label": "Open Zama Studio",
+    "href": "https://zama-studio.vercel.app/"
+   }
+  ]
+ },
+ "zama-agents": {
+  "cat": "Apps and AI",
+  "icon": "code",
+  "name": "Zama Agents",
+  "status": "done",
+  "statusLabel": "Public repo, no site",
+  "ping": "https://github.com/mohammadzama111/zama-agents",
+  "statusNote": "Public repo since 8 Dec.",
+  "links": [
+   {
+    "label": "GitHub repo",
+    "href": "https://github.com/mohammadzama111/zama-agents"
+   }
+  ]
+ },
+ "ethical-hacker": {
+  "cat": "Apps and AI",
+  "icon": "shield",
+  "name": "Ethical Hacker app",
+  "status": "building",
+  "statusLabel": "In build",
+  "statusNote": "Started 10 Dec. Design screens done; no working app yet.",
+  "hidden": true
+ },
+ "library-app": {
+  "cat": "Apps and AI",
+  "icon": "book",
+  "name": "Husaini Library app",
+  "status": "live",
+  "statusLabel": "Live",
+  "ping": "https://zama-shai-book-library.edgeone.app/app.html",
+  "statusNote": "Live (11 Dec): 698 KB signed APK.",
+  "links": [
+   {
+    "label": "Android app page",
+    "href": "https://zama-shai-book-library.edgeone.app/app.html"
+   },
+   {
+    "label": "APK 698 KB",
+    "href": "https://zama-shai-book-library.edgeone.app/husaini-library.apk"
+   }
+  ]
+ },
+ "work-hub-old": {
+  "cat": "Websites",
+  "icon": "grid",
+  "name": "Work Hub (old page)",
+  "status": "live",
+  "statusLabel": "Live (private)",
+  "statusNote": "Private Files page, kept for old shortcuts.",
+  "hidden": true
+ },
+ "islam-ki-tareekh": {
+  "cat": "Content",
+  "icon": "video",
+  "name": "Islam Ki Tareekh",
+  "status": "live",
+  "statusLabel": "Live, link missing",
+  "statusNote": "8 videos by 10 Dec (4 unlisted). Link not found yet."
+ },
+ "kitab-pdf": {
+  "cat": "Content",
+  "icon": "book",
+  "name": "Kitab tarjuma PDFs",
+  "status": "done",
+  "statusLabel": "In Drive",
+  "statusNote": "In Drive, no public link."
+ },
+ "class10-pdf": {
+  "cat": "Content",
+  "icon": "file",
+  "name": "Class 10 PDFs",
+  "status": "done",
+  "statusLabel": "In chat",
+  "statusNote": "Sent in chat, no public link."
+ },
+ "documents-set": {
+  "cat": "Business",
+  "icon": "file",
+  "name": "Documents set",
+  "status": "done",
+  "statusLabel": "In Drive",
+  "statusNote": "In Drive, no public link."
+ }
 }

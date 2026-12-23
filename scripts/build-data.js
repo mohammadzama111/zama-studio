@@ -53,6 +53,8 @@ async function ping(url) {
   } catch (e) { out.today = null; }
   for (const p of hub.projects) {
     const m = meta[p.slug] || { cat: 'Other', icon: 'grid', name: p.name };
+    // Hidden works stay in the Work Hub record but are not shown on the Studio page.
+    if (m.hidden) continue;
     const st = p.st || {};
     const status = m.status || KMAP[st.k] || 'idea';
     const w = {
