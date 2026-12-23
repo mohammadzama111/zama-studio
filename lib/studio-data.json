@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-23T06:03:42.450Z",
+ "generatedAt": "2026-12-23T10:37:20.380Z",
  "hubUpdated": "23 Dec 2026",
  "today": {
   "date": "23 Dec 2026",
   "sections": [
    {
-    "title": "Deploy budget (shared) - 23 Dec 11:12 AM par naapa",
+    "title": "Deploy budget (shared) - 23 Dec 1:00 PM par naapa",
     "items": [
-     "Poore account ka ek hi cap hai: 100 deployments pichhle 24 ghante me. 23 Dec 11:12 AM par 40 kharch, 60 baaki. Project ke hisaab se: library 14, jarvis 9, hub 5, zamacity 5, street-empire-game 2, archive 2, studio 2, zamaos 1.",
-     "Window shared hai: is window me deploy karne se pehle mujhse clear karo. Ye line isliye hai ki kharch dikhe, rok nahi sakti - Vercel ka cap poore account par ek hai.",
-     "Is window me mere: street-empire-game redeploy (gameplay section live), zamacity test APK removal (dono URL ab 404, page 0.2.17), hub card (library hosts site395, shelf 2,039, sitemap 2,063). Jarvis ke do deploy bhi isi 24 ghante ke 40 me hain.",
-     "Agla naap 1:00 PM par. 50 se upar jaaye to reserve ka faisla Main karega."
+     "Pichhle 24 ghante me 59 deployment records bane: 53 READY, 6 BLOCKED. Project ke hisaab se: library 15, hub 12, jarvis 11, zamacity 10, studio 3, share 2, archive 2, street-empire-game 2, ustad 1, zamaos 1.",
+     "Ginti ka tarika: Vercel API se pichhle 24 ghante ke saare deployment records, BLOCKED sameth. 11:12 AM wala 40 kisi sankre tarike se gina gaya tha, isliye 40 aur 59 ko jodna mat - ab se har naap isi ek tarike se hoga.",
+     "Aaj ke deploys: studio data refresh (run 31, guard ne pehle hi poll par pakad liya), zamacity ka fix (commit f9b8087, tree 1772ef0 ke barabar, links ab 200), aur hub par chaar note deploys. Game agent ka ed0caf0 06:12 par sahi email se gaya aur READY hua.",
+     "Cap nahi chhua: 100 me se 59. 22 Dec ko 105 ho gaya tha, isliye us dopahar builds band ho gaye the. Window shared hai - is window me deploy karne se pehle mujhse clear karo."
     ]
    },
    {
@@ -79,8 +79,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 427,
-    "at": "2026-12-23T06:03:42.878Z"
+    "ms": 99,
+    "at": "2026-12-23T10:37:20.481Z"
    }
   },
   {
@@ -155,8 +155,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 341,
-    "at": "2026-12-23T06:03:43.220Z"
+    "ms": 256,
+    "at": "2026-12-23T10:37:20.738Z"
    }
   },
   {
@@ -272,8 +272,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 3102,
-    "at": "2026-12-23T06:03:46.322Z"
+    "ms": 2113,
+    "at": "2026-12-23T10:37:22.852Z"
    }
   },
   {
@@ -311,8 +311,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 216,
-    "at": "2026-12-23T06:03:46.538Z"
+    "ms": 245,
+    "at": "2026-12-23T10:37:23.097Z"
    }
   },
   {
@@ -684,8 +684,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 261,
-    "at": "2026-12-23T06:03:46.799Z"
+    "ms": 155,
+    "at": "2026-12-23T10:37:23.252Z"
    }
   },
   {
@@ -723,8 +723,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 272,
-    "at": "2026-12-23T06:03:47.071Z"
+    "ms": 297,
+    "at": "2026-12-23T10:37:23.549Z"
    }
   },
   {
@@ -931,8 +931,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 206,
-    "at": "2026-12-23T06:03:47.277Z"
+    "ms": 185,
+    "at": "2026-12-23T10:37:23.735Z"
    }
   },
   {
@@ -966,8 +966,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 599,
-    "at": "2026-12-23T06:03:47.876Z"
+    "ms": 504,
+    "at": "2026-12-23T10:37:24.239Z"
    }
   },
   {
@@ -1025,8 +1025,8 @@
    "check": {
     "ok": true,
     "code": 200,
-    "ms": 955,
-    "at": "2026-12-23T06:03:48.832Z"
+    "ms": 1672,
+    "at": "2026-12-23T10:37:25.912Z"
    }
   },
   {
