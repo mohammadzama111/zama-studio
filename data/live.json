@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:06:18.804Z",
+ "generated_at": "2026-12-24T14:02:33.416Z",
  "by": "hub agent",
  "note": "Snapshot, not a feed. Written by hand each time the hub agent is awake; there is no agent heartbeat in the registry yet.",
  "agents": [
@@ -10,26 +10,18 @@
   },
   {
    "name": "Hub agent",
-   "on_what": "Zama Studio panel - banaya, screenshots bheje, 20:15 deploy",
-   "since": "2026-12-24T18:29:00+05:30"
+   "on_what": "khums + zamaos deploy ho gaye, hub push ho gaya; ab ye panel",
+   "since": "2026-12-24T19:20:00+05:30"
   },
   {
-   "name": "Memory agent",
-   "on_what": "registry columns ka patch - bheja gaya, lagna baaki",
+   "name": "Ustad bank agent",
+   "on_what": "naye lafz, kal ke package par",
    "since": ""
   }
  ],
  "queue": [
   {
-   "what": "jarvis deploy + khums-zakat deploy",
-   "at": "19:25"
-  },
-  {
-   "what": "hub push (broken/closed states, baseline cards)",
-   "at": "19:45"
-  },
-  {
-   "what": "Zama Studio push - ye panel",
+   "what": "Zama Studio panel - ye deploy",
    "at": "20:15"
   },
   {
