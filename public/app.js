@@ -357,7 +357,7 @@
   function renderHome() {
     markNav('home');
     setTitle(t('page.home'), t('home.sub'));
-    var tools = (state.data.tools || []).slice().sort(function (a, b) {
+    var tools = works().slice().sort(function (a, b) {
       var rank = { live: 0, building: 1, paused: 2, broken: 3, closed: 4 };
       var ra = rank[a.state] == null ? 5 : rank[a.state];
       var rb = rank[b.state] == null ? 5 : rank[b.state];
@@ -408,10 +408,28 @@
     $$('[data-work]').forEach(function (b) { b.onclick = function () { go('work', b.getAttribute('data-work')); }; });
   }
 
+  // A row the registry itself marks as a duplicate is not a work. It is kept out of the
+  // grid and the counts, and named in Settings, because the registry has no delete action.
+  function isDuplicate(x) {
+    return /duplicate row/i.test(String(x.name || '')) || /duplicate row/i.test(String(x.one_line || ''));
+  }
+
+  function works() {
+    return (state.data.tools || []).filter(function (x) { return !isDuplicate(x); });
+  }
+
+  function duplicates() {
+    return (state.data.tools || []).filter(isDuplicate);
+  }
+
+  function hasVersion(v) {
+    var s = String(v || '').trim();
+    return !!s && !/^unversioned/i.test(s);
+  }
+
   function shortVersion(v) {
-    var s = String(v || '');
-    if (!s) return 'no version';
-    if (/^unversioned \(baseline/i.test(s)) return s.replace(/^unversioned \(/, '').replace(/\)$/, '');
+    var s = String(v || '').trim();
+    if (!hasVersion(s)) return '\u2014';
     return s.length > 26 ? s.slice(0, 25) + '\u2026' : s;
   }
 
@@ -428,7 +446,9 @@
     setTitle(tool.name, t('kind.' + k) + ' \u00b7 ' + hostOf(tool.url));
 
     var facts =
-      row('work.version', '<span class="mono">' + esc(tool.version || 'no version') + '</span>') +
+      row('work.version', hasVersion(tool.version)
+        ? '<span class="mono">' + esc(tool.version) + '</span>'
+        : '<span class="muted">\u2014</span> <span class="muted" style="font-size:12px">registry me version nahi likha</span>') +
       row('work.state', statePill(tool.state)) +
       row('work.kind', esc(t('kind.' + k))) +
       row('work.owner', '<span class="muted">' + esc(t('work.ownerUnknown')) + '</span>') +
@@ -476,7 +496,10 @@
   function renderDash() {
     markNav('dash');
     setTitle(t('page.dash'), stampText(state.data.fetched_at));
-    var c = state.data.counts || {};
+    // Counted from the same visible set the lists below use, so a hidden duplicate can
+    // never make the numbers and the list disagree.
+    var c = { live: 0, building: 0, paused: 0, broken: 0, closed: 0, unknown: 0 };
+    works().forEach(function (x) { c[c[x.state] === undefined ? 'unknown' : x.state] += 1; });
     var reg = state.data.registry || {};
     var live = state.data.live;
 
@@ -486,7 +509,7 @@
       stat(c.paused || 0, t('state.paused'), 'warn') +
       stat(c.broken || 0, t('state.broken'), (c.broken ? 'bad' : '')) +
       stat(c.closed || 0, t('state.closed'), '') +
-      stat((state.data.tools || []).length, t('dash.rows'), '');
+      stat(works().length, t('dash.rows'), '');
 
     var today = (state.data.today || []).slice(0, 8).map(function (x) {
       return '<button class="row" data-work="' + esc(x.tool_id) + '"><b>' + esc(x.name) + '</b>' +
@@ -499,7 +522,7 @@
         '<span class="when">' + esc(t('dash.driftOne')) + ': ' + esc(d.live_built) + '</span></div>';
     }).join('');
 
-    var blocked = (state.data.tools || []).filter(function (x) { return x.state === 'broken' || x.state === 'paused' || x.state === 'closed'; })
+    var blocked = works().filter(function (x) { return x.state === 'broken' || x.state === 'paused' || x.state === 'closed'; })
       .map(function (x) {
         return '<button class="row" data-work="' + esc(x.tool_id) + '">' + statePill(x.state) + '<b>' + esc(x.name) + '</b>' +
           '<span class="when num">' + esc(stampText(x.updated_at)) + '</span></button>';
@@ -583,6 +606,11 @@
         '<span class="num" style="color:var(--faint);font-size:12.5px">' + esc(stampText(state.data.fetched_at)) + '</span></div>' +
         '<div class="setrow"><div class="lbl"><b>' + esc(t('set.about')) + '</b><span>' + esc(t('set.aboutSub')) + '</span></div>' +
         '<span class="mono" style="color:var(--faint);font-size:12px">v1 panel</span></div>' +
+        (duplicates().length
+          ? '<div class="setrow"><div class="lbl"><b>Duplicate rows hidden: ' + duplicates().length + '</b><span>' +
+            duplicates().map(function (d) { return esc(d.tool_id); }).join(', ') +
+            ' - registry me delete action nahi hai, isliye panel inhe chhupa raha hai.</span></div></div>'
+          : '') +
       '</div></div>';
 
     $$('[data-theme-set]').forEach(function (b) {
