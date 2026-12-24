@@ -262,6 +262,12 @@ select.sel { padding: 8px 11px; border-radius: 10px; border: 1px solid var(--lin
 .lock input:focus { border-color: var(--gold); box-shadow: 0 0 0 3px var(--ring); }
 .lock .go { width: 100%; height: 46px; border-radius: 12px; background: var(--ink); color: var(--bg); font-weight: 600; font-size: 14.5px; }
 .lock .err { color: var(--bad); font-size: 12.5px; min-height: 17px; margin-bottom: 6px; }
+/* The download link lives on the lock screen so it is public, exactly as it was before the panel. */
+.lock .apk {
+  display: inline-block; margin-top: 16px; font-size: 12.5px; color: var(--dim);
+  text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px;
+}
+.lock .apk:hover { color: var(--gold); border-color: var(--gold); }
 
 /* ---------- misc ---------- */
 .chart { display: flex; align-items: flex-end; gap: 4px; height: 92px; padding: 14px 16px 0; }
