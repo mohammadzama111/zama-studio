@@ -1,8 +1,8 @@
 {
-  "name": "zama-studio",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "build": "node scripts/make-version.js"
-  }
+ "name": "zama-studio",
+ "version": "1.0.0",
+ "private": true,
+ "scripts": {
+  "build": "node scripts/make-live.js && node scripts/make-version.js"
+ }
 }

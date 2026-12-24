@@ -445,7 +445,8 @@
       (src ? '<a class="btn" href="' + esc(src) + '" target="_blank" rel="noopener">\u2318 ' + esc(t('work.source')) + '</a>'
            : '<span class="btn off">\u2318 ' + esc(t('work.sourceNone')) + '</span>') +
       (dep.href ? '<a class="btn" href="' + esc(dep.href) + '" target="_blank" rel="noopener">\u21e7 ' + esc(dep.label) + '</a>'
-                : '<span class="btn off">\u21e7 ' + esc(dep.label) + '</span>');
+                : '<span class="btn off">\u21e7 ' + esc(dep.label) + '</span>') +
+      '<button class="btn" id="copyVer">\u29c9 ' + esc(t('work.copy')) + '</button>';
 
     $('#view').innerHTML =
       '<div class="crumb"><button data-go="home">\u2190 ' + esc(t('work.back')) + '</button><span>/</span><span class="mono">' + esc(tool.tool_id) + '</span></div>' +
@@ -458,6 +459,14 @@
     $$('[data-go]').forEach(function (b) {
       if (b.getAttribute('data-go') === 'home') b.onclick = function () { go('home'); };
     });
+    var cv = $('#copyVer');
+    if (cv) cv.onclick = function () {
+      var text = tool.version || '';
+      var done = function () { cv.textContent = '\u2713 ' + shortVersion(tool.version); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, done);
+      } else { done(); }
+    };
   }
 
   function row(labelKey, valueHtml) {

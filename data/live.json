@@ -1,16 +1,40 @@
 {
- "generated_at": "2026-12-24T18:30:00+05:30",
+ "generated_at": "2026-12-24T18:34:00+05:30",
  "by": "hub agent",
  "note": "Snapshot, not a feed. Written by hand each time the hub agent is awake; there is no agent heartbeat in the registry yet.",
  "agents": [
-  { "name": "Main (Instinct)", "on_what": "user se baat, faisle, kaam baantna", "since": "2026-12-24T18:26:00+05:30" },
-  { "name": "Hub agent", "on_what": "Zama Studio master panel (home, work page, dashboard)", "since": "2026-12-24T18:29:00+05:30" },
-  { "name": "Memory agent", "on_what": "registry columns ka patch - abhi bheja nahi gaya", "since": "" }
+  {
+   "name": "Main (Instinct)",
+   "on_what": "user se baat, faisle, kaam baantna",
+   "since": "2026-12-24T18:26:00+05:30"
+  },
+  {
+   "name": "Hub agent",
+   "on_what": "Zama Studio panel - banaya, screenshots bheje, 20:15 deploy",
+   "since": "2026-12-24T18:29:00+05:30"
+  },
+  {
+   "name": "Memory agent",
+   "on_what": "registry columns ka patch - bheja gaya, lagna baaki",
+   "since": ""
+  }
  ],
  "queue": [
-  { "what": "jarvis deploy + khums-zakat deploy", "at": "19:25" },
-  { "what": "hub push (ship states broken/closed, cards)", "at": "19:45" },
-  { "what": "Zama Studio push (ye panel)", "at": "20:15" },
-  { "what": "nightly record: backup, ledger, reconciliation", "at": "21:30" }
+  {
+   "what": "jarvis deploy + khums-zakat deploy",
+   "at": "19:25"
+  },
+  {
+   "what": "hub push (broken/closed states, baseline cards)",
+   "at": "19:45"
+  },
+  {
+   "what": "Zama Studio push - ye panel",
+   "at": "20:15"
+  },
+  {
+   "what": "nightly record: backup, ledger, reconciliation",
+   "at": "21:30"
+  }
  ]
 }
