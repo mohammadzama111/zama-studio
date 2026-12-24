@@ -29,6 +29,9 @@
  "functions": {
   "api/studio-full.js": {
    "includeFiles": "lib/studio-data.json"
+  },
+  "api/panel.js": {
+   "includeFiles": "data/live.json"
   }
  }
 }

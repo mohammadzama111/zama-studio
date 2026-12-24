@@ -4,7 +4,12 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const root = path.join(__dirname, '..');
-const parts = ['public/index.html', 'lib/studio-data.json', 'public/manifest.webmanifest'];
+const parts = [
+  'public/index.html', 'public/app.js', 'public/panel.css', 'public/theme.js',
+  'public/locales/en.json', 'public/locales/hi-Latn.json', 'public/locales/hi.json',
+  'public/locales/ur.json', 'public/locales/fa.json',
+  'api/panel.js', 'data/live.json', 'lib/studio-data.json', 'public/manifest.webmanifest'
+];
 const h = crypto.createHash('sha256');
 let counted = 0;
 for (const p of parts) {

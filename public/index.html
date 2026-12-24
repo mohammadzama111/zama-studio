@@ -1,237 +1,70 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme-default="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#0e0d12">
+<meta name="theme-color" content="#faf8f4">
+<meta name="description" content="Zama Studio - master control panel for every work, site and app.">
 <link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a5731a'/%3E%3Ctext x='16' y='22' font-family='system-ui' font-size='17' font-weight='700' fill='%23fff' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
 <title>Zama Studio</title>
-<style>
-:root{--r:22px;--ease:cubic-bezier(.22,1,.36,1)}
-html[data-theme=dark]{--bg:#0d0c11;--bg2:#15131b;--card:rgba(255,255,255,.055);--card2:rgba(255,255,255,.09);--line:rgba(255,255,255,.09);--tx:#f3efe8;--mut:#a39d93;--ac:#e8c27a;--ac2:#f08a6b;--on:#1a1408;--sh:0 10px 40px rgba(0,0,0,.45);--blob1:rgba(232,194,122,.16);--blob2:rgba(240,138,107,.13)}
-html[data-theme=light]{--bg:#f6f3ed;--bg2:#fffdf9;--card:rgba(255,255,255,.85);--card2:#fff;--line:rgba(40,30,15,.09);--tx:#211d17;--mut:#7b7468;--ac:#b9692f;--ac2:#d98a4b;--on:#fff;--sh:0 10px 34px rgba(80,55,20,.12);--blob1:rgba(217,138,75,.14);--blob2:rgba(232,194,122,.2)}
-*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
-html,body{min-height:100%}
-body{background:var(--bg);color:var(--tx);font:15px/1.45 "Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transition:background .5s var(--ease),color .4s;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-body:before,body:after{content:"";position:fixed;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);z-index:0;pointer-events:none;transition:background .6s}
-body:before{background:var(--blob1);top:-30vmax;left:-20vmax}body:after{background:var(--blob2);bottom:-34vmax;right:-24vmax}
-svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-#app{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 16px 110px}
-.top{display:flex;align-items:center;gap:12px;margin-bottom:18px}
-.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--ac),var(--ac2));display:grid;place-items:center;color:var(--on);font-size:22px;box-shadow:0 6px 20px -4px var(--ac2)}
-.top h1{font-size:22px;letter-spacing:-.02em;line-height:1.1}.top small{color:var(--mut);font-size:12.5px}
-.grow{flex:1}.ibtn{width:42px;height:42px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:19px;transition:transform .25s var(--ease),background .3s}
-.ibtn:active{transform:scale(.9)}
-.glass{background:var(--card);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:var(--r)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
-.stat{padding:13px 14px}.stat b{display:block;font-size:26px;letter-spacing:-.03em;line-height:1.05}.stat span{font-size:12px;color:var(--mut)}
-.today{padding:16px 18px;margin-bottom:14px;position:relative;overflow:hidden}
-.today:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,var(--blob1),transparent 60%);pointer-events:none}
-.today em{font-style:normal;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ac);font-weight:700}
-.today p{margin-top:6px;font-size:14.5px;position:relative;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.search{display:flex;align-items:center;gap:10px;padding:0 14px;height:48px;margin-bottom:12px;color:var(--mut);font-size:18px}
-.search input{flex:1;background:none;border:0;outline:0;color:var(--tx);font:inherit;font-size:15px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:6px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
-.chip{flex:none;padding:8px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:13.5px;color:var(--mut);transition:all .3s var(--ease)}
-.chip.on{background:linear-gradient(135deg,var(--ac),var(--ac2));color:var(--on);border-color:transparent;font-weight:600}
-h2.sec{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:22px 4px 10px;font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}@media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr)}}
-.tile{text-align:left;padding:15px;display:flex;flex-direction:column;gap:6px;min-height:160px;transition:transform .35s var(--ease),background .3s,box-shadow .35s;opacity:0;transform:translateY(14px);animation:up .6s var(--ease) forwards;animation-delay:calc(var(--n)*28ms)}
-.tile:hover{transform:translateY(-3px);background:var(--card2);box-shadow:var(--sh)}.tile:active{transform:scale(.97)}
-@keyframes up{to{opacity:1;transform:none}}
-.ti{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:22px;margin-bottom:4px;color:var(--on);background:linear-gradient(135deg,var(--ac),var(--ac2))}
-.tile h3{font-size:15.5px;letter-spacing:-.01em;line-height:1.2}
-.tile p{font-size:12.5px;color:var(--mut);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1;max-height:2.7em;min-height:2.7em}
-.pill{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;padding:4px 10px 4px 8px;border-radius:99px;align-self:flex-start;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c)}
-.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
-.s-live{--c:#2fbf84}.s-building{--c:#5b9cf5}.s-paused{--c:#9b94a8}.s-blocked{--c:#f0627a}.s-idea{--c:#b183f0}.s-closed{--c:#7d776e}.s-done{--c:#14907c}
-html[data-theme=light] .s-live{--c:#13805a}html[data-theme=light] .s-building{--c:#2f6fd0}html[data-theme=light] .s-paused{--c:#6f6879}html[data-theme=light] .s-blocked{--c:#c8374f}html[data-theme=light] .s-idea{--c:#8a52d1}
-.s-live.pill:before{animation:pulse 2.2s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 60%,transparent)}70%,100%{box-shadow:0 0 0 7px transparent}}
-.bar{height:5px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--ac),var(--ac2));width:0;transition:width 1s var(--ease)}
-.empty{padding:40px 10px;text-align:center;color:var(--mut)}
-/* sheet */
-.back{position:fixed;inset:0;background:rgba(5,4,8,.55);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .35s;z-index:20}
-.back.on{opacity:1;pointer-events:auto}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:21;max-height:90vh;overflow:auto;background:var(--bg2);border-radius:28px 28px 0 0;border:1px solid var(--line);box-shadow:var(--sh);padding:10px 18px 34px;transform:translateY(105%);transition:transform .5s var(--ease)}
-.sheet.on{transform:none}
-@media(min-width:760px){.sheet{left:50%;right:auto;bottom:50%;width:560px;border-radius:28px;transform:translate(-50%,60%) scale(.96);opacity:0;pointer-events:none;transition:all .45s var(--ease)}.sheet.on{transform:translate(-50%,50%);opacity:1;pointer-events:auto}}
-.grab{width:42px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 14px}
-.sh-h{display:flex;gap:14px;align-items:center;margin-bottom:12px}.sh-h .ti{width:58px;height:58px;font-size:29px;border-radius:18px;margin:0}
-.sh-h h2{font-size:22px;letter-spacing:-.02em}.sh-h .x{margin-left:auto}
-.sh-b{color:var(--mut);margin-bottom:14px}
-.acts{display:flex;gap:8px;margin:14px 0 6px;flex-wrap:wrap}
-.btn{flex:1;min-width:120px;padding:13px 14px;border-radius:15px;text-align:center;font-weight:600;font-size:14.5px;display:flex;gap:8px;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--tx);text-decoration:none;transition:transform .25s var(--ease)}
-.btn:active{transform:scale(.96)}.btn.p{background:linear-gradient(135deg,var(--ac),var(--ac2));color:var(--on);border-color:transparent}
-.blk{margin-top:18px}.blk h4{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
-.row{padding:11px 0;border-top:1px solid var(--line);font-size:14px}.row:first-of-type{border:0}.row b{display:block;font-size:13px;margin-bottom:1px}.row span{color:var(--mut);font-size:13.5px}
-.lnk{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--tx);font-size:14.5px}.lnk:first-of-type{border:0}.lnk i{color:var(--mut);font-style:normal;font-size:16px}
-.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13.5px}.kv span{color:var(--mut)}
-/* nav */
-.nav{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:15;display:flex;gap:4px;padding:6px;border-radius:24px;background:var(--bg2);border:1px solid var(--line);box-shadow:var(--sh);backdrop-filter:blur(20px)}
-.nav button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 22px;border-radius:18px;color:var(--mut);font-size:11.5px;transition:all .35s var(--ease)}.nav button svg{font-size:21px}
-.nav button.on{background:linear-gradient(135deg,var(--ac),var(--ac2));color:var(--on);font-weight:600}
-/* status list */
-.chk{display:flex;align-items:center;gap:12px;padding:13px 16px;margin-bottom:8px}.chk .ti{width:38px;height:38px;font-size:19px;border-radius:12px;margin:0}.chk b{font-size:14.5px}.chk small{display:block;color:var(--mut);font-size:12px}
-.ms{margin-left:auto;text-align:right;font-size:13px}
-/* login */
-.login{position:fixed;inset:0;z-index:40;display:grid;place-items:center;background:var(--bg);padding:20px}
-.login .box{width:100%;max-width:360px;padding:26px;text-align:center}.login .logo{margin:0 auto 14px;width:58px;height:58px;font-size:30px;border-radius:18px}
-.login h1{font-size:24px;letter-spacing:-.02em}.login p{color:var(--mut);margin:6px 0 18px;font-size:14px}
-.login input{width:100%;height:50px;border-radius:15px;border:1px solid var(--line);background:var(--card);color:var(--tx);padding:0 16px;font-size:16px;outline:0;margin-bottom:12px}
-.login input:focus{border-color:var(--ac)}.err{color:#f0627a;font-size:13px;height:18px;margin-bottom:6px}
-.hide{display:none!important}
-.about p{margin:0 0 10px;color:var(--mut);font-size:14px}.about b{color:var(--tx)}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.tile{opacity:1;transform:none}}
-</style>
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/panel.css">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute"><defs>
-<symbol id="gamepad" viewBox="0 0 24 24"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-3.9 3.2l-1.3 6.4A3 3 0 0 0 4.4 18c1 0 1.8-.5 2.4-1.3L8 15h8l1.2 1.7c.6.8 1.4 1.3 2.4 1.3a3 3 0 0 0 2.9-3.4l-1.3-6.4A4 4 0 0 0 17.3 5z"/></symbol>
-<symbol id="car" viewBox="0 0 24 24"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3h-3v-2H6v2H3zM7 12h10"/><circle cx="8" cy="14" r=".6"/><circle cx="16" cy="14" r=".6"/></symbol>
-<symbol id="bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="4"/><path d="M12 4v4M9 13v1.5M15 13v1.5M2 13v3M22 13v3"/></symbol>
-<symbol id="chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 10h4v4h-4z"/></symbol>
-<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></symbol>
-<symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.7 7L4 20l1.2-4.4A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h3"/></symbol>
-<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
-<symbol id="book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h5"/></symbol>
-<symbol id="utensils" viewBox="0 0 24 24"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 21V3c-2.5 1.5-3.5 4-3.5 7.5 0 1.5 1 2.5 3.5 2.5"/></symbol>
-<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
-<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></symbol>
-<symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/><path d="M17 4v3M15.5 5.5h3"/></symbol>
-<symbol id="film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 4v16M16 4v16M3 9h5M3 15h5M16 9h5M16 15h5"/></symbol>
-<symbol id="camera" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.6"/><path d="M8 6l1.5-2.5h5L16 6"/></symbol>
-<symbol id="code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
-<symbol id="cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6"/></symbol>
-<symbol id="brush" viewBox="0 0 24 24"><path d="M14 4l6 6-8 8H6v-6zM12 6l6 6M6 18l-2 3 3-2"/></symbol>
-<symbol id="archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9M10 13h4"/></symbol>
-<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></symbol>
-<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-<symbol id="moonT" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
-<symbol id="out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
-<symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
-<symbol id="pulse" viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></symbol>
-<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></symbol>
-<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
-<symbol id="arrow" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
-</defs></svg>
 
-<div class="login" id="login"><div class="glass box"><div class="logo"><svg class="i"><use href="#spark"/></svg></div><h1>Zama Studio</h1><p>All my works in one place.</p><div class="err" id="err"></div><input id="pw" type="password" placeholder="Password" autocomplete="current-password"><button class="btn p" id="go" style="width:100%">Open</button></div></div>
-
-<div id="app" class="hide">
- <div class="top"><div class="logo"><svg class="i"><use href="#spark"/></svg></div><div class="grow"><h1>Zama Studio</h1><small id="sub"></small></div><button class="ibtn" id="theme" aria-label="Switch theme"><svg class="i"><use href="#sun"/></svg></button></div>
- <main id="view"></main>
+<!-- Lock screen: nothing behind it is fetched until the password is right. -->
+<div class="lock" id="lock">
+  <div class="box">
+    <div class="mark">Z</div>
+    <h1 id="lockTitle">Zama Studio</h1>
+    <p id="lockSub">Master control panel. Password ke bina kuch nahi khulta.</p>
+    <form id="lockForm" autocomplete="on">
+      <input id="pw" type="password" name="password" placeholder="Password" autocomplete="current-password" aria-label="Password" required>
+      <div class="err" id="lockErr" role="alert"></div>
+      <button class="go" type="submit" id="lockGo">Kholo</button>
+    </form>
+  </div>
 </div>
-<div class="nav hide" id="nav"></div>
-<div class="back" id="back"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div>
-<!--DATA-->
-<script>
-const $=s=>document.querySelector(s);
-const ic=(n,c='')=>`<svg class="i ${c}"><use href="#${n}"/></svg>`;
-const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let D=null,tab='works',cat='All',q='';
-/* theme */
-const root=document.documentElement;
-function setTheme(t,save){root.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==='dark'?'#0d0c11':'#f6f3ed';$('#theme').innerHTML=ic(t==='dark'?'sun':'moonT');if(save)try{localStorage.setItem('zs-theme',t)}catch(e){}}
-let saved=null;try{saved=localStorage.getItem('zs-theme')}catch(e){}
-root.dataset.theme=saved||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
-$('#theme').onclick=()=>setTheme(root.dataset.theme==='dark'?'light':'dark',true);
-/* auth + data */
-async function unlock(pw){
-  const r=await fetch('/api/studio-full',{method:'POST',cache:'no-store',headers:{'content-type':'application/json'},body:JSON.stringify({password:String(pw||'')})});
-  if(!r.ok)throw new Error('bad');return r.json();
-}
-function start(d){D=d;$('#login').classList.add('hide');$('#app').classList.remove('hide');$('#nav').classList.remove('hide');setTheme(root.dataset.theme);render();route()}
-async function tryGo(pw){
-  const e=$('#err');if(e)e.textContent='';
-  const b=$('#go');if(b){b.disabled=true;b.textContent='Opening...'}
-  try{const d=await unlock(pw);try{sessionStorage.setItem('zs-k',pw)}catch(e2){}start(d)}
-  catch(err){if(e)e.textContent='Wrong password';const b2=$('#go');if(b2){b2.disabled=false;b2.textContent='Open'}const i=$('#pw');if(i){i.value='';i.focus()}}
-}
 
-/* render */
-const CATS=['Games','Apps and AI','Websites','Content','Business','Safety','Archive'];
-const ago=iso=>{if(!iso)return'';const m=Math.max(1,Math.round((Date.now()-new Date(iso))/6e4));return m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
-function tile(w,n){return `<button class="glass tile" style="--n:${n}" data-s="${w.slug}"><div class="ti">${ic(w.icon)}</div><h3>${esc(w.name)}</h3><p>${esc(w.blurb)}</p>${w.pct!=null?`<div class="bar"><i data-w="${w.pct}"></i></div>`:''}<span class="pill s-${w.status}">${esc(w.statusLabel)}</span></button>`}
-function worksView(){
-  const W=D.works,cnt=s=>W.filter(w=>w.status===s).length;
-  const live=cnt('live'),bld=cnt('building'),pau=cnt('paused'),idea=cnt('idea'),blk=cnt('blocked'),clo=cnt('closed'),don=cnt('done');
-  let list=W.filter(w=>(cat==='All'?w.cat!=='Archive':w.cat===cat)&&(!q||(w.name+' '+w.blurb+' '+w.cat).toLowerCase().includes(q)));
-  let h=`<div class="stats"><div class="glass stat"><b>${live}</b><span>Live</span></div><div class="glass stat"><b>${bld}</b><span>Building</span></div><div class="glass stat"><b>${pau}</b><span>Paused</span></div><div class="glass stat"><b>${idea}</b><span>Idea</span></div><div class="glass stat"><b>${blk}</b><span>Blocked</span></div><div class="glass stat"><b>${clo}</b><span>Closed</span></div><div class="glass stat"><b>${don}</b><span>Done</span></div></div>`;
-  if(D.today)h+=`<div class="glass today"><em>Today · ${esc(D.today.date)}</em><p>${esc(D.today.text)}</p></div>`;
-  if(D.countNote)h+=`<p style="margin:-2px 4px 12px;font-size:12px;color:var(--mut)">${esc(D.countNote)}</p>`;
-  h+=`<label class="glass search">${ic('search')}<input id="q" placeholder="Search websites, apps, bots" value="${esc(q)}"></label>`;
-  h+=`<div class="chips">${['All',...CATS].map(c=>`<button class="chip ${c===cat?'on':''}" data-c="${c}">${c}</button>`).join('')}</div>`;
-  if(!list.length)return h+`<div class="empty">Nothing matches.</div>`;
-  let n=0;
-  if(cat==='All'&&!q){for(const c of CATS){const l=list.filter(w=>w.cat===c);if(!l.length)continue;h+=`<h2 class="sec">${c}</h2><div class="grid">${l.map(w=>tile(w,n++)).join('')}</div>`}}
-  else h+=`<div class="grid" style="margin-top:12px">${list.map(w=>tile(w,n++)).join('')}</div>`;
-  return h;
-}
-function statusView(){
-  const ck=D.works.filter(w=>w.check);
-  let h=(ck.length?`<h2 class="sec">Live checks</h2>`:'')+ck.map(w=>`<div class="glass chk"><div class="ti">${ic(w.icon)}</div><div><b>${esc(w.name)}</b><small>Checked ${ago(w.check.at)}</small></div><div class="ms"><span class="pill ${w.check.ok?'s-live':'s-blocked'}">${w.check.ok?'Up':'Down'}</span><small style="display:block;color:var(--mut);margin-top:3px">${w.check.ms} ms</small></div></div>`).join('');
-  h+=`<h2 class="sec">All works</h2>`+D.works.filter(w=>w.cat!=='Archive').map(w=>`<button class="glass chk" style="width:100%;text-align:left" data-s="${w.slug}"><div class="ti">${ic(w.icon)}</div><div><b>${esc(w.name)}</b><small>${esc(w.cat)}</small></div><div class="ms"><span class="pill s-${w.status}">${esc(w.statusLabel)}</span></div></button>`).join('');
-  return h;
-}
-function aboutView(){return `<div class="about"><h2 class="sec">How this stays fresh</h2><div class="glass" style="padding:18px"><p><b>Self-updating.</b> A GitHub Action reads the Work Hub data every day, rebuilds this app and checks which sites are up. No one has to click anything.</p><p><b>Last build:</b> ${esc(ago(D.generatedAt))}</p><p><b>Public view.</b> No keys, logins or private links are stored here.</p><p><b>Works:</b> ${D.works.length} items from the Work Hub.</p></div></div>`}
-function render(){
-  const v=tab==='works'?worksView():tab==='status'?statusView():aboutView();
-  $('#view').innerHTML=v;$('#sub').textContent=D.works.length+' works · updated '+ago(D.generatedAt);
-  $('#nav').innerHTML=[['works','grid','Works'],['status','pulse','Status'],['about','info','About']].map(([k,i,l])=>`<button class="${tab===k?'on':''}" data-t="${k}">${ic(i)}${l}</button>`).join('');
-  requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.bar i').forEach(b=>b.style.width=b.dataset.w+'%')));
-}
-document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-t]');if(t){tab=t.dataset.t;render();scrollTo({top:0,behavior:'smooth'});return}
-  const c=e.target.closest('[data-c]');if(c){cat=c.dataset.c;render();return}
-  const s=e.target.closest('[data-s]');if(s){location.hash=s.dataset.s;return}
-  if(e.target.closest('[data-x]')||e.target.id==='back'){location.hash='';}
-});
-document.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value.trim().toLowerCase();const p=e.target.selectionStart;render();const i=$('#q');i.focus();i.setSelectionRange(p,p)}});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')location.hash=''});
-/* sheet */
-function route(){
-  const slug=location.hash.slice(1);
-  const w=D&&D.works.find(x=>x.slug===slug);
-  const det=w;
-  if(!w){$('#back').classList.remove('on');$('#sheet').classList.remove('on');return}
-  const main=w.links[0];
-  $('#sheet').innerHTML=`<div class="grab"></div><div class="sh-h"><div class="ti">${ic(w.icon)}</div><div><h2>${esc(w.name)}</h2><span class="pill s-${w.status}">${esc(w.statusLabel)}</span></div><button class="ibtn x" data-x aria-label="Close">${ic('x')}</button></div>
-  <p class="sh-b">${esc(w.blurb)}</p>${w.pct!=null?`<div class="bar"><i data-w="${w.pct}" style="width:${w.pct}%"></i></div><small style="color:var(--mut)">${w.pct}% (estimate)</small>`:''}
-  ${main?`<div class="acts"><a class="btn p" href="${esc(main.href)}" target="_blank" rel="noopener">${ic('out')}${esc(main.label)}</a></div>`:''}
-  ${(!w.links||!w.links.length)?`<div class="blk"><h4>Link</h4><div class="sh-b" style="margin:0">Is kaam ka link private hai, yahan nahi dikhaya.</div></div>`:''}
-  ${w.links&&w.links.length>1?`<div class="blk"><h4>Links</h4>${w.links.slice(1).map(l=>`<a class="lnk" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}<i>${ic('arrow')}</i></a>`).join('')}</div>`:''}
-  ${det&&det.note?`<div class="blk"><h4>Status</h4><div class="sh-b" style="margin:0">${esc(det.note)}</div></div>`:''}
-  ${det&&det.check?`<div class="blk"><h4>Live check</h4><div class="kv"><span>Site</span><b>${det.check.ok?'Up':'Down'} (HTTP ${det.check.code})</b><span>Speed</span><b>${det.check.ms} ms</b><span>Checked</span><b>${ago(det.check.at)}</b></div></div>`:''}
-  ${det&&(det.recent||[]).length?`<div class="blk"><h4>Recent</h4>${det.recent.map(r=>`<div class="row"><b>${esc(r.t)}</b><span>${esc(r.v)}</span></div>`).join('')}</div>`:''}
-  ${det&&(det.start||det.eta)?`<div class="blk"><h4>Dates</h4><div class="kv">${det.start?`<span>Started</span><b>${esc(det.start)}</b>`:''}${det.eta?`<span>Plan</span><b>${esc(det.eta)}</b>`:''}</div></div>`:''}`;
-  $('#back').classList.add('on');$('#sheet').classList.add('on');$('#sheet').scrollTop=0;
-}
-addEventListener('hashchange',route);
-document.addEventListener('click',e=>{const b=e.target.closest('#go');if(b){const i=$('#pw');tryGo(i?i.value:'')}});
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&document.activeElement&&document.activeElement.id==='pw'){tryGo(document.activeElement.value)}});
-if(window.__STUDIO){start(window.__STUDIO)}else{let k='';try{k=sessionStorage.getItem('zs-k')||''}catch(e){}if(k){tryGo(k)}else{const i=$('#pw');if(i)i.focus()}}
-</script>
+<!-- The panel itself. -->
+<div class="shell hide" id="shell">
+  <aside class="rail">
+    <div class="brand">
+      <div class="mark">Z</div>
+      <div><b>Zama Studio</b><small id="brandSub">Control panel</small></div>
+    </div>
+    <button class="navlink on" data-go="home"><span class="ico">&#9638;</span><span data-t="nav.home">Home</span></button>
+    <button class="navlink" data-go="dash"><span class="ico">&#9673;</span><span data-t="nav.dash">Dashboard</span></button>
+    <button class="navlink" data-go="analytics"><span class="ico">&#9651;</span><span data-t="nav.analytics">Analytics</span></button>
+    <button class="navlink" data-go="settings"><span class="ico">&#9881;</span><span data-t="nav.settings">Settings</span></button>
+    <div class="spacer"></div>
+    <div class="stamp" id="railStamp"></div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div>
+        <h1 id="pageTitle">Home</h1>
+        <div class="sub" id="pageSub"></div>
+      </div>
+      <div class="grow"></div>
+      <button class="ibtn" id="theme" type="button" aria-label="Theme">&#9789;</button>
+      <button class="ibtn" id="refresh" type="button" aria-label="Refresh">&#8635;</button>
+      <button class="ibtn" id="logout" type="button" aria-label="Logout">&#9167;</button>
+    </header>
+    <main class="view" id="view"></main>
+  </div>
+
+  <nav class="mobilebar">
+    <button data-go="home" class="on"><span>&#9638;</span><span data-t="nav.home">Home</span></button>
+    <button data-go="dash"><span>&#9673;</span><span data-t="nav.dash">Dashboard</span></button>
+    <button data-go="analytics"><span>&#9651;</span><span data-t="nav.analytics">Analytics</span></button>
+    <button data-go="settings"><span>&#9881;</span><span data-t="nav.settings">Settings</span></button>
+  </nav>
+</div>
+
+<script src="/app.js" defer></script>
 </body>
 </html>
-
-<script>
-/* App download block - Studio app APK */
-(function(){
-  var card='<h2 class="sec">App</h2><div class="grid"><a class="glass tile" style="--n:0;text-decoration:none;color:inherit" href="/apk/zama-studio-1.1.0.apk" download><div class="ti"><svg class="i"><use href="#grid"/></svg></div><h3>Zama Studio app</h3><p>version 1.1.0 - 53 KB &middot; Android 5.0 or newer</p><span class="pill s-live">Download</span></a></div>';
-  function paint(){
-    try{
-      var v=document.getElementById("view"); if(!v) return;
-      var el=document.getElementById("ztApp");
-      if(typeof tab!=="undefined" && tab!=="works"){ if(el) el.remove(); return; }
-      if(!el){ el=document.createElement("section"); el.id="ztApp"; el.innerHTML=card; v.appendChild(el); }
-    }catch(e){}
-  }
-  var v=document.getElementById("view");
-  if(v && window.MutationObserver){ new MutationObserver(paint).observe(v,{childList:true}); }
-  document.addEventListener("click",function(){setTimeout(paint,80)});
-  setTimeout(paint,300);
-})();
-</script>
