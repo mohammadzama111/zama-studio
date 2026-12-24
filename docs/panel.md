@@ -36,3 +36,9 @@ shows those times, so a stale card reads as stale instead of as current.
 
 `STUDIO_PW_HASH` in the Vercel env (sha256 hex of the password), or `lib/studio-hash.txt`
 locally. It cannot be changed from the panel, and the panel says so.
+
+## Deploy note
+
+Vercel refuses to build a commit whose author has no seat on the team (`seatBlock.blockCode =
+COMMIT_AUTHOR_REQUIRED`), and the deployment shows up as BLOCKED with no error message. Every
+commit that must deploy therefore carries the account's own identity, not a made-up agent one.
