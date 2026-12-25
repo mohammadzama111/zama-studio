@@ -1,13 +1,14 @@
 // Zama Core gate: bina login kuch nahi khulta. Sirf Zama Core ke login se aata token chalta hai.
-const SECRET='ba703c3778984117f253a369d9ec955ca00735a10e72eb296755ee51c9896141';
+const SECRET=(typeof process!=='undefined'&&process.env&&process.env.CORE_GATE_SECRET)||'';
 const SITE='zama-studio.vercel.app';
 const CORE='https://zama-core.vercel.app';
 const COOKIE='zc_s';
 const MAXAGE=60*60*24*30;
 
-export const config={matcher:'/((?!apk/|api/|icons/|favicon\\.ico|robots\\.txt).*)'};
+export const config={matcher:'/((?!apk/|api/|icons/|favicon\.ico|robots\.txt|privacy|terms|contact).*)'};
 
 async function hmac(msg){
+  if(!SECRET)throw new Error('gate secret missing');
   const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(SECRET),{name:'HMAC',hash:'SHA-256'},false,['sign']);
   const s=await crypto.subtle.sign('HMAC',k,new TextEncoder().encode(msg));
   return btoa(String.fromCharCode(...new Uint8Array(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
