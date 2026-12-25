@@ -35,9 +35,11 @@ export default async function middleware(req){
   if(t){
     if(await valid(t)){
       url.searchParams.delete('t');
-      const res=Response.redirect(url.toString(),302);
-      res.headers.append('Set-Cookie',COOKIE+'='+encodeURIComponent(t)+'; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age='+MAXAGE);
-      return res;
+      // Response.redirect() returns a response whose headers are immutable in the edge runtime:
+      // appending Set-Cookie to it throws, and the throw becomes a 500 - which is why a correct
+      // token never got anyone in. Build the response with the header already in place instead.
+      const cookieVal=COOKIE+'='+encodeURIComponent(t)+'; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age='+MAXAGE;
+      return new Response(null,{status:302,headers:{location:url.toString(),'set-cookie':cookieVal}});
     }
   }
   if(await valid(cookie(req,COOKIE)))return;
