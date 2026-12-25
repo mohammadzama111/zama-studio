@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-theme-default="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Agnes - Zama Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a5731a'/%3E%3Ctext x='16' y='22' font-family='system-ui' font-size='17' font-weight='700' fill='%23fff' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/panel.css">
+<style>
+  body{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+  h1{font-size:22px;margin:0 0 4px}
+  p.sub{margin:0 0 20px;opacity:.7;font-size:14px}
+  label{display:block;font-size:13px;margin:14px 0 6px;opacity:.8}
+  input,textarea{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1px solid rgba(0,0,0,.15);font:inherit;background:#fff}
+  textarea{min-height:84px;resize:vertical}
+  button{margin-top:16px;padding:11px 18px;border-radius:10px;border:0;background:#a5731a;color:#fff;font:inherit;font-weight:600}
+  button[disabled]{opacity:.6}
+  .note{margin-top:10px;font-size:13px;min-height:20px}
+  .out{margin-top:20px}
+  .out img{width:100%;height:auto;border-radius:12px;display:block}
+  .out a{font-size:13px}
+</style>
+</head>
+<body>
+<h1>Agnes image</h1>
+<p class="sub">Ek prompt likho, image banao. Free lane - kabhi queue bhari hone par 503 aata hai, tab dobara try karo.</p>
+
+<label for="pw">Studio password</label>
+<input id="pw" type="password" autocomplete="current-password">
+
+<label for="prompt">Prompt</label>
+<textarea id="prompt" placeholder="e.g. golden hour wheat field, a red kite, cinematic"></textarea>
+
+<label for="size">Size</label>
+<select id="size" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(0,0,0,.15);font:inherit;background:#fff">
+  <option value="1024x1024">Square 1024</option>
+  <option value="768x1344">Portrait 9:16</option>
+  <option value="1344x768">Landscape 16:9</option>
+</select>
+
+<button id="go">Make image</button>
+<div class="note" id="note"></div>
+<div class="out" id="out"></div>
+
+<script>
+(function(){
+  var pw=document.getElementById('pw'), prompt=document.getElementById('prompt'), size=document.getElementById('size');
+  var go=document.getElementById('go'), note=document.getElementById('note'), out=document.getElementById('out');
+  try { pw.value = sessionStorage.getItem('studio_pw') || ''; } catch(e) {}
+  go.addEventListener('click', function(){
+    var p = prompt.value.trim();
+    if (!p) { note.textContent = 'Pehle prompt likho.'; return; }
+    try { sessionStorage.setItem('studio_pw', pw.value); } catch(e) {}
+    go.disabled = true; note.textContent = 'Bana rahe hain... (10-25s)'; out.innerHTML = '';
+    fetch('/api/agnes', { method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ pw: pw.value, prompt: p, size: size.value }) })
+      .then(function(r){ return r.json().then(function(j){ return { s: r.status, j: j }; }); })
+      .then(function(x){
+        if (x.j && x.j.ok) {
+          note.textContent = 'Ho gaya.';
+          var img = document.createElement('img'); img.src = x.j.url; img.alt = p;
+          var a = document.createElement('a'); a.href = x.j.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open full size';
+          out.appendChild(img); out.appendChild(a);
+        } else if (x.s === 401) { note.textContent = 'Password galat hai.'; }
+        else if (x.s === 503) { note.textContent = 'Agnes ka free queue bhara hua hai. Thodi der baad try karo.'; }
+        else { note.textContent = 'Nahi bana: ' + ((x.j && (x.j.error || x.j.detail)) || x.s); }
+      })
+      .catch(function(e){ note.textContent = 'Network error: ' + e.message; })
+      .then(function(){ go.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
