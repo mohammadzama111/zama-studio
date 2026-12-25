@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-theme-default="light"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#faf8f4">
+<title>Privacy - Zama Studio</title><meta name="description" content="Zama Studio privacy: one password, a 12-hour session cookie, and an image prompt sent to a provider to make the picture.">
+<style>
+:root{--bg:#faf8f4;--card:#fff;--line:#e7e1d6;--tx:#221d17;--mu:#6f6659;--gold:#a5731a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:22px 18px 64px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.logo{font-weight:800;font-size:18px;text-decoration:none;color:var(--tx)}.logo i{color:var(--gold);font-style:normal}
+.nav{display:flex;gap:14px;font-size:14px}.nav a{text-decoration:none;color:var(--mu)}.nav a:hover{color:var(--tx)}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:17px;margin:24px 0 6px}
+.mu{color:var(--mu);font-size:14px}ul{padding-left:20px}li{margin:5px 0}
+a{color:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:14px 0}
+.foot{margin-top:32px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--mu);display:flex;flex-wrap:wrap;gap:14px}
+.foot a{color:var(--mu);text-decoration:none}.foot a:hover{color:var(--tx)}
+</style></head><body><div class="wrap">
+<div class="top"><a class="logo" href="/">Zama <i>Studio</i></a>
+<div class="nav"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a></div></div>
+
+<h1>Privacy</h1>
+<p class="mu">Aakhri baar badla: 25 December 2026</p>
+<div class="card">
+<h2>Ye site kya hai</h2>
+<p>Zama Studio ek master control panel hai - saare works ki ek list, unka health, aur ek image banane wala page. Ye private hai: bina password ke kuch nahi khulta, aur yahan koi public account nahi banta.</p>
+</div>
+
+<h2>Kya data liya jaata hai</h2>
+<ul>
+<li><b>Password.</b> Jo password daala jaata hai wo server par uske sha256 hash se milaya jaata hai. Password khud kahin save nahi hota.</li>
+<li><b>Session cookie.</b> Password sahi hone par server ek cookie set karta hai jo sirf server padh sakta hai (HttpOnly), sirf https par jaati hai (Secure), aur sirf isi site se aati hai (SameSite=Strict). Uska saamarth 12 ghante ka hai; utne me khatam.</li>
+<li><b>Galat password ke attempts.</b> Har IP ke liye ek counter server ki memory me (8 try per minute). Restart par chala jaata hai, kahin likha nahi jaata.</li>
+<li><b>Image ka prompt.</b> Agnes page par jo prompt likha jaata hai, wo image banane ke liye Agnes provider ko bheja jaata hai. Wo prompt hamare paas save nahi hota, aur bani hui image ki URL seedha browser ko di jaati hai. Image provider ke apne server par rehti hai, is site par nahi.</li>
+</ul>
+
+<h2>Server kya karta hai</h2>
+<p>Panel khulte hi server registry se list padhta hai, aur har project ke URL aur uske version.txt ko ek health check ke liye kholta hai. Ye requests hamare server se un sites par jaati hain - kisi visitor ke baare me kuch nahi bheja jaata.</p>
+
+<h2>Kya nahi hota</h2>
+<p>Koi analytics nahi, koi ad nahi, koi third-party tracker nahi, koi mailing list nahi. Site Vercel par hosted hai, aur Vercel standard request logs (IP, browser, waqt) apni policy ke hisaab se rakhta hai.</p>
+
+<h2>Delete kaise karwaye</h2>
+<p>Is site par visitor ka koi data store nahi hota, is liye delete karne ke liye kuch nahi hai. Cookie hatani ho to browser se clear kar dijiye ya Logout kijiye. Kisi aur cheez ke liye <a href="/contact.html">contact page</a>.</p>
+
+<h2>Badlav</h2>
+<p>Badlav ho to upar ki tareekh badal jaati hai.</p>
+<div class="foot"><a href="/">Studio</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a><span>Zama Studio</span></div>
+</div></body></html>
