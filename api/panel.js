@@ -168,10 +168,19 @@ async function build() {
   await Promise.all(tools.map(async (t) => { healthMap[t.tool_id] = await health(t); }));
   for (const t of tools) t.health = healthMap[t.tool_id];
 
-  const counts = { live: 0, building: 0, paused: 0, broken: 0, closed: 0, unknown: 0 };
-  for (const t of tools) counts[counts[t.state] === undefined ? 'unknown' : t.state] += 1;
+  // A row the registry itself marks as retired or duplicate is not a work. It stays in
+  // `tools` so its page still opens, but it is left out of the counts and the drift list:
+  // its url is the live host of a real project, so it would raise a drift warning on
+  // every deploy and a warning that always fires is a warning nobody reads.
+  const retired = (t) => /duplicate row|retired/i.test(t.name + ' ' + t.one_line);
 
-  const drift = tools.filter((t) => t.health && t.health.drift).map((t) => ({
+  const counts = { live: 0, building: 0, paused: 0, broken: 0, closed: 0, unknown: 0 };
+  for (const t of tools) {
+    if (retired(t)) continue;
+    counts[counts[t.state] === undefined ? 'unknown' : t.state] += 1;
+  }
+
+  const drift = tools.filter((t) => t.health && t.health.drift && !retired(t)).map((t) => ({
     tool_id: t.tool_id, name: t.name, version: t.version, ...t.health.drift
   }));
 
