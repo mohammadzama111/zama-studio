@@ -266,7 +266,7 @@
     },
     {
      "label": "Android app page",
-     "href": "https://zama-shai-book-library.edgeone.app/app.html"
+     "href": "https://zama-shai-book-library.edgeone.app/app"
     }
    ],
    "check": {
@@ -1015,7 +1015,7 @@
    "links": [
     {
      "label": "Android app page",
-     "href": "https://zama-shai-book-library.edgeone.app/app.html"
+     "href": "https://zama-shai-book-library.edgeone.app/app"
     },
     {
      "label": "APK 698 KB",
