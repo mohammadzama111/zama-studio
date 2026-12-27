@@ -19,8 +19,12 @@ for (const p of parts) {
   counted++;
 }
 if (!counted) { console.error('make-version: nothing to hash, refusing to write a fake stamp'); process.exit(1); }
+// Sha build se aata hai (VERCEL_GIT_COMMIT_SHA), haath se nahi. Env na ho (local build) to
+// content hash chalta hai - par tab log saaf likhta hai ki wo commit sha nahi hai.
+const commit = String(process.env.VERCEL_GIT_COMMIT_SHA || '').trim();
+const sha = commit ? commit.slice(0, 12) : h.digest('hex').slice(0, 12);
 const stamp = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
-const line = 'zama-studio ' + stamp + ' ' + h.digest('hex').slice(0, 12) + '\n';
+const line = 'zama-studio ' + stamp + ' ' + sha + '\n';
 const out = path.join(root, 'public/version.txt');
 fs.writeFileSync(out, line);
-console.log('wrote ' + out + ': ' + line.trim());
+console.log('wrote ' + out + ': ' + line.trim() + (commit ? ' (commit sha)' : ' (content hash - VERCEL_GIT_COMMIT_SHA nahi mila)'));
