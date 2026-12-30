@@ -28,3 +28,29 @@ const line = 'zama-studio ' + stamp + ' ' + sha + '\n';
 const out = path.join(root, 'public/version.txt');
 fs.writeFileSync(out, line);
 console.log('wrote ' + out + ': ' + line.trim() + (commit ? ' (commit sha)' : ' (content hash - VERCEL_GIT_COMMIT_SHA nahi mila)'));
+
+// public/app/version.json - isse app khud poochh sakta hai ki naya build aaya hai ya nahi.
+// Sha APK ke asli bytes se banta hai (haath se nahi), is liye feed aur file kabhi alag nahi ho sakte.
+// APK na mile to build fail hota hai - chup-chaap purana feed nahi bachta.
+const apkDir = path.join(root, 'public/apk');
+const apkName = fs.existsSync(apkDir)
+  ? (fs.readdirSync(apkDir).find((f) => /^zama-studio-.*\.apk$/.test(f)) || null)
+  : null;
+if (!apkName) {
+  console.error('make-version: public/apk/zama-studio-*.apk nahi mila - app/version.json nahi bana');
+  process.exit(1);
+}
+const apkBuf = fs.readFileSync(path.join(apkDir, apkName));
+const apkSha = crypto.createHash('sha256').update(apkBuf).digest('hex');
+const apkVm = apkName.match(/zama-studio-(.+)\.apk$/);
+const feed = {
+  package: 'com.zama.studio',
+  versionName: apkVm ? apkVm[1] : 'unknown',
+  sizeBytes: apkBuf.length,
+  sha256: apkSha,
+  apkUrl: 'https://zama-studio.vercel.app/apk/' + apkName,
+  built_at: stamp
+};
+fs.mkdirSync(path.join(root, 'public/app'), { recursive: true });
+fs.writeFileSync(path.join(root, 'public/app/version.json'), JSON.stringify(feed, null, 1) + '\n');
+console.log('wrote public/app/version.json: ' + feed.versionName + ' sha ' + apkSha.slice(0, 12) + ' ' + apkBuf.length + ' bytes');
