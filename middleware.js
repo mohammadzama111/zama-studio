@@ -85,10 +85,15 @@ export default async function middleware(req){
   if(t){
     if(await valid(t)){
       url.searchParams.delete('t');
+      /* Core ka token sirf 2 minute ka hota hai (URL me ghoomta hai, isliye chhota).
+         Use waisa hi cookie me daal dena galat tha: 2 minute baad gate phir login maangta tha.
+         Isliye yahan apna token banate hain - wahi format, wahi chaabi, par 30 din ki umar. */
+      const exp=Date.now()+MAXAGE*1000;
+      const own=exp+'.'+await hmac(SITE+'|'+exp,SECRETS[0]);
       // Response.redirect() ke headers immutable hote hain - Set-Cookie append karne par 500 aata tha.
       return new Response(null,{status:302,headers:{
         'location':url.toString(),
-        'set-cookie':COOKIE+'='+encodeURIComponent(t)+'; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age='+MAXAGE,
+        'set-cookie':COOKIE+'='+encodeURIComponent(own)+'; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age='+MAXAGE,
         'cache-control':'no-store'
       }});
     }
