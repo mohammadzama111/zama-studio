@@ -14,6 +14,8 @@ const path = require('path');
 
 const REGISTRY = 'https://script.google.com/macros/s/AKfycbw6qxVhh1eaN4LApj27nGMR0X3cuTfsvM_nU0G8itSSqz4T_t20_30nWxT04kB7qZ2hlA/exec';
 const COOKIE = 'studio_panel';
+const CORE_COOKIE = 'zc_s';
+const SITE = 'zama-studio.vercel.app';
 const SESSION_S = 60 * 60 * 12;
 const CACHE_MS = 120 * 1000;
 
@@ -81,6 +83,34 @@ function sessionOk(req) {
   const tok = v.slice(dot + 1);
   if (!exp || exp < Math.floor(Date.now() / 1000)) return false;
   return sameHex(sessionToken(hash, exp), tok);
+}
+
+/* Zama Core gate ka cookie (zc_s): HMAC(secret, SITE + '|' + exp), base64url - bilkul
+   wahi chaabi jo middleware.js check karta hai. Jise gate ne andar aane diya, use panel
+   dobara password nahi maangta: ek hi password (Core ka), ek hi baar. Password ka raasta
+   neeche jaisa hai - APK aur purane client usi se chalte rahenge. */
+function gateOk(req) {
+  const secrets = [process.env.CORE_GATE_SECRET, process.env.CORE_GATE_SECRET_OLD].filter(Boolean);
+  if (!secrets.length) return false;
+  const raw = String(req.headers.cookie || '');
+  let tok = '';
+  for (const p of raw.split(';')) {
+    const i = p.indexOf('=');
+    if (i > 0 && p.slice(0, i).trim() === CORE_COOKIE) tok = decodeURIComponent(p.slice(i + 1).trim());
+  }
+  if (!tok) return false;
+  const dot = tok.indexOf('.');
+  if (dot < 1) return false;
+  const exp = tok.slice(0, dot);
+  const sig = tok.slice(dot + 1);
+  if (!/^\d+$/.test(exp) || Number(exp) < Date.now()) return false;
+  for (const s of secrets) {
+    const want = crypto.createHmac('sha256', s).update(SITE + '|' + exp).digest('base64url');
+    const a = Buffer.from(want);
+    const b = Buffer.from(sig);
+    if (a.length === b.length && crypto.timingSafeEqual(a, b)) return true;
+  }
+  return false;
 }
 
 async function fetchText(url, ms) {
@@ -207,11 +237,12 @@ module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
 
+  const gate = gateOk(req);
   const hash = storedHash();
-  if (!hash) { res.status(503).json({ ok: false, error: 'not_configured' }); return; }
+  if (!gate && !hash) { res.status(503).json({ ok: false, error: 'not_configured' }); return; }
 
   if (req.method === 'GET') {
-    if (!sessionOk(req)) { res.status(401).json({ ok: false, error: 'locked' }); return; }
+    if (!gate && !sessionOk(req)) { res.status(401).json({ ok: false, error: 'locked' }); return; }
     if (!cache || Date.now() - cache.at > CACHE_MS) {
       cache = { at: Date.now(), data: await build() };
     }
@@ -226,7 +257,7 @@ module.exports = async (req, res) => {
   }
 
   const ip = clientIp(req);
-  if (tooMany(ip)) {
+  if (!gate && tooMany(ip)) {
     res.setHeader('Retry-After', '60');
     res.status(429).json({ ok: false, error: 'too_many_attempts' });
     return;
@@ -235,17 +266,19 @@ module.exports = async (req, res) => {
   let body = req.body;
   if (typeof body === 'string') { try { body = JSON.parse(body); } catch (e) { body = {}; } }
   body = body || {};
-  const password = String(body.password || '');
-  if (!password) { res.status(400).json({ ok: false, error: 'password_required' }); return; }
+  if (!gate) {
+    const password = String(body.password || '');
+    if (!password) { res.status(400).json({ ok: false, error: 'password_required' }); return; }
 
-  if (!sameHex(sha256(password), hash)) {
-    res.status(401).json({ ok: false, error: 'wrong_password' });
-    return;
+    if (!sameHex(sha256(password), hash)) {
+      res.status(401).json({ ok: false, error: 'wrong_password' });
+      return;
+    }
+
+    const exp = Math.floor(Date.now() / 1000) + SESSION_S;
+    res.setHeader('Set-Cookie',
+      COOKIE + '=' + exp + '.' + sessionToken(hash, exp) + '; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=' + SESSION_S);
   }
-
-  const exp = Math.floor(Date.now() / 1000) + SESSION_S;
-  res.setHeader('Set-Cookie',
-    COOKIE + '=' + exp + '.' + sessionToken(hash, exp) + '; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=' + SESSION_S);
 
   buckets.delete(ip);
   if (!cache || Date.now() - cache.at > CACHE_MS) {
