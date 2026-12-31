@@ -54,10 +54,22 @@ if (!apkName) {
 const apkBuf = fs.readFileSync(path.join(apkDir, apkName));
 const apkSha = crypto.createHash('sha256').update(apkBuf).digest('hex');
 const apkVm = apkName.match(/zama-studio-(.+)\.apk$/);
+// versionCode APK ke andar hota hai par yahan aapt nahi chalta, is liye ek chhoti map file me rakha hai
+// (public/apk/versions.json). Na mile to 0 - jhoota number nahi.
+let vcodes = {};
+try { vcodes = JSON.parse(fs.readFileSync(path.join(apkDir, 'versions.json'), 'utf8')) || {}; } catch (e) {}
+const versionName = apkVm ? apkVm[1] : 'unknown';
+const versionCode = Number(vcodes[versionName] || 0);
 const feed = {
+  // purana shape (site ka apna): package, versionName, sizeBytes
   package: 'com.zama.studio',
-  versionName: apkVm ? apkVm[1] : 'unknown',
+  versionName: versionName,
   sizeBytes: apkBuf.length,
+  // app ka shape (jo pehle app host deta tha): schema, applicationId, versionCode, bytes
+  schema: 1,
+  applicationId: 'com.zama.studio',
+  versionCode: versionCode,
+  bytes: apkBuf.length,
   sha256: apkSha,
   apkUrl: 'https://zama-studio.vercel.app/apk/' + apkName,
   built_at: stamp
