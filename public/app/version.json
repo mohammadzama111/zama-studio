@@ -1,8 +1,8 @@
 {
  "package": "com.zama.studio",
- "versionName": "1.1.0",
- "sizeBytes": 54133,
- "sha256": "2f3627f0effca998f3fa3ae1b62ba2b8626216fa18ce96e5072649e940ab1fe2",
- "apkUrl": "https://zama-studio.vercel.app/apk/zama-studio-1.1.0.apk",
- "built_at": "2026-12-30T04:42:20Z"
+ "versionName": "1.1.1",
+ "sizeBytes": 58229,
+ "sha256": "d4206e3a65f542de7f1c4ea2258cf2f9175755a3878ac5bddb2fff2432faf2b6",
+ "apkUrl": "https://zama-studio.vercel.app/app/zama-studio-1.1.1.apk",
+ "built_at": "2026-12-30T18:51:12Z"
 }
