@@ -32,7 +32,7 @@ console.log('wrote ' + out + ': ' + line.trim() + (commit ? ' (commit sha)' : ' 
 // public/app/version.json - isse app khud poochh sakta hai ki naya build aaya hai ya nahi.
 // Sha APK ke asli bytes se banta hai (haath se nahi), is liye feed aur file kabhi alag nahi ho sakte.
 // APK na mile to build fail hota hai - chup-chaap purana feed nahi bachta.
-const apkDir = path.join(root, 'public/apk');
+const apkDir = path.join(root, 'public/app');  // ek hi jagah: /app/ canonical
 // Sabse naya APK chuno, pehla file nahi: readdir ka tarteeb platform par badalta hai, aur purana
 // APK jeet jaye to feed purana version batata rehta hai (aur app update nahi dekhta).
 const apkFiles = fs.existsSync(apkDir)
@@ -48,7 +48,7 @@ const apkName = apkFiles.sort((a, b) => {
   return 0;
 })[0] || null;
 if (!apkName) {
-  console.error('make-version: public/apk/zama-studio-*.apk nahi mila - app/version.json nahi bana');
+  console.error('make-version: public/app/zama-studio-*.apk nahi mila - app/version.json nahi bana');
   process.exit(1);
 }
 const apkBuf = fs.readFileSync(path.join(apkDir, apkName));
