@@ -71,7 +71,7 @@ const feed = {
   versionCode: versionCode,
   bytes: apkBuf.length,
   sha256: apkSha,
-  apkUrl: 'https://zama-studio.vercel.app/apk/' + apkName,
+  apkUrl: 'https://zama-studio.vercel.app/app/' + apkName,
   built_at: stamp
 };
 fs.mkdirSync(path.join(root, 'public/app'), { recursive: true });
